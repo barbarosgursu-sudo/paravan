@@ -2,6 +2,11 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**28 Kasım 2026, 21:50 — PARTİ 2 TAMAM: 10/10 ONAYLI, el onayı G21–G30 (Oğuz Bey).** G21 Peri kase, G22 Peri kase_acik (tarz üç
+denemede ŞÜPHELİ +0,015 → kalsın), G23 Cengo deri, G24 Gizem kirmizi, G25–G30 konuk kartları (G30 Şebnem benzerlik ŞÜPHELİ 1,55 Ayla →
+kalsın; G29 Zerrin kartında baştaki gözlük çıkmadı, kart yalnız belden aşağısı için, kalsın). Sırada Parti 3: ifadeler (satırların
+istediği — SATIR-35), nesneli pozlar, hâller (`telveli`, `salli`), Gizem `kadife4` hâlleri, detaylar D11–D13, kareler K60–K78, kart afişi.
+
 **28 Kasım 2026, 21:45 — PARTİ 2 İSTEMLERİ (G21–G30) onaylandı (Oğuz Bey), döngü başladı.** Zeminler `zemin.tsv`.
 
 **28 Kasım 2026, 21:20 — PARTİ 1 TAMAM: 20/20 ONAYLI, el onayı G1–G11 (Oğuz Bey).** G11 Şebnem = G11z (açık bej; tarz +0,024,

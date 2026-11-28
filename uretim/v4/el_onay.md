@@ -14,3 +14,13 @@ El sayfasına (python kaynak/arac_el.py --sayfa V4 G<n>) bakılıp her elin kend
 - G9 6091eea70e3c
 - G10 34c2bfe0c026
 - G11 afd0c35a161a
+- G21 5d35ab8a9f2a
+- G22 c00d127bd09a
+- G23 e9ac9ce511ea
+- G24 5a8cd15a280a
+- G25 a5ef45e0f19b
+- G26 eb3383746876
+- G27 731c68175961
+- G28 9e5c0e228d27
+- G29 c3f8f1d2dc6b
+- G30 0a02daf1eb62

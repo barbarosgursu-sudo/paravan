@@ -33,3 +33,5 @@ Vaka 4'ün figürleri henüz üretilmedi (23 Kasım 2026: hepsi gri yer tutucu);
 Sahibinin "kalsın" dediği bulgular (`- K<n> | <satırın başı>`). Bir daha sorulmaz.
 - K2 | Akşam. Büro. Peri Feraye'nin mor şalına
 - G11 | benzerlik | Şebnem G11z: dokuz denemenin en iyisi, ŞÜPHELİ 1,48 (Ayla; kalma 1,55), gözle ayrı (Oğuz Bey, 28 Kasım 2026)
+- G22 | tarz | Peri kase_acik temel: üç denemede tarz yükseldi (−0,006 → +0,015), ŞÜPHELİ; yüz 0,87 geçti, gözle boyalı (Oğuz Bey, 28 Kasım 2026)
+- G30 | benzerlik | Şebnem kıyafet kartı: ŞÜPHELİ 1,55 (Ayla), temel G11'deki kalsın'ın aynısı (Oğuz Bey, 28 Kasım 2026)
