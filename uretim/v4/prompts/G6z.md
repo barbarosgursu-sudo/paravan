@@ -53,3 +53,14 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Benzerlik aracı (28 Kasım 2026): V2'deki Saadet Hanım'a çok yakın çıktı (kabarık bukleli saç, kadife). Görünüş değişti (form §16):
+SAÇ artık KABARIK DEĞİL, BUKLELİ DEĞİL: simsiyah boyalı, DÜMDÜZ, UZUN (omuzlarının altına inen), ORTADAN AYRILMIŞ, parlak saç;
+alnında ince, altın-mor işlemeli bir SAÇ BANDI. ŞAL KADİFE DEĞİL: mor, ince yünlü, iri ŞAL DESENLİ (paisley), saçaklı bir şal.
+Geri kalanı aynı: tombul, yuvarlak yüz, kalın sürme, koyu mor ruj, iri renkli boncuk kolyeler, her parmakta yüzük, neşeli ifade.
+
+```text
+DÜZELTME: Saç KABARIK ve BUKLELİ OLMASIN. Saç simsiyah, DÜMDÜZ, UZUN, omuzlarının altına iniyor, ORTADAN ayrılmış, parlak; alnında ince, altın-mor işlemeli bir SAÇ BANDI. Omuzlarındaki şal KADİFE DEĞİL: mor, ince yünlü, iri şal desenli (paisley), saçaklı. Geri kalan her şey istemdeki gibi.
+```

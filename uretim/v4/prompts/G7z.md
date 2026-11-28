@@ -53,3 +53,49 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+28 Kasım 2026: önlük göğüs önlüğü çıktı (askılı, göğsü örten); istem BELDEN önlük diyor. Tarz da fotoğrafa kaydı (tarz +0,025 / +0,009,
+çapa en düşük +0,040): boyalı görsel roman tarzı, belirgin ince kontur.
+
+```text
+DÜZELTME: Önlük GÖĞÜS ÖNLÜĞÜ DEĞİL: boyun askısı yok, göğsü örtmüyor. Yalnız BELE bağlanan, belden dizine inen kısa siyah bir garson önlüğü; beyaz gömleğin göğsü ve düğmeleri tamamen görünüyor. Çizim fotoğraf gibi DEĞİL: boyalı görsel roman tarzı, belirgin ince kontur çizgileri, yumuşak boyalı gölgeler, sıcak renkler (son referanstaki gibi). Geri kalan her şey istemdeki gibi.
+```
+
+## Düzeltme 2
+
+Benzerlik aracı (28 Kasım 2026): iki denemede V7 Ercan'a (geriye taranmış siyah saç, beyaz gömlek) ve Cengo'ya yakın (ŞÜPHELİ 1,42–1,50).
+Görünüş değişti (form §16, `adaylar.tsv`): saç KUMRAL, kısa, düz, alnına düşüyor (siyah değil, geriye/yana taranmış değil); ince tel
+çerçeveli yuvarlak GÖZLÜK; gömlek AÇIK MAVİ (beyaz değil). Önlük Düzeltme 1'deki gibi yalnız belden. Tarz hâlâ zayıf: boyalı tarz.
+
+```text
+DÜZELTME: Saç SİYAH DEĞİL ve geriye/yana taranmış DEĞİL: KUMRAL (açık kahve), kısa, düz, alnına hafifçe düşen yumuşak bir saç. Gözlerinde ince, TEL ÇERÇEVELİ, yuvarlak bir GÖZLÜK. Gömlek BEYAZ DEĞİL: AÇIK MAVİ, kolları dirseğe kadar kıvrık. Önlük yalnız BELE bağlı, belden dizine inen siyah garson önlüğü (göğüs önlüğü değil). Yüz genç, yumuşak hatlı, sade; kimsenin dikkatini çekmeyen biri. Çizim fotoğraf gibi DEĞİL: boyalı görsel roman tarzı, belirgin ince kontur, yumuşak boyalı gölgeler, sıcak renkler. Geri kalan her şey istemdeki gibi.
+```
+
+## Düzeltme 3
+
+Resim benzerliği (28 Kasım 2026): Düzeltme 2'deki gözlüklü kumral hâl V7 Kaan'a çok yakın (KALDI 2,48). Görünüş yine değişti (form §16,
+`adaylar.tsv`): gözlük YOK; saç makineyle KAZINMIŞ, çok kısa, SİYAH; yüz UZUN ve ince; üstte koyu BORDO düz tişört (gömlek yok); önlük yalnız belden.
+
+```text
+DÜZELTME (öncekilerin yerine geçer): GÖZLÜK YOK. Saç makineyle KAZINMIŞ, kafa derisine yakın, ÇOK KISA, SİYAH (taranmış ya da alnına düşen saç yok). Yüz UZUN ve ince, belirgin elmacık kemikleri, temiz traşlı. Üstünde GÖMLEK YOK: koyu BORDO, düz, kısa kollu bir TİŞÖRT (yazısız, logosuz). Belinde yalnız BELE bağlı, dizine inen siyah garson önlüğü (göğüs önlüğü değil). Çizim fotoğraf gibi DEĞİL: boyalı görsel roman tarzı, belirgin ince kontur, yumuşak boyalı gölgeler, sıcak renkler. Geri kalan her şey istemdeki gibi.
+```
+
+## Düzeltme 4
+
+Oğuz Bey'in kararı (28 Kasım 2026): altı denemede benzerlikten kaldı (Ercan, Kaan, Kenan — ince uzun, koyu saçlı genç kalıbı havuzda dolu).
+Kalıp değişti (form §16, diyalog anlatısı, `adaylar.tsv`): kısa boylu, TIKNAZ, yuvarlak yüzlü, kısa sık KIVIRCIK koyu kahve saçlı.
+
+```text
+DÜZELTME (öncekilerin yerine geçer): Sadık İNCE ve UZUN DEĞİL: kısa boylu, TIKNAZ, geniş omuzlu ve hafif dolgun gövdeli bir genç. Yüz YUVARLAK, dolgun yanaklı, küçük burunlu, temiz traşlı; sevimli ve sıradan. Saç kısa, sık, KIVIRCIK, koyu kahve (kazınmış, taranmış ya da düz DEĞİL). Gözlük YOK. Üstünde koyu BORDO, düz, kısa kollu bir TİŞÖRT (yazısız). Belinde yalnız BELE bağlı, dizine inen siyah garson önlüğü (göğüs önlüğü değil). İfade kibar, hafif gülümseyen. Çizim fotoğraf gibi DEĞİL: boyalı görsel roman tarzı, belirgin ince kontur, yumuşak boyalı gölgeler, sıcak renkler. Geri kalan her şey istemdeki gibi.
+```
+
+## Düzeltme 5
+
+Resim benzerliği (28 Kasım 2026): tıknaz, kıvırcık hâl V3 Sedat'a çok yakın (KALDI 1,86–2,29). Tıknaz gövde kalır; saç değişti
+(form §16, diyalog anlatısı, `adaylar.tsv`): omuz boyu, DÜZ, SİYAH saç, ensede toplanmış AT KUYRUĞU.
+
+```text
+DÜZELTME (Düzeltme 4'ün üstüne): Saç KIVIRCIK DEĞİL ve kısa DEĞİL: omuz boyu, DÜZ, parlak SİYAH saç, geriye toplanıp ensede bir AT KUYRUĞU yapılmış; alnı açık, yüzün iki yanından birer ince tutam düşüyor. Gövde yine kısa boylu, TIKNAZ; yüz YUVARLAK, dolgun yanaklı, temiz traşlı. Bordo tişört ve belden siyah önlük aynı. Geri kalan her şey istemdeki gibi.
+```

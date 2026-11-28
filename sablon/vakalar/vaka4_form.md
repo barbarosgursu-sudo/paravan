@@ -347,16 +347,16 @@ Sadık yakalandı; dolabında 60.000 ₺, cebinde faturasız telefon (üç kurba
 | Kart afişi + kapak + masa kartı | adım 8 (G) |
 
 **Yeni yan karakterlerin görünüşü** 🟢 (benzerlerinden ayrışır):
-- **Feraye:** 60'larında, tombul, neşeli; simsiyah boyalı kabarık saç, kalın sürme, koyu mor ruj; mor kadife şal, iri
-  renkli boncuk kolyeler, her parmağında yüzük. *(Nadide bembeyaz topuz, Müjgan platin, Lâl gümüş kısa — siyah kabarık
+- **Feraye:** 60'larında, tombul, neşeli; simsiyah boyalı, dümdüz, uzun, ortadan ayrılmış saç, alnında ince işlemeli bir saç bandı (28 Kasım 2026, benzerlik: V2 Saadet'in kabarık bukleli saçından ve kadifesinden ayrışsın); kalın sürme, koyu mor ruj; mor, ince yünlü, iri desenli (şal deseni) saçaklı şal, iri
+  renkli boncuk kolyeler, her parmağında yüzük. *(Nadide bembeyaz topuz, Müjgan platin, Lâl gümüş kısa — siyah dümdüz uzun
   ayrışır.)*
-- **Sadık:** 26, ince uzun, sessiz; kısa düzgün siyah saç, temiz traşlı, hafif gülümseme; beyaz gömlek kolları kıvrık,
+- **Sadık:** 26, kısa boylu, TIKNAZ, sessiz; YUVARLAK, dolgun yanaklı yüz, omuz boyu düz SİYAH saç ensede AT KUYRUĞU, temiz traşlı, hafif gülümseme (28 Kasım 2026, Oğuz Bey: altı resim denemesi Ercan, Kaan, Kenan'a benzedi; ince uzun kalıp bırakıldı; kıvırcık saç Sedat'a benzedi, at kuyruğuna döndü); koyu BORDO düz tişört,
   siyah garson önlüğü (belden), elinde tepsi. Kimsenin dikkatini çekmeyen yüz.
-- **Tarık Bey:** 40'larında, yakışıklı ve bunun farkında; uzun yüzlü; güneşten açılmış kumral saç tepede küçük topuz, bakımlı kısa sakal (28 Kasım 2026, benzerlik: Cengo'dan ayrışsın); krem keten gömlek
-  (yakası açık), bilekte tespih-bileklik, elinde yeşil smoothie. Kitap kapağı gülümsemesi.
-- **Rana:** 30'larında; siyah saç tek kalın örgüyle omzundan önüne, koyu göz makyajı, koyu yeşil dantel bluz (28 Kasım 2026, benzerlik: V6 Eylül'den ayrışsın), uzun koyu yeşil etek,
+- **Tarık Bey:** 40'larında, yakışıklı ve bunun farkında; uzun yüzlü; kafası USTURAYLA TRAŞLI ve parlak, İRİ, kalın SİYAH çerçeveli gözlük, güneşten yanmış ten, TEMİZ TRAŞLI yüz (28 Kasım 2026, Oğuz Bey: dört resim denemesi Cengo'ya ve Nihat'a benzedi; topuz ve sakal kalktı); krem keten gömlek
+  (yakası kapalı), bilekte tespih-bileklik, elinde yeşil smoothie. Kitap kapağı gülümsemesi.
+- **Rana:** 30'larında; siyah saç tek kalın örgüyle omzundan önüne, alnında düz, kalın KÂKÜL; KÖŞELİ, sivri çeneli yüz, SOLGUN ten, kalın düz kaşlar, ince dudaklar, koyu MOR ruj, burnunda küçük gümüş HALKA (28 Kasım 2026, resim benzerliği: Peri'den ayrışsın), koyu göz makyajı, koyu yeşil dantel bluz (28 Kasım 2026, benzerlik: V6 Eylül'den ayrışsın), uzun koyu yeşil etek,
   gümüş ay kolyesi, elinde tarot destesi. Gotik-boho; çekici ama mat (Peri'yi gölgelemez).
-- **Zerrin:** 50'lerinde, kafe sahibi; kısa kır saç, gözlük başının üstünde, çizgili tişört üstüne kot önlük, kolları
+- **Zerrin:** 50'lerinde, kafe sahibi; kısa, dik, BAKIR KIZILINA boyalı saç (28 Kasım 2026, resim benzerliği: Nadide, Müzeyyen, Bahar'dan ayrışsın), iri renkli küpeler, gözlük başının üstünde, çizgili tişört üstüne kot önlük, kolları
   sıvalı, omzunda bez.
 - **Şebnem Hanım:** 40'larında, televizyon yüzü; açık kumral, çene hizasında küt kesim saç (Gizem'in bal rengi kâkülünden ayrılsın diye), kalın makyaj, programın beyaz aşçı önlüğü
   (yazısız), elinde dokunulmamış bir tahta kaşık.

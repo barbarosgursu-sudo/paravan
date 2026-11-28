@@ -2,6 +2,14 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**28 Kasım 2026, 19:30 — PARTİ 1 SÜRÜYOR: 8/20 ONAYLI** (G1–G5 kartlar, G6 Feraye, G7 Sadık, G8 Tarık; el onayı bekliyor).
+Benzerlik aracı konuklarda çok takıldı; görünüşler değişti (form §16, diyalog anlatısı, `adaylar.tsv`):
+Feraye (Saadet'e) → düz uzun siyah saç, saç bandı, desenli şal (G6z seçildi, gri-mavi) · Sadık (Ercan, Kaan, Kenan, Sedat'a; Oğuz Bey:
+"kıvırcık, tıknaz yap") → tıknaz, yuvarlak yüz, ensede at kuyruklu siyah saç, bordo tişört, belden önlük (G7z seçildi, açık bej) ·
+Tarık (Cengo, Nihat'a; Oğuz Bey: "traşlı kafalı, büyük siyah gözlüklü") → traşlı kafa, iri siyah gözlük, sakalsız (G8z seçildi, açık bej) ·
+Rana (Peri'ye) → kâkül, köşeli yüz, solgun ten, burun halkası · Zerrin (Nadide, Müzeyyen'e) → bakır kızılı kısa saç. Rana, Zerrin, Şebnem
+ve mekânlar kuyrukta.
+
 **28 Kasım 2026, akşam — PARTİ 1 İSTEMLERİ HAZIR (26 dosya, G1–G20, konuklarda zemin denemesi `z`), `istem_kontrol.sh` çıkış 0.**
 5 kıyafet kartı (Peri `kase`, `kase_acik`; Cengo `deri`; Gizem `kadife4`, `kirmizi`), 6 konuk temeli (Feraye, Sadık, Tarık, Rana,
 Zerrin, Şebnem), 9 mekân (A30, A30b–d, A31–A35). Satır dökümü `satir_resim.md` (OTO 15 · İŞ 0 · SOR 0), benzerlik `arac_benzerlik.js 4`

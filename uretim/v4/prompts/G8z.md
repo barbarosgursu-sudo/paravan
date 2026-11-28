@@ -51,3 +51,30 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Resim benzerliği (28 Kasım 2026): Cengo'ya çok yakın (KALDI 1,93; saç koyu kahve çıktı, yüz Cengo'nunki gibi). Görünüş değişti (form §16):
+saç BAL SARISI (güneşten açılmış), tepede küçük topuz; açık MAVİ gözler; güneşten yanmış ten; kısa, bakımlı, sarı-kumral sakal; yüz uzun, ince, keskin burunlu.
+
+```text
+DÜZELTME: Saç koyu DEĞİL: güneşten açılmış BAL SARISI, tepede küçük bir topuz, yanlar kısa. Gözler açık MAVİ. Ten güneşten yanmış, bronz. Sakal kısa, bakımlı, SARI-KUMRAL. Yüz UZUN, ince, keskin burunlu, çenesi sivri; Cengo'nun geniş, kare, koyu sakallı yüzüne hiç benzemiyor. Geri kalan her şey istemdeki gibi.
+```
+
+## Düzeltme 2
+
+Resim benzerliği (28 Kasım 2026): sarı saçla da Cengo'ya yakın (KALDI 1,82; baş ve beden). Görünüş yine değişti (form §16, diyalog
+anlatısı, `adaylar.tsv`): SAKAL YOK, temiz traşlı; gömleğin yakası kapalı (göğüs açık değil).
+
+```text
+DÜZELTME (Düzeltme 1'in üstüne): SAKAL YOK, BIYIK YOK: yüz TEMİZ TRAŞLI, pürüzsüz. Saç bal sarısı, tepede küçük topuz; gözler açık mavi; ten bronz; yüz uzun, ince, keskin burunlu. Keten gömleğin düğmeleri yakaya kadar KAPALI; göğüs görünmüyor. Geri kalan her şey istemdeki gibi.
+```
+
+## Düzeltme 3
+
+Oğuz Bey'in kararı (28 Kasım 2026): dört denemede Cengo'ya ve V8 Nihat'a benzedi (KALDI 1,62–1,93). Kalıp değişti (form §16, diyalog
+anlatısı, `adaylar.tsv`): kafa usturayla TRAŞLI, İRİ SİYAH çerçeveli gözlük; topuz ve sakal yok.
+
+```text
+DÜZELTME (öncekilerin yerine geçer): Kafası USTURAYLA TRAŞLI: hiç saç yok, kafa derisi parlak, güneşten bronz. Topuz YOK, sakal YOK, bıyık YOK; yüz temiz traşlı. Gözlerinde İRİ, KALIN, SİYAH çerçeveli, dikdörtgen bir gözlük (camlar şeffaf, gözler görünüyor). Yüz uzun, keskin burunlu. Krem keten gömleğin düğmeleri yakaya kadar kapalı. Bilekte ahşap tespih-bileklik, kitap kapağı gibi parlak gülümseme. Geri kalan her şey istemdeki gibi.
+```

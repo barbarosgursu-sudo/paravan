@@ -53,3 +53,12 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Resim benzerliği (28 Kasım 2026): iki denemede Peri'ye benzedi (KALDI 1,66–1,75; yüz). Görünüş değişti (form §16): alnında düz, kalın
+KÂKÜL; köşeli, sivri çeneli yüz; solgun ten; kalın düz kaşlar; ince dudaklar; koyu mor ruj; burnunda küçük gümüş halka. Örgü, bluz, etek, kolye aynı.
+
+```text
+DÜZELTME: Yüz Peri'ye BENZEMESİN: yüz KÖŞELİ, sivri çeneli, elmacık kemikleri keskin; ten SOLGUN, açık; kaşlar KALIN ve DÜZ; dudaklar İNCE, koyu MOR rujlu; burnunun bir kanadında küçük gümüş bir HALKA. Alnında DÜZ, KALIN, kaşlarına kadar inen siyah bir KÂKÜL; saçın geri kalanı yine tek kalın örgüyle omzunun önünde. Kırmızı ruj, dalgalı saç YOK. Geri kalan her şey istemdeki gibi.
+```

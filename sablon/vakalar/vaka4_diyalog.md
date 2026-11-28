@@ -80,7 +80,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ⚙ Kural 21c: pencere önünü duyan ve rafın yanındaki — Tarık da Sadık da. Sadık ekranda: servisi ve rafı kendisi söyler.
 
 *Cihangir. Dik bir yokuş; bir apartmanın altında, birkaç basamakla inilen bir kafe kapısı.* {arka: A31, mekan}
-*İçeride ince uzun, siyah önlüklü genç bir garson; elinde tepsi.* {gir: sadik, gi: tepsi, ekran: sadik}
+*İçeride tıknaz, at kuyruklu, siyah önlüklü genç bir garson; elinde tepsi.* {gir: sadik, gi: tepsi, ekran: sadik}
 **SADIK [normal]:** Hoş geldiniz. Ben Sadık. Feraye Hanım'ın dedektifleri siz misiniz? Buyurun, içeri. {gir: sadik, kime: peri, ekran: peri+sadik, yuz: peri.normal}
 *Peri basamakları inip içeri giriyor: alçak tavanlı bir bodrum, sokağa bakan geniş bir pencere, önünde üç masa. Duvarda bir kitap rafı.* {arka: A30, mekan}
 **PERİ [merakli]:** Telefonum çekmiyor. {gir: sadik, gi: normal, kime: sadik, ekran: peri+sadik}
@@ -102,7 +102,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ⚙ akış: Kafenin önündeki yokuş; Tarık telefonuna video çekerken. Peri ve Cengo yanına gider.
 ⚙ Kural 21c: sır yalnız kafede telefonda söylendi (Tarık ya da Sadık duyabilir; tarot değil). Ödeme Tarık'ı kurban gösterir; kendi parasını kendi de alabilir. Şebnem burada duyulur (E'nin adı, K18).
 
-*Kafenin önündeki yokuş. Topuzlu, sakallı, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor.* {gir: tarik, gi: telefon, ekran: tarik}
+*Kafenin önündeki yokuş. Kafası traşlı, iri siyah gözlüklü, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor.* {gir: tarik, gi: telefon, ekran: tarik}
 **TARIK [ofkeli]:** …ve o kadın sırrımı falında söyledi! Takipçilerim bilsin, Cihangir bilsin! {kime: peri, ekran: peri+tarik, yuz: peri.normal}
 **CENGO [normal]:** Tarık Bey. Feraye Abla'nın işine bakıyoruz. Bir dakikanız var mı? {kime: tarik, ekran: cengo+tarik, yuz: tarik.ofkeli}
 **TARIK [ofkeli]:** O kadının işine mi? Siz de mi onun adamısınız? {kime: cengo, ekran: cengo+tarik, yuz: cengo.normal}
@@ -147,7 +147,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ⚙ Kural 21c: Tarık'ın borcu onu şüpheli gösterir; akşam vardiyası Sadık'ın işi (masum açıklama). Rana'nın yasağı girişte zaten söylendi.
 
 *Sabah. Kuytu'nun basamakları.* {arka: A31, mekan}
-*Tezgâhta kısa kır saçlı, kot önlüklü bir kadın kahve çekiyor; gözlüğü başının üstünde.* {arka: A30c, gir: zerrin, gi: normal, ekran: zerrin}
+*Tezgâhta kısa kızıl saçlı, kot önlüklü bir kadın kahve çekiyor; gözlüğü başının üstünde.* {arka: A30c, gir: zerrin, gi: normal, ekran: zerrin}
 **PERİ [normal]:** Zerrin Hanım? Feraye Hanım'ın işi için geldik. {gir: zerrin, kime: zerrin, ekran: peri+zerrin, yuz: zerrin.normal}
 **ZERRİN [normal]:** Feraye anlattı. Sorun bakalım, öğütücü bitene kadar. {kime: peri, ekran: peri+zerrin, yuz: peri.normal}
 **CENGO [kas]:** Tarık Bey'i anlat. Her gün buradaymış. {ekran: cengo+zerrin, yuz: zerrin.normal}

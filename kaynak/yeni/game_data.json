@@ -4743,7 +4743,7 @@
               },
               {
                 "k": "not",
-                "m": "İçeride ince uzun, siyah önlüklü genç bir garson; elinde tepsi.",
+                "m": "İçeride tıknaz, at kuyruklu, siyah önlüklü genç bir garson; elinde tepsi.",
                 "gir": "sadik",
                 "gi": "tepsi",
                 "ekran": "sadik"
@@ -4875,7 +4875,7 @@
             "satirlar": [
               {
                 "k": "not",
-                "m": "Kafenin önündeki yokuş. Topuzlu, sakallı, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor.",
+                "m": "Kafenin önündeki yokuş. Kafası traşlı, iri siyah gözlüklü, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor.",
                 "gir": "tarik",
                 "gi": "telefon",
                 "ekran": "tarik"
@@ -5121,7 +5121,7 @@
               {"k": "not", "m": "Sabah. Kuytu'nun basamakları.", "arka": "A31", "mekan": true},
               {
                 "k": "not",
-                "m": "Tezgâhta kısa kır saçlı, kot önlüklü bir kadın kahve çekiyor; gözlüğü başının üstünde.",
+                "m": "Tezgâhta kısa kızıl saçlı, kot önlüklü bir kadın kahve çekiyor; gözlüğü başının üstünde.",
                 "arka": "A30c",
                 "gir": "zerrin",
                 "gi": "normal",
