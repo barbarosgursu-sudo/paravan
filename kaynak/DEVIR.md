@@ -8,6 +8,11 @@
 
 ---
 
+> ## 🖼️ ORTAKTAN NOT — VAKA 4 RESİMLERİ BAŞLADI (28 Kasım 2026 akşam, Oğuz Bey'in bilgisayarı)
+> V4 üretimi Oğuz Bey'in bilgisayarında (aynı anda üretme). Parti 1 istemleri hazır: G1–G20 (26 dosya) — 5 kart (Peri `kase`/`kase_acik`,
+> Cengo `deri`, Gizem `kadife4`/`kirmizi`), 6 konuk temeli, 9 mekân (A30, A30b–d, A31–A35); büro ortak A6/A7/A8. `istem_kontrol.sh` çıkış 0,
+> satır dökümü İŞ 0 · SOR 0, benzerlik GEÇTİ. Tablo `sablon/vakalar/vaka4_gorsel.md`; ayrıntı `uretim/v4/DURUM.md`, `LISTE.md`.
+
 > ## 🔎 ORTAKTAN NOT — VAKA 4 RESİMLERİ ÖNCESİ DENETİM (28 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > V4 metni V6–V8 kurallarıyla denetlendi: doğrulayıcı PASS, kapı V4 hikâye GEÇTİ, 8 test. Düzeltilen: **benzerlik bütün vakalarla** —
 > Rana (V6 Eylül'e) → siyah saç tek kalın örgü, koyu yeşil dantel bluz; Tarık (Cengo'ya) → uzun yüz, güneşten açılmış kumral saç (form,
