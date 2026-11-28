@@ -2,6 +2,12 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**29 Kasım 2026, 01:00 — PARTİ 3 TAMAM: 87/87 ONAYLI, el onayı G31–G87 (Oğuz Bey; G85 kişisiz).** Kalsın (`vaka4_kapi.md`):
+G36, G37 (paltosuz Peri, tarz), G54 (Feraye, benzerlik Bahar), G55 (Rana, benzerlik Peri), G60, G61 (Şebnem, benzerlik), G77 (tarz).
+El onayında Oğuz Bey'in iki düzeltmesi: G48 Gizem'in saçı tutan sol elinde parmak sırası (başparmak omuz tarafında) → yeniden üretildi;
+G77 Peri'nin çizmesi SAĞ ayakta, SOL ayak çıplak (K70 ile süreklilik) → yeniden üretildi. Afiş G87 düzeltmeyle (şüpheliler düz sıra).
+Sırada `göm`: paket (kesim), boylar (GOMME-13), `kart_v4`, `masa_v4`, portreler, poz kaydı, resim kapısı.
+
 **28 Kasım 2026, 22:30 — PARTİ 3 İSTEMLERİ (G31–G87, 57 resim) onaylandı (Oğuz Bey), döngü başladı.** Satır dökümü konuk
 görünüşleri değiştikten sonra yeniden alındı. Formda olmayan, onaylı: K78'de Şebnem ev hâlinde hırkalı; K75 sade amblemsiz karakol;
 Cengo şallı figürü yok (yalnız K65, K69); K71'de Gizem öne çıkar (form istisnası).
