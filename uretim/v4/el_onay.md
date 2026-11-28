@@ -13,3 +13,4 @@ El sayfasına (python kaynak/arac_el.py --sayfa V4 G<n>) bakılıp her elin kend
 - G8 311ee569f525
 - G9 6091eea70e3c
 - G10 34c2bfe0c026
+- G11 afd0c35a161a

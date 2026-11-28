@@ -2,6 +2,10 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**28 Kasım 2026, 21:20 — PARTİ 1 TAMAM: 20/20 ONAYLI, el onayı G1–G11 (Oğuz Bey).** G11 Şebnem = G11z (açık bej; tarz +0,024,
+benzerlik ŞÜPHELİ 1,48 Ayla → Oğuz Bey "kalsın", `vaka4_kapi.md`). Sırada Parti 2: Peri `kase`/`kase_acik`, Cengo `deri`, Gizem
+`kadife4`/`kirmizi` temel figürleri karttan; 6 konuğun kıyafet kartları.
+
 **28 Kasım 2026, 21:00 — PARTİ 1: 19/20 ONAYLI, el onayı G1–G10 (Oğuz Bey).** Mekânlar G12–G20 onaylı (G16/G17 bodrum kapısı
 düzeltmesiyle: basamaklar aşağı iner). Kalan: G11 Şebnem. Şebnem yedi denemede Müzeyyen, Jale, Peri, V7 Süheyla, Ayla'ya benzedi; Oğuz Bey'in
 verdiği bir resimdeki TİP sözle tarif edildi (yüz özgün, gerçek kişinin resmi referans DEĞİL): kısa, dağınık, dikilmiş sapsarı saç, gözlük
