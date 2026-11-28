@@ -37,3 +37,24 @@ Formda olmayan ve tam boy kart için seçilen: Gizem `kadife4` beyaz kanvas spor
 | G20 | arka plan | Cihangir merdivenleri, akşam: tırabzanlı dik taş basamaklar (kapak V4) | `A35` | — |
 
 **Satır dökümü:** `satir_resim.md` (dört kapı yolu: 0 soz dogru, 1 aksam zayif, 2 ilham tarik, 3 cozmez4 rana; OTO 15 · İŞ 0 · SOR 0).
+
+## Parti 2 (28 Kasım 2026): temel figürler karttan, konukların kıyafet kartları
+
+Zeminler `zemin.tsv` (kart ve temellerden `arac_zemin.py`; Peri, Cengo, Gizem açık bej). İstemler `uret_istem_parti2.py`, `istem_kontrol.sh` çıkış 0.
+Gizem'in `kadife4` hâlleri (`kadife4_isveli`, `kadife4_kahve`) Parti 3'te kart G4'ten; oyunda düz `gizem.kadife4` satırı yok.
+Konuk kartlarının belden aşağısı formda yok, Oğuz Bey'in onayına: Feraye uzun koyu elbise + siyah babet · Sadık siyah pantolon +
+siyah ayakkabı · Tarık açık bej keten pantolon + kahverengi loafer · Rana uzun koyu yeşil etek + siyah kısa bot · Zerrin koyu gri
+pantolon + siyah spor ayakkabı · Şebnem siyah pantolon + siyah aşçı ayakkabısı.
+
+| # | tür | ne | anahtar | bekler |
+|---|---|---|---|---|
+| G21 | figür | Peri, deve tüyü kaşe palto + kırmızı eşarp, normal (temel; açık bej) | `peri.kase.normal` | G1 |
+| G22 | figür | Peri, kısa siyah triko elbise, paltosuz, normal (temel; açık bej) | `peri.kase_acik.normal` | G2 |
+| G23 | figür | Cengo, kahverengi deri ceket + nazar boncuğu, normal (temel; açık bej) | `cengo.deri.normal` | G3 |
+| G24 | figür | Gizem, kırmızı elbise (bu kıyafetin temeli; açık bej) | `gizem.kirmizi` | G5 |
+| G25 | kıyafet kartı | Feraye Hanım (tam boy) | — | G6 |
+| G26 | kıyafet kartı | Sadık (tam boy) | — | G7 |
+| G27 | kıyafet kartı | Tarık Bey (tam boy) | — | G8 |
+| G28 | kıyafet kartı | Rana (tam boy) | — | G9 |
+| G29 | kıyafet kartı | Zerrin (tam boy) | — | G10 |
+| G30 | kıyafet kartı | Şebnem Hanım (tam boy) | — | G11 |

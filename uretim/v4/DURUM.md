@@ -2,6 +2,8 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**28 Kasım 2026, 21:45 — PARTİ 2 İSTEMLERİ (G21–G30) onaylandı (Oğuz Bey), döngü başladı.** Zeminler `zemin.tsv`.
+
 **28 Kasım 2026, 21:20 — PARTİ 1 TAMAM: 20/20 ONAYLI, el onayı G1–G11 (Oğuz Bey).** G11 Şebnem = G11z (açık bej; tarz +0,024,
 benzerlik ŞÜPHELİ 1,48 Ayla → Oğuz Bey "kalsın", `vaka4_kapi.md`). Sırada Parti 2: Peri `kase`/`kase_acik`, Cengo `deri`, Gizem
 `kadife4`/`kirmizi` temel figürleri karttan; 6 konuğun kıyafet kartları.

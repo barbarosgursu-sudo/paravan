@@ -28,3 +28,13 @@ denemeleri listede yok (seçilen `G<n>.png` olur). Kart afişi ve masa kartı g�
 | G18 | arka plan | Dizi stüdyosu mutfak dekoru: ışıklar, bakır tencerede karnıyarık | `A33` | (istemde) | Parti 1 |
 | G19 | arka plan | Kuytu'nun arka avlusu: telve bidonları, taş zemin, saksılar | `A34` | (istemde) | Parti 1 |
 | G20 | arka plan | Cihangir merdivenleri, akşam: tırabzanlı dik taş basamaklar (kapak V4) | `A35` | (istemde) | Parti 1 |
+| G21 | figür | Peri, deve tüyü kaşe palto + kırmızı eşarp, normal (temel; açık bej) | `peri.kase.normal` | (istemde) | Parti 2 |
+| G22 | figür | Peri, kısa siyah triko elbise, paltosuz, normal (temel; açık bej) | `peri.kase_acik.normal` | (istemde) | Parti 2 |
+| G23 | figür | Cengo, kahverengi deri ceket + nazar boncuğu, normal (temel; açık bej) | `cengo.deri.normal` | (istemde) | Parti 2 |
+| G24 | figür | Gizem, kırmızı elbise (bu kıyafetin temeli; açık bej) | `gizem.kirmizi` | (istemde) | Parti 2 |
+| G25 | kıyafet kartı | Feraye Hanım (tam boy) | — | (istemde) | Parti 2 |
+| G26 | kıyafet kartı | Sadık (tam boy) | — | (istemde) | Parti 2 |
+| G27 | kıyafet kartı | Tarık Bey (tam boy) | — | (istemde) | Parti 2 |
+| G28 | kıyafet kartı | Rana (tam boy) | — | (istemde) | Parti 2 |
+| G29 | kıyafet kartı | Zerrin (tam boy) | — | (istemde) | Parti 2 |
+| G30 | kıyafet kartı | Şebnem Hanım (tam boy) | — | (istemde) | Parti 2 |
