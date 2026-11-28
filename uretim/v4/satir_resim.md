@@ -13,15 +13,15 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 | EYLEM | V4_giris | not: Sabah. Büro. Peri masada, kaşe paltosu ve kırmızı eşarbıyla. Kapı çalınıyor; Cengo açıyor. İçeri tombul, simsiyah saçlı, mor şallı bir kadın | SR-M1: giriş/çıkış, bakış — figür ve ifadesi taşır |
 | JEST | V4_giris | gizem: (çay ocağından kahvelerle gelerek) Üç sade kahve. Köpüksüz olmuş, kusura bakmayın. | SR-M4: figür nesneyi gösteriyor (gizem.kadife4_kahve) |
 | EYLEM | V4_giris | not: Cengo kahvesini bitiriyor. Feraye fincanı alıp tabağına kapatıyor, ters çeviriyor. Fincan soğuyunca açıp içine bakıyor. | SR-M4: ekrandaki figür nesneyi gösteriyor |
-| EYLEM | V4_ipucu | not: İçeride ince uzun, siyah önlüklü genç bir garson; elinde tepsi. | SR-M4: ekrandaki figür nesneyi gösteriyor |
+| EYLEM | V4_ipucu | not: İçeride tıknaz, at kuyruklu, siyah önlüklü genç bir garson; elinde tepsi. | SR-M4: ekrandaki figür nesneyi gösteriyor |
 | DURUŞ | V4_ipucu | not: Peri basamakları inip içeri giriyor: alçak tavanlı bir bodrum, sokağa bakan geniş bir pencere, önünde üç masa. Duvarda bir kitap rafı. | sahibi: kalsın |
 | EYLEM | V4_ipucu | not: Peri pencerenin önündeki masada kalmış boş bir fincanı alıp içine bakıyor. | SR-M4: ekrandaki figür nesneyi gösteriyor |
 | EYLEM | V4_yuzlesme | not: Sadık kovayı boşaltıp tepsisiyle geri geliyor. | SR-M1: giriş/çıkış, bakış — figür ve ifadesi taşır |
 | JEST | V4_yuzlesme | sadik: (tepsiyi tutup gülümseyerek) Ben kahve taşırım, efendim. | SR-M2: yüz/bakış/ses jesti, ifade taşır (sadik.normal) |
 | JEST | V4_kapanis | peri: (alçak sesle, kendi kendine) Fala inanmıyorum. | SR-M2: yüz/bakış/ses jesti, ifade taşır (peri.salli.kiskanc) |
-| EYLEM | V4_ipucu | not: Kafenin önündeki yokuş. Topuzlu, sakallı, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor. | SR-M4: ekrandaki figür nesneyi gösteriyor |
+| EYLEM | V4_ipucu | not: Kafenin önündeki yokuş. Kafası traşlı, iri siyah gözlüklü, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor. | SR-M4: ekrandaki figür nesneyi gösteriyor |
 | JEST | V4_ipucu | tarik: (Peri'ye gülümseyerek) Siz bir videoma gelin. Işığınız çok güzel. | SR-M2: yüz/bakış/ses jesti, ifade taşır (tarik.normal) |
-| EYLEM | V4_ipucu | not: Çene hizasında küt saçlı, beyaz aşçı önlüklü bir kadın tencerenin başında; elinde tahta kaşık. | SR-M4: ekrandaki figür nesneyi gösteriyor |
+| EYLEM | V4_ipucu | not: Dağınık sarı saçlı, kırmızı yakalı aşçı ceketli bir kadın tencerenin başında; elinde tahta kaşık. | SR-M4: ekrandaki figür nesneyi gösteriyor |
 | EYLEM | V4_ipucu | not: Kafenin arka köşesi: mor örtülü bir masa, ters kapanmış fincanlar, yanık bir mum. Feraye tek başına oturuyor. | SR-M1: giriş/çıkış, bakış — figür ve ifadesi taşır |
 | JEST | V4_ipucu | peri: (fincana eğilip) O kuş değil. Balık. | SR-M4: figür nesneyi gösteriyor (peri.kase.fincan) |
 | JEST | V4_yuzlesme | tarik: Bakın, o numarayı kaç kere aradım! (telefonunu uzatıp numaraya bir daha basarak) | SR-M4: figür nesneyi gösteriyor (tarik.telefon) |
@@ -412,7 +412,7 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 
 ### sadik.tepsi (1 satır)
 
-- *anlatı*: İçeride ince uzun, siyah önlüklü genç bir garson; elinde tepsi.  _(dinliyor)_
+- *anlatı*: İçeride tıknaz, at kuyruklu, siyah önlüklü genç bir garson; elinde tepsi.  _(dinliyor)_
 
 ### sebnem.gergin (7 satır)
 
@@ -426,7 +426,7 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 
 ### sebnem.kasik (1 satır)
 
-- *anlatı*: Çene hizasında küt saçlı, beyaz aşçı önlüklü bir kadın tencerenin başında; elinde tahta kaşık.  _(dinliyor)_
+- *anlatı*: Dağınık sarı saçlı, kırmızı yakalı aşçı ceketli bir kadın tencerenin başında; elinde tahta kaşık.  _(dinliyor)_
 
 ### sebnem.normal (3 satır)
 
@@ -456,7 +456,7 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 
 ### tarik.telefon (2 satır)
 
-- *anlatı*: Kafenin önündeki yokuş. Topuzlu, sakallı, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor.  _(dinliyor)_
+- *anlatı*: Kafenin önündeki yokuş. Kafası traşlı, iri siyah gözlüklü, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor.  _(dinliyor)_
 - **tarik**: Bakın, o numarayı kaç kere aradım! (telefonunu uzatıp numaraya bir daha basarak)
 
 ### tarik.utanmis (5 satır)
@@ -469,7 +469,7 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 
 ### zerrin.normal (14 satır)
 
-- *anlatı*: Tezgâhta kısa kır saçlı, kot önlüklü bir kadın kahve çekiyor; gözlüğü başının üstünde.  _(dinliyor)_
+- *anlatı*: Tezgâhta kısa kızıl saçlı, kot önlüklü bir kadın kahve çekiyor; gözlüğü başının üstünde.  _(dinliyor)_
 - **peri**: Zerrin Hanım? Feraye Hanım'ın işi için geldik.  _(dinliyor)_
 - **zerrin**: Feraye anlattı. Sorun bakalım, öğütücü bitene kadar.
 - **cengo**: Tarık Bey'i anlat. Her gün buradaymış.  _(dinliyor)_

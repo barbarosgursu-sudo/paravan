@@ -58,3 +58,71 @@ pantolon + siyah spor ayakkabı · Şebnem siyah pantolon + siyah aşçı ayakka
 | G28 | kıyafet kartı | Rana (tam boy) | — | G9 |
 | G29 | kıyafet kartı | Zerrin (tam boy) | — | G10 |
 | G30 | kıyafet kartı | Şebnem Hanım (tam boy) | — | G11 |
+
+## Parti 3 (28 Kasım 2026): 3a ifadeler ve nesneli pozlar G31–G64 (satırların istediği — SATIR-35), 3b detaylar G65–G67, kareler G68–G86, kart afişi G87
+
+İstemler `uret_istem_parti3a.py`, `uret_istem_parti3b.py`; satır dökümü konuk görünüşleri değiştikten sonra yeniden alındı (İŞ 0 · SOR 0).
+Referanslar: `referanslar/peri_kase_bas.png` (G21'in baş kırpığı), `buro_a6.png` / `buro_a8.png` (ortak büro), şeritler
+`serit_feraye_tarik_rana_zerrin_sadik.jpg`, `serit_feraye_sadik_tarik_rana.jpg`; büro kapısı `../v6/referanslar/buro_koridor.jpg` (KAR-25).
+Hâl temelleri: `peri.telveli.kas` G38, `peri.salli.normal` G39. Formdaki Cengo şallı figürü satırlarda yok (yalnız K65, K69 karelerinde).
+`istem_kontrol.sh` çıkış 0.
+
+| # | tür | ne | anahtar | bekler |
+|---|---|---|---|---|
+| G31 | figür | Peri, kase, kaşı kalkık | `peri.kase.kas` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G32 | figür | Peri, kase, meraklı | `peri.kase.merakli` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G33 | figür | Peri, kase, mahcup (zayıf kanıt) | `peri.kase.utanmis` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G34 | figür | Peri, kase, boş fincanın içine bakıyor | `peri.kase.fincan` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G35 | figür | Peri, kase, tavandaki kameraya bakıyor | `peri.kase.kamera` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G36 | figür | Peri, kase_acik, kaşı kalkık | `peri.kase_acik.kas` | G2 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G37 | figür | Peri, kase_acik, meraklı | `peri.kase_acik.merakli` | G2 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G38 | figür | Peri, telveli, telveye bulanmış, kaşı kalkık (bu hâlin temeli) | `peri.telveli.kas` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır) |
+| G39 | figür | Peri, salli, telveli, mor şala sarınmış (bu hâlin temeli) | `peri.salli.normal` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır), G38 |
+| G40 | figür | Peri, salli, şallı, kaşı kalkık | `peri.salli.kas` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır), G39 |
+| G41 | figür | Peri, salli, şallı, kıskanç | `peri.salli.kiskanc` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır), G39 |
+| G42 | figür | Peri, salli, şallı, şaşırmış | `peri.salli.sasirmis` | G1 (kart), `referanslar/peri_kase_bas.png` (hazır), G39 |
+| G43 | figür | Cengo, deri, gülen | `cengo.deri.gulen` | G23, G3 (onaylı) |
+| G44 | figür | Cengo, deri, kaşı kalkık | `cengo.deri.kas` | G23, G3 (onaylı) |
+| G45 | figür | Cengo, deri, yumuşak | `cengo.deri.yumusak` | G23, G3 (onaylı) |
+| G46 | figür | Gizem, kadife4, işveli | `gizem.kadife4_isveli` | G4 (kart) |
+| G47 | figür | Gizem, kadife4, kahve tepsisi | `gizem.kadife4_kahve` | G4 (kart) |
+| G48 | figür | Gizem, kırmızı, işveli | `gizem.kirmizi_isveli` | G24 (onaylı temel) |
+| G49 | figür | Feraye Hanım, çökmüş (itiraf ediyor) | `feraye.cokmus` | G6 (onaylı temel) |
+| G50 | figür | Feraye Hanım, dertli (anlatıyor) | `feraye.dertli` | G6 (onaylı temel) |
+| G51 | figür | Feraye Hanım, fincana bakıp fal söylüyor | `feraye.fal` | G6 (onaylı temel) |
+| G52 | figür | Feraye Hanım, fincanı tabağına ters çeviriyor | `feraye.fincan` | G6 (onaylı temel) |
+| G53 | figür | Feraye Hanım, kaçamak (yüzüklerini çeviriyor) | `feraye.kacamak` | G6 (onaylı temel) |
+| G54 | figür | Feraye Hanım, öfkeli | `feraye.ofkeli` | G6 (onaylı temel) |
+| G55 | figür | Rana, alaycı | `rana.alayci` | G9 (onaylı temel) |
+| G56 | figür | Rana, tarot kartı karıştırıyor | `rana.kart` | G9 (onaylı temel) |
+| G57 | figür | Sadık, itiraf (yakalanmış) | `sadik.itiraf` | G7 (onaylı temel) |
+| G58 | figür | Sadık, ağzına kadar dolu telve kovası taşıyor | `sadik.kova` | G7 (onaylı temel) |
+| G59 | figür | Sadık, elinde tepsi | `sadik.tepsi` | G7 (onaylı temel) |
+| G60 | figür | Şebnem Hanım, gergin | `sebnem.gergin` | G11 (onaylı temel) |
+| G61 | figür | Şebnem Hanım, elinde tahta kaşık | `sebnem.kasik` | G11 (onaylı temel) |
+| G62 | figür | Tarık Bey, öfkeli | `tarik.ofkeli` | G8 (onaylı temel) |
+| G63 | figür | Tarık Bey, elinde telefon ve yeşil smoothie | `tarik.telefon` | G8 (onaylı temel) |
+| G64 | figür | Tarık Bey, mahcup (itiraf) | `tarik.utanmis` | G8 (onaylı temel) |
+| G65 | detay | Detay: Feraye'nin telefonu, ekranda bir mesaj balonu | `D11` | referanslardaki onaylı resimler |
+| G66 | detay | Detay: tarot kartı, yıldırım çarpmış kule | `D12` | referanslardaki onaylı resimler |
+| G67 | detay | Detay: tezgâhın altında boş alüminyum lokanta kabı | `D13` | referanslardaki onaylı resimler |
+| G68 | ara kare | Dördüncü duvar: Cengo doğrudan kameraya bakıyor; arkada Feraye fincanla, Peri eşarbına dokunuyor | `K60` | referanslardaki onaylı resimler |
+| G69 | ara kare | Giriş (çekicilik): Peri paltosuz, kısa siyah triko elbise, bacak bacak üstüne; Feraye bakıyor; Cengo | `K61` | referanslardaki onaylı resimler |
+| G70 | ara kare | Salı akşamı kafe: Feraye, Tarık, Rana, Zerrin pencere önünde; Sadık tepsiyle; Peri ve Cengo karşılarında | `K62` | referanslardaki onaylı resimler |
+| G71 | ara kare | Yüzleşme: Sadık'ın önlük cebi titriyor, tepsideki fincanlar şıngırdıyor (yakın) | `K63` | referanslardaki onaylı resimler |
+| G72 | ara kare | Yüzleşme: herkes Sadık'a dönmüş; Sadık tepsiyi bırakıp arka kapıya koşuyor | `K64` | referanslardaki onaylı resimler |
+| G73 | ara kare | Kovalamaca 1: Cengo mor şala dolanmış, yere kapaklanmış; şal başında, boncuk alnında | `K65` | referanslardaki onaylı resimler |
+| G74 | ara kare | Kovalamaca 2: Peri telve yığınının içinde oturmuş, devrik bidon; Sadık kaçıyor | `K66` | referanslardaki onaylı resimler |
+| G75 | ara kare | Kovalamaca 3: Peri tırabzandan kayarak iniyor, telveli; aşağıda Sadık | `K67` | referanslardaki onaylı resimler |
+| G76 | ara kare | Kovalamaca 4: Peri'nin çizmesi havada, Sadık'ın kafasına iniyor; telefon basamaklarda | `K68` | referanslardaki onaylı resimler |
+| G77 | ara kare | Kovalamaca sonu: şallı Cengo Sadık'ın üstünde oturuyor; Peri tek çizmeyle, çenesi havada | `K69` | referanslardaki onaylı resimler |
+| G78 | ara kare | Karar sorusu (seçim karesi): Feraye şalı Peri'nin telveli omuzlarına atıyor, telveye eğilmiş | `K70` | referanslardaki onaylı resimler |
+| G79 | ara kare | Kapanış: Gizem kapıda kırmızı elbiseyle; Peri şala sarınmış masada | `K71` | referanslardaki onaylı resimler |
+| G80 | ara kare | Kapanış: Cengo sessiz, Gizem'e sonra Peri'nin eşarbına bakıyor | `K72` | referanslardaki onaylı resimler |
+| G81 | ara kare | Kapanış (bağ düşük): nazar boncuğu Peri'nin masasında; Cengo kapıda çıkıyor | `K73` | referanslardaki onaylı resimler |
+| G82 | ara kare | Kapanış (bağ yüksek): Cengo Peri'nin fincanını tabağına kapatıyor; Peri bakıyor; Gizem arkada | `K74` | referanslardaki onaylı resimler |
+| G83 | ara kare | Karar (polise teslim): karakol; masada zarflar ve telefon; Sadık bir polisin yanında; Tarık ve Şebnem ifade veriyor | `K75` | referanslardaki onaylı resimler |
+| G84 | ara kare | Karar (uzaklaştır): sabah Cihangir; kapının eşiğinde isimsiz zarf; arkada Sadık sırt çantasıyla merdivenlerden iniyor | `K76` | referanslardaki onaylı resimler |
+| G85 | ara kare | Karar (dosyayı sakla): büro; Peri'nin çekmecesi yarı açık, içinde Sadık'ın telefonu; masada zarf | `K77` | referanslardaki onaylı resimler |
+| G86 | ara kare | Karar (gerçeği söyle): Şebnem'in kapısında Peri zarfını uzatıyor; Şebnem alıyor, yüzünde rahatlama | `K78` | referanslardaki onaylı resimler |
+| G87 | kart afişi | Kart afişi: Falcı | `KART_V4` | referanslardaki onaylı resimler · GOMME-21…27, BILGI-14…16: kadro = Peri, Cengo + müşteri Feraye + üç şüpheli (Sadık, Tarık, Rana); şüpheliler eşit; yöntem nesneleri yasak; Peri'nin dekolteli temeli verilmez (baş kırpığı + kart). |

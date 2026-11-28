@@ -2,6 +2,10 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**28 Kasım 2026, 22:30 — PARTİ 3 İSTEMLERİ (G31–G87, 57 resim) onaylandı (Oğuz Bey), döngü başladı.** Satır dökümü konuk
+görünüşleri değiştikten sonra yeniden alındı. Formda olmayan, onaylı: K78'de Şebnem ev hâlinde hırkalı; K75 sade amblemsiz karakol;
+Cengo şallı figürü yok (yalnız K65, K69); K71'de Gizem öne çıkar (form istisnası).
+
 **28 Kasım 2026, 21:50 — PARTİ 2 TAMAM: 10/10 ONAYLI, el onayı G21–G30 (Oğuz Bey).** G21 Peri kase, G22 Peri kase_acik (tarz üç
 denemede ŞÜPHELİ +0,015 → kalsın), G23 Cengo deri, G24 Gizem kirmizi, G25–G30 konuk kartları (G30 Şebnem benzerlik ŞÜPHELİ 1,55 Ayla →
 kalsın; G29 Zerrin kartında baştaki gözlük çıkmadı, kart yalnız belden aşağısı için, kalsın). Sırada Parti 3: ifadeler (satırların
