@@ -358,8 +358,7 @@ Sadık yakalandı; dolabında 60.000 ₺, cebinde faturasız telefon (üç kurba
   gümüş ay kolyesi, elinde tarot destesi. Gotik-boho; çekici ama mat (Peri'yi gölgelemez).
 - **Zerrin:** 50'lerinde, kafe sahibi; kısa, dik, BAKIR KIZILINA boyalı saç (28 Kasım 2026, resim benzerliği: Nadide, Müzeyyen, Bahar'dan ayrışsın), iri renkli küpeler, gözlük başının üstünde, çizgili tişört üstüne kot önlük, kolları
   sıvalı, omzunda bez.
-- **Şebnem Hanım:** 40'larında, televizyon yüzü; açık kumral, çene hizasında küt kesim saç (Gizem'in bal rengi kâkülünden ayrılsın diye), kalın makyaj, programın beyaz aşçı önlüğü
-  (yazısız), elinde dokunulmamış bir tahta kaşık.
+- **Şebnem Hanım:** 40'larında, televizyon yüzü; açık tenli, sıcak, geniş gülümsemeli; KISA, DAĞINIK, havaya DİKİLMİŞ, platine yakın SAPSARI saç; gözlük yok; programın beyaz, çift sıra düğmeli AŞÇI CEKETİ, yakası ve manşetleri KIRMIZI (yazısız, isimsiz); kollar göğüste kavuşturulmuş (28 Kasım 2026, Oğuz Bey: yedi resim denemesi Müzeyyen, Jale, Peri ve V7 Süheyla'ya benzedi; tip sözle tarif edildi, yüz özgün), elinde dokunulmamış bir tahta kaşık.
 
 **Kişiler (künye):**
 

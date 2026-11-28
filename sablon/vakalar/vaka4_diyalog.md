@@ -167,7 +167,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ⚙ Kural 21c: akşam sırrı Tarık'ı aklar; o saatte kafede Sadık da Rana da olabilir mi — Rana'nın tarot yolu burada kapanmaz.
 
 *Bir dizi stüdyosu. Işıkların altında sahte bir mutfak; bakır tencerede dokunulmamış bir karnıyarık.* {arka: A33, mekan}
-*Çene hizasında küt saçlı, beyaz aşçı önlüklü bir kadın tencerenin başında; elinde tahta kaşık.* {gir: sebnem, gi: kasik, ekran: sebnem}
+*Dağınık sarı saçlı, kırmızı yakalı aşçı ceketli bir kadın tencerenin başında; elinde tahta kaşık.* {gir: sebnem, gi: kasik, ekran: sebnem}
 **CENGO [normal]:** Şebnem Hanım. Setin çaycısı tanıdığım; bizi o içeri aldı. {gir: sebnem, kime: sebnem, ekran: cengo+sebnem, yuz: sebnem.gergin}
 **ŞEBNEM [gergin]:** Mesaj geldiğini Tarık mı söyledi? Kimseye söylemeyecekti. {kime: cengo, ekran: cengo+sebnem, yuz: cengo.normal}
 **PERİ [normal]:** Feraye Hanım'ın işine bakıyoruz. Size gelen mesajı soracağız. {ekran: peri+sebnem, yuz: sebnem.gergin}

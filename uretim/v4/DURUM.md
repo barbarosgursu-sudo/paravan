@@ -2,6 +2,12 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**28 Kasım 2026, 21:00 — PARTİ 1: 19/20 ONAYLI, el onayı G1–G10 (Oğuz Bey).** Mekânlar G12–G20 onaylı (G16/G17 bodrum kapısı
+düzeltmesiyle: basamaklar aşağı iner). Kalan: G11 Şebnem. Şebnem yedi denemede Müzeyyen, Jale, Peri, V7 Süheyla, Ayla'ya benzedi; Oğuz Bey'in
+verdiği bir resimdeki TİP sözle tarif edildi (yüz özgün, gerçek kişinin resmi referans DEĞİL): kısa, dağınık, dikilmiş sapsarı saç, gözlük
+yok, kırmızı yakalı/manşetli beyaz aşçı ceketi, kollar kavuşturulmuş. Son tur: tarz düzeltmesi (Düzeltme 5) üretimde.
+Seçilen zeminler: G6 gri-mavi (G6z), G7 açık bej (G7z), G8 açık bej (G8z), G9 açık bej, G10 açık bej.
+
 **28 Kasım 2026, 19:30 — PARTİ 1 SÜRÜYOR: 8/20 ONAYLI** (G1–G5 kartlar, G6 Feraye, G7 Sadık, G8 Tarık; el onayı bekliyor).
 Benzerlik aracı konuklarda çok takıldı; görünüşler değişti (form §16, diyalog anlatısı, `adaylar.tsv`):
 Feraye (Saadet'e) → düz uzun siyah saç, saç bandı, desenli şal (G6z seçildi, gri-mavi) · Sadık (Ercan, Kaan, Kenan, Sedat'a; Oğuz Bey:
