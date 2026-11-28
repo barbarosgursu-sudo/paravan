@@ -12,6 +12,10 @@
 > V4 üretimi Oğuz Bey'in bilgisayarında (aynı anda üretme). Parti 1 istemleri hazır: G1–G20 (26 dosya) — 5 kart (Peri `kase`/`kase_acik`,
 > Cengo `deri`, Gizem `kadife4`/`kirmizi`), 6 konuk temeli, 9 mekân (A30, A30b–d, A31–A35); büro ortak A6/A7/A8. `istem_kontrol.sh` çıkış 0,
 > satır dökümü İŞ 0 · SOR 0, benzerlik GEÇTİ. Tablo `sablon/vakalar/vaka4_gorsel.md`; ayrıntı `uretim/v4/DURUM.md`, `LISTE.md`.
+> **28 Kasım 21:50 — Parti 1 (20) + Parti 2 (10) TAMAM, 30 resim onaylı, el onayı.** Benzerlik aracı yüzünden konuk görünüşleri değişti
+> (form §16, diyalog anlatısı, `adaylar.tsv`): Feraye düz uzun saç + desenli şal; Sadık tıknaz, at kuyruklu; Tarık traşlı + iri siyah
+> gözlük; Rana kâkül + köşeli yüz; Zerrin bakır kızılı; Şebnem dikilmiş sarı saç + kırmızı yakalı aşçı ceketi. Kalsın: G11, G22, G30
+> (`vaka4_kapi.md`). Sırada Parti 3.
 
 > ## 🔎 ORTAKTAN NOT — VAKA 4 RESİMLERİ ÖNCESİ DENETİM (28 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > V4 metni V6–V8 kurallarıyla denetlendi: doğrulayıcı PASS, kapı V4 hikâye GEÇTİ, 8 test. Düzeltilen: **benzerlik bütün vakalarla** —
