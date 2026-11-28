@@ -5,12 +5,12 @@
 `cd kaynak && node arac_diyalog.js ../sablon/vakalar/vaka4_diyalog.md V4`.
 
 Yazım `vaka3_diyalog.md`'deki gibi. Vaka 4'ün kıyafetleri (kıyafet hâli):
-- **Peri:** `kase` (deve tüyü kaşe palto kapalı, kırmızı eşarp, kahverengi süet çizme — dışarıda ve kafede),
+- **Peri:** `kase` (deve tüyü kaşe palto kapalı, kırmızı eşarp, kahverengi süet çizme, çorap yok — dışarıda ve kafede),
   `kase_acik` (palto askıda: kısa siyah triko elbise — yalnız büroda, giriş çekicilik anından sonra ve konuşma),
   `telveli` (kovalamaca: palto ve elbise telveli, eşarp temiz), `salli` (telvelinin üstünde Feraye'nin mor şalı —
   kovalamaca sonu ve kapanış).
 - **Cengo:** `deri` (kahverengi deri ceket, boynunda nazar boncuğu), `salli` (Feraye'nin mor şalı başında — kovalamaca).
-- **Gizem:** girişte `triko` (krem triko kazak, kot pantolon; kırmızı yok), kapanışta `kirmizi` (kırmızı elbise).
+- **Gizem:** girişte `kadife4` (hardal sarısı fitilli kadife gömlek, altında beyaz tişört, kot pantolon; kırmızı yok), kapanışta `kirmizi` (kırmızı elbise).
 
 **Görselsiz test için yer tutucu:** Vaka 4'ün bütün yeni görselleri görsel gelene kadar gri "görsel yok" kutusuyla görünür.
 
@@ -43,13 +43,13 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **FERAYE [dertli]:** Başkalarının parasını toplarken kimse ondan şüphelenmesin diye kendine de mesaj gelmiş gibi yapıyor. {ekran: peri+feraye, yuz: peri.merakli}
 **PERİ [kas]:** Peki siz o sırları nereden biliyorsunuz, Feraye Hanım? {ekran: peri+feraye, yuz: feraye.dertli}
 **FERAYE [normal]:** Fincandan, kızım. Kuytu Kafe'de sorun: sahibi Zerrin de söyler, garson Sadık da. {kime: peri, ekran: peri+feraye, yuz: peri.kas}
-**GİZEM [triko_kahve]:** *(çay ocağından kahvelerle gelerek)* Üç sade kahve. Köpüksüz olmuş, kusura bakmayın. {gir: gizem, kime: peri, ekran: peri+gizem, yuz: peri.kas}
+**GİZEM [kadife4_kahve]:** *(çay ocağından kahvelerle gelerek)* Üç sade kahve. Köpüksüz olmuş, kusura bakmayın. {gir: gizem, kime: peri, ekran: peri+gizem, yuz: peri.kas}
 *Cengo kahvesini bitiriyor. Feraye fincanı alıp tabağına kapatıyor, ters çeviriyor. Fincan soğuyunca açıp içine bakıyor.* {gir: feraye, gi: fincan, ekran: feraye+cengo, yuz: cengo.gulen}
 **FERAYE [fal]:** Bir kadın görüyorum. Kırmızı. {kime: cengo, ekran: cengo+feraye, yuz: cengo.gulen}
 *Peri, farkında olmadan, eşarbına dokunuyor. Cengo bir an başını çeviriyor ve doğrudan bize bakıyor.* {kare: K60}
 **PERİ [kas]:** Fala inanmam. {gir: feraye, gi: fal, kime: feraye, ekran: peri+feraye, yuz: feraye.fal}
-**GİZEM [triko_isveli]:** Bana da bakar mısınız? {gir: gizem, kime: feraye, ekran: gizem+feraye, yuz: feraye.fal}
-**FERAYE [normal]:** Sana bakmaya gerek yok kızım. Kırmızı sana da yakışır. {kime: gizem, ekran: feraye+gizem, yuz: gizem.triko_isveli}
+**GİZEM [kadife4_isveli]:** Bana da bakar mısınız? {gir: gizem, kime: feraye, ekran: gizem+feraye, yuz: feraye.fal}
+**FERAYE [normal]:** Sana bakmaya gerek yok kızım. Kırmızı sana da yakışır. {kime: gizem, ekran: feraye+gizem, yuz: gizem.kadife4_isveli}
 *Gizem fincanları toplayıp çay ocağına dönüyor. Büro ısınmış; Peri paltosunu çıkarıp askıya asıyor. Altında vücudu saran kısa siyah triko bir elbise. Bacak bacak üstüne atıyor.* {kare: K61, set: kase_acik}
 **PERİ [normal]:** Gelelim işe. Ücretimiz kırk bin lira; şantajcıyı bulduğumuzda ödersiniz. {gir: feraye, kime: feraye, ekran: peri+feraye, yuz: feraye.normal}
 **FERAYE [normal]:** Kırk bin, tamam. Üstüne bir fal da benden, bedava. {kime: peri, ekran: peri+feraye, yuz: peri.normal}
@@ -126,7 +126,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ⚙ Kural 21c: sözü ezbere bilen Rana ya da garson (Sadık adıyla değil işiyle anılır; ekranda görünmesi için yeter). Kurbanlar ona da gidiyor: Rana'yı şüpheli gösterir.
 
 *Kafenin karşısında küçük bir tarot dükkânı: mum ışığı, kadife örtülü bir masa. Camdan Kuytu'nun kapısı görünüyor.* {arka: A32, mekan}
-*Uzun düz siyah saçlı bir kadın masada kart karıştırıyor.* {gir: rana, gi: kart, ekran: rana}
+*Siyah saçlarını kalın bir örgüyle omzuna atmış bir kadın masada kart karıştırıyor.* {gir: rana, gi: kart, ekran: rana}
 **RANA [normal]:** Cengo. Yine mi kart? Geçen sefer ters çıkmıştı. {gir: rana, kime: cengo, ekran: cengo+rana, yuz: cengo.normal}
 **CENGO [gulen]:** O yüzden bu sefer kart için gelmedim. Feraye Abla'nın işine bakıyoruz. {ekran: cengo+rana, yuz: rana.normal}
 **RANA [alayci]:** Feraye benden şüpheleniyordur. Bunu bilmek için kart açmama gerek yok. {kime: cengo, ekran: cengo+rana, yuz: cengo.gulen}
@@ -469,4 +469,4 @@ Görselsiz turda hepsi gri yer tutucu. Tam liste ve istemler adım 8'de (`vaka4_
 | Rana | normal, alayci, kart (masada kart karıştırıyor) | rana, yüzleşme |
 | Zerrin | normal | zerrin, yüzleşme |
 | Şebnem | gergin, normal, kasik (tencerenin başında, elinde tahta kaşık) | sebnem |
-| Gizem | triko, triko_isveli, triko_kahve (tepside üç fincan kahve), kirmizi, kirmizi_isveli | giriş, kapanış |
+| Gizem | kadife4, kadife4_isveli, kadife4_kahve (tepside üç fincan kahve), kirmizi, kirmizi_isveli | giriş, kapanış |

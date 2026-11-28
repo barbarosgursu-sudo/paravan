@@ -133,17 +133,18 @@
             "simit",
             "tabla",
             "triko",
-            "triko_isveli",
             "kirmizi",
             "kirmizi_isveli",
             "triko_telefon",
             "triko_tepsi",
             "triko_tepsi_telefon",
             "triko_aski",
-            "triko_kahve",
             "kazak8",
             "hirka5",
-            "hirka5_isveli"
+            "hirka5_isveli",
+            "kadife4",
+            "kadife4_isveli",
+            "kadife4_kahve"
           ]
         },
         "sedat": {"ad": "Sedat", "ifadeler": ["normal", "tablet"]},
@@ -5014,7 +5015,7 @@
               },
               {
                 "k": "not",
-                "m": "Uzun düz siyah saçlı bir kadın masada kart karıştırıyor.",
+                "m": "Siyah saçlarını kalın bir örgüyle omzuna atmış bir kadın masada kart karıştırıyor.",
                 "gir": "rana",
                 "gi": "kart",
                 "ekran": "rana"
@@ -5755,7 +5756,7 @@
             },
             {
               "k": "gizem",
-              "i": "triko_kahve",
+              "i": "kadife4_kahve",
               "m": "(çay ocağından kahvelerle gelerek) Üç sade kahve. Köpüksüz olmuş, kusura bakmayın.",
               "gir": "gizem",
               "kime": "peri",
@@ -5795,7 +5796,7 @@
             },
             {
               "k": "gizem",
-              "i": "triko_isveli",
+              "i": "kadife4_isveli",
               "m": "Bana da bakar mısınız?",
               "gir": "gizem",
               "kime": "feraye",
@@ -5808,7 +5809,7 @@
               "m": "Sana bakmaya gerek yok kızım. Kırmızı sana da yakışır.",
               "kime": "gizem",
               "ekran": "feraye+gizem",
-              "yuz": "gizem.triko_isveli"
+              "yuz": "gizem.kadife4_isveli"
             },
             {
               "k": "not",

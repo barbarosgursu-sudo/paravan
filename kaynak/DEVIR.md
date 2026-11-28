@@ -8,6 +8,12 @@
 
 ---
 
+> ## 🔎 ORTAKTAN NOT — VAKA 4 RESİMLERİ ÖNCESİ DENETİM (28 Kasım 2026, Oğuz Bey'in bilgisayarı)
+> V4 metni V6–V8 kurallarıyla denetlendi: doğrulayıcı PASS, kapı V4 hikâye GEÇTİ, 8 test. Düzeltilen: **benzerlik bütün vakalarla** —
+> Rana (V6 Eylül'e) → siyah saç tek kalın örgü, koyu yeşil dantel bluz; Tarık (Cengo'ya) → uzun yüz, güneşten açılmış kumral saç (form,
+> anlatı satırı, `adaylar.tsv`). **SATIR-43:** Gizem V6/V7'nin `triko`'sunu giyiyordu → `kadife4` (hardal fitilli kadife gömlek, beyaz tişört,
+> kot), `kadife4`/`kadife4_isveli`/`kadife4_kahve` yer tutucu. Peri: süet çizme (formun istisnası), **çorap yok**. Büro ortak A6/A7/A8 kalır (Oğuz Bey).
+
 > ## ✅ ORTAKTAN NOT — VAKA 5 GÖMÜLDÜ (28 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > 94 resim onaylı (G1–G97; G11/G33/G57 yerine şapkalı G95–G97), 80 görsel gömüldü, boylar, `kart_v5`, `masa_v5`, 7 portre, poz kaydı.
 > **Resim kapısı V5 GEÇTİ** (24 K11 kalsın; Muammer'in dinleme yüzü 8 satırda `dertli`/`normal`, söz aynı). Görselli tur temiz.

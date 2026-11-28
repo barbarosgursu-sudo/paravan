@@ -302,7 +302,7 @@ Sadık yakalandı; dolabında 60.000 ₺, cebinde faturasız telefon (üç kurba
 
 - **Peri (yeni, kural 15a):** 🟢 **uzun deve tüyü kaşe palto** (beli kuşaklı, yakası geniş), altında **vücudu saran kısa
   siyah triko elbise** (derin V dekolte, dizin üstünde); boynunda **kırmızı ipek eşarp** (vakanın tek kırmızı süsü
-  bu olsun diye ayakkabı: **diz üstü kahverengi süet çizme** — imza kırmızı stiletto bu vakada yok; sahibinin kararı,
+  bu olsun diye ayakkabı: **diz üstü kahverengi süet çizme**, **çorap yok** (ISTEM-20; 28 Kasım 2026, Oğuz Bey) — imza kırmızı stiletto bu vakada yok; sahibinin kararı,
   10 Kasım 2026); **büyük altın
   halka küpeler**; saç **açık, dalgalı**. Paltolu ve paltosuz (çekicilik anı) iki hâl.
 - **Cengo (yeni):** **eskimiş kahverengi deri ceket**, altında siyah tişört, kot, kahverengi bot; boynunda ince deri ipte
@@ -311,7 +311,7 @@ Sadık yakalandı; dolabında 60.000 ₺, cebinde faturasız telefon (üç kurba
   tertemiz kırmızı (fal şakası); çizmenin biri elde (vuruş 3).
 - **Cengo'nun felaket hâli:** Feraye'nin mor fal şalı başında, nazar boncuğu alnında.
 - **Kapanış:** Peri felaket kıyafetinin üstünde Feraye'nin mor şalı.
-- **Gizem:** girişte sade (krem triko kazak, kot pantolon; kırmızı yok); kapanışta **kırmızı, vücudu saran elbise**
+- **Gizem:** girişte sade `kadife4` (hardal sarısı fitilli kadife gömlek, altında beyaz tişört, kot pantolon; kırmızı yok — 28 Kasım 2026, Oğuz Bey; SATIR-43: V6/V7'nin krem triko kazağı değil); kapanışta **kırmızı, vücudu saran elbise**
   (kural 15b'ye **tek seferlik, bilinçli istisna**: kapanış karesinde Gizem öne çıkar, Peri telveli ve şallı geri
   planda kalır; şakanın ve Peri'nin kıskançlığının gereği. Sahibinin kararı, 10 Kasım 2026. Başka hiçbir karede yok.)
 
@@ -352,9 +352,9 @@ Sadık yakalandı; dolabında 60.000 ₺, cebinde faturasız telefon (üç kurba
   ayrışır.)*
 - **Sadık:** 26, ince uzun, sessiz; kısa düzgün siyah saç, temiz traşlı, hafif gülümseme; beyaz gömlek kolları kıvrık,
   siyah garson önlüğü (belden), elinde tepsi. Kimsenin dikkatini çekmeyen yüz.
-- **Tarık Bey:** 40'larında, yakışıklı ve bunun farkında; tepede küçük topuz, bakımlı kısa sakal; krem keten gömlek
+- **Tarık Bey:** 40'larında, yakışıklı ve bunun farkında; uzun yüzlü; güneşten açılmış kumral saç tepede küçük topuz, bakımlı kısa sakal (28 Kasım 2026, benzerlik: Cengo'dan ayrışsın); krem keten gömlek
   (yakası açık), bilekte tespih-bileklik, elinde yeşil smoothie. Kitap kapağı gülümsemesi.
-- **Rana:** 30'larında; uzun düz siyah saç ortadan ayrık, koyu göz makyajı, siyah dantel bluz, uzun koyu yeşil etek,
+- **Rana:** 30'larında; siyah saç tek kalın örgüyle omzundan önüne, koyu göz makyajı, koyu yeşil dantel bluz (28 Kasım 2026, benzerlik: V6 Eylül'den ayrışsın), uzun koyu yeşil etek,
   gümüş ay kolyesi, elinde tarot destesi. Gotik-boho; çekici ama mat (Peri'yi gölgelemez).
 - **Zerrin:** 50'lerinde, kafe sahibi; kısa kır saç, gözlük başının üstünde, çizgili tişört üstüne kot önlük, kolları
   sıvalı, omzunda bez.
