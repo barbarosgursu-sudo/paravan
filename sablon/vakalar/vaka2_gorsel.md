@@ -62,7 +62,7 @@ promptun son satırı.
 | G29 | figür | Tolga, normal (temel) | `tolga.normal` | Serkan (tarz) |
 | G30 | figür | Tolga, sinirli | `tolga.sinirli` | G29 |
 | G31 | figür | Gülsüm | `gulsum.normal` | Tuba (tarz) |
-| G32 | figür | Bülent (vale) | `bulent.normal` | Serkan (tarz) |
+| G32 | figür | Bülent (vale) — YERİNİ G64 ALDI (29 Kas, yeni görünüş; Tolga'ya benziyordu) | — | Serkan (tarz) |
 | G33 | figür | Sarkis Usta | `sarkis.normal` | Kemal (tarz) |
 | G34 | figür | Saadet Hanım (ev sahibi), börek tepsisiyle | `saadet.normal` | Tuba (tarz) |
 | G35 | arka plan | Lâl'in atölyesi, salon | `A15` | Büro (tarz) |
@@ -531,6 +531,7 @@ Sahibi görselli turda buldu: anlatı kalabalık anlatıyor, ekranda yok. Kural 
 | G61 | ara kare | Herkes Defne'ye dönüyor; Müjgan bir adım atmış | `K34` | G41, G22, G19, G48, G29, G26 | nedimeler/herkes dönüyor, annesine bakıyor, "Gelme anne!", sandaletler |
 | G62 | ara kare | Atölyenin kapısı: faturayla bekleyen kumaşçının adamı | `K35` | G35, G57 | atölyeye geliş |
 | G63 | figür | Lâl, elinde siyah elbise kılıfı | `lal.kilif` | G26 | kapanış: "Bunu giy" |
+| G64 | figür | Bülent (vale), normal — yeni görünüş: iri yapılı, traşlı, kumral, siyah vale kasketi, hardal vale ceketi (G32'nin yerine; 29 Kasım 2026, Oğuz Bey) | `bulent.normal` | uretim/v2/prompts | Parti 1 (29 Kas) |
 
 **G60 K33** (Ref: G41 mekân · G22 Defne · G19 Müjgan · G48 yalnız nedime elbisesi · G29 Tolga · G26 Lâl):
 balo salonu 2. açı, gündüz, son prova. Kadrajda TAM SEKİZ kişi: ön planda sıranın başında Defne (beyaz

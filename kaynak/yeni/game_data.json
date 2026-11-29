@@ -1285,7 +1285,7 @@
                 "ekran": "peri+lal",
                 "yuz": "peri.normal"
               },
-              {"k": "peri", "i": "kas", "m": "Peri.", "ekran": "peri+lal", "yuz": "lal.kas"},
+              {"k": "peri", "i": "kas", "m": "Peri. Adım Peri.", "ekran": "peri+lal", "yuz": "lal.kas"},
               {
                 "k": "lal",
                 "i": "normal",
@@ -1314,7 +1314,13 @@
                 "ekran": "peri+lal",
                 "yuz": "peri.utanmis"
               },
-              {"k": "peri", "i": "normal", "m": "Dün akşam ne oldu?", "ekran": "peri+lal", "yuz": "lal.sinirli"},
+              {
+                "k": "peri",
+                "i": "normal",
+                "m": "Dün akşam provadan sonra atölyede ne oldu?",
+                "ekran": "peri+lal",
+                "yuz": "lal.sinirli"
+              },
               {
                 "k": "lal",
                 "i": "normal",
@@ -1353,7 +1359,7 @@
                 "ekran": "cengo+lal",
                 "yuz": "cengo.kas"
               },
-              {"k": "cengo", "i": "gulen", "m": "Kuzen.", "ekran": "cengo+lal", "yuz": "lal.kas"},
+              {"k": "cengo", "i": "gulen", "m": "Gelinin kuzeniyim.", "ekran": "cengo+lal", "yuz": "lal.kas"},
               {
                 "k": "peri",
                 "i": "kas",
@@ -1363,7 +1369,13 @@
                 "ekran": "peri+lal",
                 "yuz": "lal.kas"
               },
-              {"k": "lal", "i": "normal", "m": "Avluya. Avludan sokağa.", "ekran": "peri+lal", "yuz": "peri.kas"}
+              {
+                "k": "lal",
+                "i": "normal",
+                "m": "Arka avluya. Avludan da sokağa çıkılıyor.",
+                "ekran": "peri+lal",
+                "yuz": "peri.kas"
+              }
             ]
           }
         },
@@ -1445,7 +1457,13 @@
                 "ekran": "peri+gulsum",
                 "yuz": "peri.normal"
               },
-              {"k": "peri", "i": "merakli", "m": "Açık mı? Örtüsüz?", "ekran": "peri+gulsum", "yuz": "gulsum.normal"},
+              {
+                "k": "peri",
+                "i": "merakli",
+                "m": "Açık mı? Üstünde örtü yok muydu?",
+                "ekran": "peri+gulsum",
+                "yuz": "gulsum.normal"
+              },
               {
                 "k": "gulsum",
                 "i": "normal",
@@ -1453,8 +1471,18 @@
                 "ekran": "peri+gulsum",
                 "yuz": "peri.merakli"
               },
-              {"k": "gulsum", "m": "Sabah geldim, manken örtülü. Kaldırdım: çıplak.", "kare": "D6"},
-              {"k": "cengo", "i": "kas", "m": "Kapı? Cam?", "ekran": "cengo+gulsum", "yuz": "gulsum.normal"},
+              {
+                "k": "gulsum",
+                "m": "Sabah geldim, manken örtülüydü. Örtüyü kaldırdım: manken çıplak, gelinlik yok.",
+                "kare": "D6"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Kapı ya da cam kırılmış mı?",
+                "ekran": "cengo+gulsum",
+                "yuz": "gulsum.normal"
+              },
               {
                 "k": "gulsum",
                 "i": "normal",
@@ -1500,7 +1528,7 @@
             "satirlar": [
               {
                 "k": "not",
-                "m": "Teşvikiye. Atölyenin sokağı. Kırmızı yelekli genç bir vale, anahtar panosunun başında.",
+                "m": "Teşvikiye. Atölyenin sokağı. Kasketli, hardal ceketli, iri yarı genç bir vale, anahtar panosunun başında.",
                 "gir": "bulent",
                 "ekran": "bulent",
                 "yuz": "bulent.normal"
@@ -1536,7 +1564,13 @@
                 "ekran": "cengo+bulent",
                 "yuz": "cengo.gulen"
               },
-              {"k": "peri", "i": "merakli", "m": "Lâl Hanım mı?", "ekran": "peri+bulent", "yuz": "bulent.normal"},
+              {
+                "k": "peri",
+                "i": "merakli",
+                "m": "O kadın Lâl Hanım mıydı?",
+                "ekran": "peri+bulent",
+                "yuz": "bulent.normal"
+              },
               {
                 "k": "bulent",
                 "i": "normal",
@@ -1562,11 +1596,11 @@
                 "ekran": "peri+cengo",
                 "yuz": "peri.merakli"
               },
-              {"k": "peri", "i": "kas", "m": "Gelin.", "ekran": "peri+cengo", "yuz": "cengo.kas"},
+              {"k": "peri", "i": "kas", "m": "Gelin vardı. Defne.", "ekran": "peri+cengo", "yuz": "cengo.kas"},
               {
                 "k": "cengo",
                 "i": "gulen",
-                "m": "Bülent, çiziği unuttum.",
+                "m": "Bülent, arabadaki çiziği ben de unuttum.",
                 "gir": "bulent",
                 "kime": "bulent",
                 "ekran": "cengo+bulent",
@@ -1622,7 +1656,13 @@
                 "ekran": "peri+defne",
                 "yuz": "peri.normal"
               },
-              {"k": "peri", "i": "kas", "m": "Çok sakinsiniz.", "ekran": "peri+defne", "yuz": "defne.normal"},
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Gelinliğiniz kayıp ama çok sakinsiniz.",
+                "ekran": "peri+defne",
+                "yuz": "defne.normal"
+              },
               {
                 "k": "defne",
                 "i": "normal",
@@ -1661,11 +1701,17 @@
                 "ekran": "peri+defne",
                 "yuz": "peri.kas"
               },
-              {"k": "cengo", "i": "kas", "m": "Siz?", "ekran": "cengo+defne", "yuz": "defne.normal"},
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Peki siz? Siz gelinliği sevdiniz mi?",
+                "ekran": "cengo+defne",
+                "yuz": "defne.normal"
+              },
               {
                 "k": "defne",
                 "i": "normal",
-                "m": "Ben de sevdim.",
+                "m": "Ben de çok sevdim.",
                 "kime": "cengo",
                 "ekran": "cengo+defne",
                 "yuz": "cengo.kas"
@@ -1752,7 +1798,13 @@
                 "m": "Gelin de provaya gelmiyor ki. \"Cuma sabahı işim var, beni beklemeyin\" dedi.",
                 "kare": "K21"
               },
-              {"k": "peri", "i": "kas", "m": "Cuma sabahı.", "ekran": "peri+nedime", "yuz": "nedime.normal"},
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Cuma sabahı işi varmış demek.",
+                "ekran": "peri+nedime",
+                "yuz": "nedime.normal"
+              },
               {"k": "not", "m": "Tolga'nın kulaklığı ötüyor.", "ekran": "tolga", "yuz": "tolga.normal"},
               {
                 "k": "tolga",
@@ -1851,12 +1903,12 @@
               {
                 "k": "sarkis",
                 "i": "normal",
-                "m": "(gözlüğünü düzeltip) Kraliçe. Dergide görmüştüm. Taçlı.",
+                "m": "(gözlüğünü düzeltip) Siz o kraliçesiniz. Dergide görmüştüm, başınızda taç vardı.",
                 "gir": "sarkis",
                 "ekran": "peri+sarkis",
                 "yuz": "peri.normal"
               },
-              {"k": "peri", "i": "utanmis", "m": "Şimdi taçsız.", "ekran": "peri+sarkis", "yuz": "sarkis.normal"},
+              {"k": "peri", "i": "utanmis", "m": "Şimdi taçsızım.", "ekran": "peri+sarkis", "yuz": "sarkis.normal"},
               {
                 "k": "sarkis",
                 "i": "normal",
@@ -1864,7 +1916,13 @@
                 "ekran": "peri+sarkis",
                 "yuz": "peri.utanmis"
               },
-              {"k": "cengo", "i": "kas", "m": "Kim getirdi?", "ekran": "cengo+sarkis", "yuz": "sarkis.normal"},
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Bu gelinliği size kim getirdi?",
+                "ekran": "cengo+sarkis",
+                "yuz": "sarkis.normal"
+              },
               {
                 "k": "sarkis",
                 "i": "normal",
@@ -1970,7 +2028,7 @@
           "para": 15000,
           "etiket": "Defne'nin parasını al, sırrını sakla",
           "onizleme": "Defne sana 15.000 ₺ verir; anneye \"atölyeden çalınmış, terzide bulduk\" dersin. Suç Lâl'in atölyesine kalır.",
-          "sonuc": "Defne'nin parasını aldın ve Müjgan Hanım'a hırsızın bulunamadığını söyledin. Gelinlik cumartesiye döndü; Defne nikâhından vazgeçti. Müjgan Hanım Nişantaşı'nda \"Lâl'in atölyesi kalbur gibi\" dedi. İki müşteri siparişini geri çekti.",
+          "sonuc": "Defne'nin parasını aldın ve Müjgan Hanım'a gelinliğin atölyeden çalınıp terzide bulunduğunu söyledin. Gelinlik cumartesiye döndü; Defne nikâhından vazgeçti. Müjgan Hanım Nişantaşı'nda \"Lâl'in atölyesi kalbur gibi\" dedi. İki müşteri siparişini geri çekti.",
           "cengo_sonuc": [{"kosul": "varsayilan", "metin": "Parayı saydım, Peri. Lâl Hanım'ın atölyesine bir daha kim gider?"}],
           "cengo_replik": {"i": "kas", "yuz": "peri.utanmis"},
           "secenek": "“Parayı ver. Sırrın bende kalır.”"
@@ -2070,7 +2128,7 @@
             {
               "k": "peri",
               "i": "kas",
-              "m": "Kravat mı o?",
+              "m": "Boynundaki o şey kravat mı, Cengo? İlk kez görüyorum.",
               "kime": "cengo",
               "ekran": "peri+cengo",
               "yuz": "cengo.normal"
@@ -2082,7 +2140,13 @@
               "ekran": "peri+cengo",
               "yuz": "peri.kas"
             },
-            {"k": "peri", "i": "kas", "m": "Neye?", "ekran": "peri+cengo", "yuz": "cengo.gulen"},
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Şahit mi? Neye şahitlik ettin?",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.gulen"
+            },
             {"k": "cengo", "i": "gulen", "m": "\"Evet\" dediklerine.", "ekran": "peri+cengo", "yuz": "peri.kas"},
             {
               "k": "not",
@@ -2108,7 +2172,13 @@
               "ekran": "peri+mujgan",
               "yuz": "peri.kas"
             },
-            {"k": "peri", "i": "kas", "m": "Kozmetik. Kendi markamdı.", "ekran": "peri+mujgan", "yuz": "mujgan.kas"},
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Şampuan değil, kozmetik. Kendi markamdı.",
+              "ekran": "peri+mujgan",
+              "yuz": "mujgan.kas"
+            },
             {"k": "mujgan", "i": "normal", "m": "Şampuan işte.", "ekran": "peri+mujgan", "yuz": "peri.kas"},
             {
               "k": "not",
@@ -2118,12 +2188,18 @@
             {
               "k": "mujgan",
               "i": "kas",
-              "m": "Bu tayyör Lâl işi.",
+              "m": "Bu tayyör Lâl işi. Dikişinden tanırım.",
               "kime": "peri",
               "ekran": "peri+mujgan",
               "yuz": "peri.kas"
             },
-            {"k": "peri", "i": "normal", "m": "On yıllık.", "ekran": "peri+mujgan", "yuz": "mujgan.kas"},
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "On yıllık bir tayyör. Hâlâ giyiyorum.",
+              "ekran": "peri+mujgan",
+              "yuz": "mujgan.kas"
+            },
             {
               "k": "mujgan",
               "i": "kas",
@@ -2135,6 +2211,7 @@
               "k": "mujgan",
               "i": "ofkeli",
               "m": "Kızımın gelinliği kayboldu. Düğüne üç gün var. Cumartesi, beş yüz davetli.",
+              "arka": "A7",
               "ekran": "peri+mujgan",
               "yuz": "peri.normal"
             },
@@ -2145,11 +2222,17 @@
               "ekran": "peri+mujgan",
               "yuz": "peri.normal"
             },
-            {"k": "cengo", "i": "kas", "m": "Kapı?", "ekran": "cengo+mujgan", "yuz": "mujgan.ofkeli"},
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Atölyenin kapısı kırılmış mı?",
+              "ekran": "cengo+mujgan",
+              "yuz": "mujgan.ofkeli"
+            },
             {
               "k": "mujgan",
               "i": "normal",
-              "m": "Kırılmamış. Anahtar yalnız Lâl'de.",
+              "m": "Kapı kırılmamış. Atölyenin anahtarı yalnız Lâl'de.",
               "kime": "cengo",
               "ekran": "cengo+mujgan",
               "yuz": "cengo.kas"
@@ -2175,11 +2258,17 @@
               "ekran": "cengo+mujgan",
               "yuz": "cengo.kas"
             },
-            {"k": "peri", "i": "normal", "m": "Elli bin.", "ekran": "peri+mujgan", "yuz": "mujgan.normal"},
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Ücretimiz elli bin lira.",
+              "ekran": "peri+mujgan",
+              "yuz": "mujgan.normal"
+            },
             {
               "k": "mujgan",
               "i": "normal",
-              "m": "Gelinlik üç yüz bin, siz elli bin. Makul. Gelinlik bulununca. Basına duyulmasın.",
+              "m": "Gelinlik üç yüz bin, siz elli bin. Makul. Gelinlik bulununca öderim. Basına duyulmasın.",
               "ekran": "peri+mujgan",
               "yuz": "peri.normal"
             },
@@ -2191,7 +2280,13 @@
               "ekran": "peri+cengo",
               "yuz": "peri.normal"
             },
-            {"k": "peri", "i": "kas", "m": "Anlaştık. Önce atölye.", "ekran": "peri+cengo", "yuz": "cengo.kas"}
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Anlaştık. İşe gelinliğin kaybolduğu yerden, Lâl'in atölyesinden başlarız.",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.kas"
+            }
           ]
         },
         "konusma": {
@@ -2209,7 +2304,7 @@
             {
               "k": "peri",
               "i": "sasirmis",
-              "m": "Ev sahibi.",
+              "m": "Üç vuruş. Bu ev sahibi.",
               "kime": "cengo",
               "ekran": "peri+cengo",
               "yuz": "cengo.normal"
@@ -2267,7 +2362,14 @@
               "kare": "K20"
             },
             {"k": "cengo", "i": "gulen", "m": "Börek ıspanaklı. Çıkabilirsiniz.", "gizle": "peri", "ekran": "cengo"},
-            {"k": "peri", "i": "utanmis", "m": "Utanmadım.", "gir": "peri", "ekran": "peri+cengo", "yuz": "cengo.gulen"},
+            {
+              "k": "peri",
+              "i": "utanmis",
+              "m": "Ben utanmadım, Cengo.",
+              "gir": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.gulen"
+            },
             {
               "k": "cengo",
               "i": "gulen",
@@ -2283,7 +2385,13 @@
               "ekran": "peri+cengo",
               "yuz": "cengo.gulen"
             },
-            {"k": "cengo", "i": "kas", "m": "Tanır mı?", "ekran": "peri+cengo", "yuz": "peri.normal"},
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Lâl Hanım sizi gerçekten tanır mı?",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
+            },
             {"k": "peri", "i": "kas", "m": "…Tanır.", "ekran": "peri+cengo", "yuz": "cengo.kas"},
             {
               "k": "cengo",
@@ -2292,7 +2400,7 @@
               "ekran": "peri+cengo",
               "yuz": "peri.kas"
             },
-            {"k": "peri", "i": "kas", "m": "Kimin kuzeni?", "ekran": "peri+cengo", "yuz": "cengo.normal"},
+            {"k": "peri", "i": "kas", "m": "Kimin kuzeni olacaksın?", "ekran": "peri+cengo", "yuz": "cengo.normal"},
             {"k": "cengo", "i": "gulen", "m": "Kim sorarsa onun.", "ekran": "peri+cengo", "yuz": "peri.kas"},
             {
               "k": "cengo",
@@ -2304,11 +2412,17 @@
             {
               "k": "peri",
               "i": "normal",
-              "m": "Ustayla da konuşmak lazım. Gülsüm. Bir de gelinle.",
+              "m": "Gelinliğin kaybolduğunu fark eden usta Gülsüm'le de konuşmak lazım. Bir de gelinle.",
               "ekran": "peri+cengo",
               "yuz": "cengo.normal"
             },
-            {"k": "cengo", "i": "kas", "m": "Gelin perişanmış.", "ekran": "peri+cengo", "yuz": "peri.normal"},
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Müjgan Hanım gelin perişan dedi.",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
+            },
             {
               "k": "peri",
               "i": "kas",
@@ -2648,7 +2762,7 @@
             {
               "k": "peri",
               "i": "sasirmis",
-              "m": "Ev sahibi!",
+              "m": "Ev sahibi! Kira için geldi!",
               "kime": "cengo",
               "ekran": "peri+cengo",
               "yuz": "cengo.normal"
@@ -2705,12 +2819,19 @@
               "ekran": "peri+lal",
               "yuz": "peri.sasirmis"
             },
-            {"k": "peri", "i": "sasirmis", "m": "Ne?", "ekran": "peri+lal", "yuz": "lal.normal"},
-            {"k": "lal", "i": "kas", "m": "Sonra.", "cik": true, "ekran": "peri+lal", "yuz": "peri.sasirmis"},
+            {"k": "peri", "i": "sasirmis", "m": "Ne vardı?", "ekran": "peri+lal", "yuz": "lal.normal"},
+            {
+              "k": "lal",
+              "i": "kas",
+              "m": "Sonra anlatırım, Peri.",
+              "cik": true,
+              "ekran": "peri+lal",
+              "yuz": "peri.sasirmis"
+            },
             {
               "k": "cengo",
               "i": "normal",
-              "m": "Gitti.",
+              "m": "Lâl Hanım gitti.",
               "kime": "peri",
               "bag": "dusuk",
               "ekran": "peri+cengo",

@@ -21,37 +21,37 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 ⚙ K17: büro, 15–25 replik, şüpheli (Lâl) anılıyor, ücret konuşuluyor, ipucu bilgisi yok.
 
 *Öğle. Büro. Cengo ödünç bir lacivert takımın içinde; kolları bileklerinden kısa, boynunda bordo kravat.* {ekran: cengo, yuz: cengo.normal}
-**PERİ [kas]:** Kravat mı o? {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
+**PERİ [kas]:** Boynundaki o şey kravat mı, Cengo? İlk kez görüyorum. {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
 **CENGO [gulen]:** Arkadaşın nikâhından geldim. Şahittim. {ekran: peri+cengo, yuz: peri.kas}
-**PERİ [kas]:** Neye? {ekran: peri+cengo, yuz: cengo.gulen}
+**PERİ [kas]:** Şahit mi? Neye şahitlik ettin? {ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [gulen]:** "Evet" dediklerine. {ekran: peri+cengo, yuz: peri.kas}
 *Kapı çalınıyor. Eşikte uzun boylu, platin saçlı bir kadın; güneş gözlüğü başında, ipek elbisesi dar.* {gir: mujgan, gi: normal, ekran: mujgan}
 **MÜJGAN [normal]:** Paravan Dedektiflik? Müjgan Ersoy. {gir: mujgan, kime: peri, ekran: peri+mujgan, yuz: peri.kas}
 **MÜJGAN [kas]:** Siz şey değil misiniz… şampuan reklamındaki? {kime: peri, ekran: peri+mujgan, yuz: peri.kas}
-**PERİ [kas]:** Kozmetik. Kendi markamdı. {ekran: peri+mujgan, yuz: mujgan.kas}
+**PERİ [kas]:** Şampuan değil, kozmetik. Kendi markamdı. {ekran: peri+mujgan, yuz: mujgan.kas}
 **MÜJGAN [normal]:** Şampuan işte. {ekran: peri+mujgan, yuz: peri.kas}
 *Peri masanın kenarına oturup bacak bacak üstüne atıyor. Müjgan Hanım tayyörü baştan aşağı süzüyor; Cengo kravatına bakıyor.* {kare: K19}
-**MÜJGAN [kas]:** Bu tayyör Lâl işi. {kime: peri, ekran: peri+mujgan, yuz: peri.kas}
-**PERİ [normal]:** On yıllık. {ekran: peri+mujgan, yuz: mujgan.kas}
+**MÜJGAN [kas]:** Bu tayyör Lâl işi. Dikişinden tanırım. {kime: peri, ekran: peri+mujgan, yuz: peri.kas}
+**PERİ [normal]:** On yıllık bir tayyör. Hâlâ giyiyorum. {ekran: peri+mujgan, yuz: mujgan.kas}
 **MÜJGAN [kas]:** Tayyör de, siz de iyi muhafaza edilmişsiniz. {ekran: peri+mujgan, yuz: peri.normal}
-**MÜJGAN [ofkeli]:** Kızımın gelinliği kayboldu. Düğüne üç gün var. Cumartesi, beş yüz davetli. {ekran: peri+mujgan, yuz: peri.normal}
+**MÜJGAN [ofkeli]:** Kızımın gelinliği kayboldu. Düğüne üç gün var. Cumartesi, beş yüz davetli. {arka: A7, ekran: peri+mujgan, yuz: peri.normal}
 **MÜJGAN [ofkeli]:** Lâl'in atölyesinde, mankendeydi. Dün akşam son prova. Bu sabah ustası Gülsüm bakmış: yok. {ekran: peri+mujgan, yuz: peri.normal}
-**CENGO [kas]:** Kapı? {ekran: cengo+mujgan, yuz: mujgan.ofkeli}
-**MÜJGAN [normal]:** Kırılmamış. Anahtar yalnız Lâl'de. {kime: cengo, ekran: cengo+mujgan, yuz: cengo.kas}
+**CENGO [kas]:** Atölyenin kapısı kırılmış mı? {ekran: cengo+mujgan, yuz: mujgan.ofkeli}
+**MÜJGAN [normal]:** Kapı kırılmamış. Atölyenin anahtarı yalnız Lâl'de. {kime: cengo, ekran: cengo+mujgan, yuz: cengo.kas}
 **MÜJGAN [ofkeli]:** Lâl batıyor, herkes biliyor. Gelinliğe İtalyan dantel koydum. {ekran: cengo+mujgan, yuz: cengo.kas}
 **MÜJGAN [normal]:** Kızım Defne perişan. Organizatörüm Tolga Bey bugün otelde nedime provası yapıyor. {ekran: cengo+mujgan, yuz: cengo.kas}
 **MÜJGAN [normal]:** Gelinlik yok diye düğün iptal olmaz. {ekran: cengo+mujgan, yuz: cengo.kas}
-**PERİ [normal]:** Elli bin. {ekran: peri+mujgan, yuz: mujgan.normal}
-**MÜJGAN [normal]:** Gelinlik üç yüz bin, siz elli bin. Makul. Gelinlik bulununca. Basına duyulmasın. {ekran: peri+mujgan, yuz: peri.normal}
+**PERİ [normal]:** Ücretimiz elli bin lira. {ekran: peri+mujgan, yuz: mujgan.normal}
+**MÜJGAN [normal]:** Gelinlik üç yüz bin, siz elli bin. Makul. Gelinlik bulununca öderim. Basına duyulmasın. {ekran: peri+mujgan, yuz: peri.normal}
 **CENGO [kas]:** Makul dedi. Az istemişiz. {kime: peri, ekran: peri+cengo, yuz: peri.normal}
-**PERİ [kas]:** Anlaştık. Önce atölye. {ekran: peri+cengo, yuz: cengo.kas}
+**PERİ [kas]:** Anlaştık. İşe gelinliğin kaybolduğu yerden, Lâl'in atölyesinden başlarız. {ekran: peri+cengo, yuz: cengo.kas}
 
 ## sahne konusma
 ⚙ arka: A6 · figurler: peri, cengo · set: tayyor · cset: takim
 ⚙ Ev sahibi Saadet Hanım ilk kez (kanon, Onay 1). Peri saklanır; Saadet yalnız Cengo'yu görür.
 
 *Müjgan Hanım merdivenden iniyor. Kapı yine çalınıyor: üç kere.* {ekran: mujgan, yuz: mujgan.normal}
-**PERİ [sasirmis]:** Ev sahibi. {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
+**PERİ [sasirmis]:** Üç vuruş. Bu ev sahibi. {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
 **CENGO [kas]:** Nereden bildiniz? {ekran: peri+cengo, yuz: peri.sasirmis}
 **PERİ [utanmis]:** Borçlu, kapıyı sesinden tanır. {ekran: peri+cengo, yuz: cengo.kas}
 *Peri masanın altına giriyor. Cengo kapıyı açıyor: minyon, kızıl saçlı, kırmızı rujlu bir hanım; elinde örtülü bir tepsi.* {kare: K20}
@@ -62,17 +62,17 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **SAADET [normal]:** Borçluya ikram edilir, oğlum. Utansın diye. Ben Saadet. Yine gelirim. {kime: cengo, ekran: cengo+saadet, yuz: cengo.kas}
 *Saadet Hanım tepsiyi Cengo'nun eline bırakıp merdivenden iniyor.* {cik, kare: K20}
 **CENGO [gulen]:** Börek ıspanaklı. Çıkabilirsiniz. {gizle: peri, ekran: cengo}
-**PERİ [utanmis]:** Utanmadım. {gir: peri, ekran: peri+cengo, yuz: cengo.gulen}
+**PERİ [utanmis]:** Ben utanmadım, Cengo. {gir: peri, ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [gulen]:** Börekten yemediniz ki daha. {ekran: peri+cengo, yuz: peri.utanmis}
 **PERİ [normal]:** Plan şu. Atölyeye müşteri olarak girerim. Lâl beni tanır. {arka: A7, ekran: peri+cengo, yuz: cengo.gulen}
-**CENGO [kas]:** Tanır mı? {ekran: peri+cengo, yuz: peri.normal}
+**CENGO [kas]:** Lâl Hanım sizi gerçekten tanır mı? {ekran: peri+cengo, yuz: peri.normal}
 **PERİ [kas]:** …Tanır. {ekran: peri+cengo, yuz: cengo.kas}
 **CENGO [normal]:** Ben de kuzen olurum. Takım hazır. Nedime provasına sızarım. {ekran: peri+cengo, yuz: peri.kas}
-**PERİ [kas]:** Kimin kuzeni? {ekran: peri+cengo, yuz: cengo.normal}
+**PERİ [kas]:** Kimin kuzeni olacaksın? {ekran: peri+cengo, yuz: cengo.normal}
 **CENGO [gulen]:** Kim sorarsa onun. {ekran: peri+cengo, yuz: peri.kas}
 **CENGO [normal]:** Bir de Teşvikiye'nin valesi Bülent bana borçlu. O sokakta yaprak kıpırdasa görür. {ekran: peri+cengo, yuz: peri.kas}
-**PERİ [normal]:** Ustayla da konuşmak lazım. Gülsüm. Bir de gelinle. {ekran: peri+cengo, yuz: cengo.normal}
-**CENGO [kas]:** Gelin perişanmış. {ekran: peri+cengo, yuz: peri.normal}
+**PERİ [normal]:** Gelinliğin kaybolduğunu fark eden usta Gülsüm'le de konuşmak lazım. Bir de gelinle. {ekran: peri+cengo, yuz: cengo.normal}
+**CENGO [kas]:** Müjgan Hanım gelin perişan dedi. {ekran: peri+cengo, yuz: peri.normal}
 **PERİ [kas]:** Perişan gelini ben teselli ederim. Siz börek yiyin. {ekran: peri+cengo, yuz: cengo.kas}
 
 ---
@@ -84,21 +84,21 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 *Teşvikiye. Lâl'in atölyesi: aynalar, kumaş topları, mankenler. Kapının önünde elinde faturayla bekleyen bir adam: kumaşçının adamı.* {kare: K35}
 *Siyahlar içinde, gözlüğü zincirde, gümüş saçlı bir kadın kapıyı açıyor.* {gir: lal, gi: kas, ekran: lal}
 **LÂL [kas]:** Siz… Pervin? {gir: lal, kime: peri, ekran: peri+lal, yuz: peri.normal}
-**PERİ [kas]:** Peri. {ekran: peri+lal, yuz: lal.kas}
+**PERİ [kas]:** Peri. Adım Peri. {ekran: peri+lal, yuz: lal.kas}
 **LÂL [normal]:** Tabii. Pervin. Buyrun canım. Gelinlik mi? {ekran: peri+lal, yuz: peri.kas}
 **PERİ [utanmis]:** Gelinlik için geldim. Ben evlenmiyorum… Müjgan Hanım'ın kayıp gelinliği için. {ekran: peri+lal, yuz: lal.normal}
 **LÂL [sinirli]:** Müjgan beni hırsız yaptı, sizi de dedektif. {ekran: peri+lal, yuz: peri.utanmis}
 **LÂL [sinirli]:** Kapıdaki adamı gördünüz. Kumaşçının adamı. Borcumu öderim; gelinlik çalarak değil. {ekran: peri+lal, yuz: peri.utanmis}
-**PERİ [normal]:** Dün akşam ne oldu? {ekran: peri+lal, yuz: lal.sinirli}
+**PERİ [normal]:** Dün akşam provadan sonra atölyede ne oldu? {ekran: peri+lal, yuz: lal.sinirli}
 **LÂL [normal]:** Prova sekizde bitti. Defne "biraz yalnız kalayım" dedi, prova odasında kaldı. Ben yukarı, ofisime çıktım. {ekran: peri+lal, yuz: peri.normal}
 **LÂL [normal]:** Gelin yalnız kalmak ister. Ne zaman çıktı, görmedim. {ekran: peri+lal, yuz: peri.normal}
 *Prova odası. Ortada çıplak bir manken; örtüsü bir sandalyenin üstünde.* {arka: A16, mekan}
 **LÂL [normal]:** Dokuzda indim. Manken örtülüydü, kaldırmadım. Ön kapıyı da arka kapıyı da kilitledim. {gir: lal, kime: peri, ekran: peri+lal, yuz: peri.normal}
 **CENGO [kas]:** Örtüyü neden kaldırmadınız? {ekran: cengo+lal, yuz: lal.normal}
 **LÂL [kas]:** Gelinliğe bakılmaz, canım. Uğursuzluk. Siz kimsiniz? {kime: cengo, ekran: cengo+lal, yuz: cengo.kas}
-**CENGO [gulen]:** Kuzen. {ekran: cengo+lal, yuz: lal.kas}
+**CENGO [gulen]:** Gelinin kuzeniyim. {ekran: cengo+lal, yuz: lal.kas}
 **PERİ [kas]:** Arka kapı nereye açılıyor? {gir: lal, kime: lal, ekran: peri+lal, yuz: lal.kas}
-**LÂL [normal]:** Avluya. Avludan sokağa. {ekran: peri+lal, yuz: peri.kas}
+**LÂL [normal]:** Arka avluya. Avludan da sokağa çıkılıyor. {ekran: peri+lal, yuz: peri.kas}
 
 ## ipucu gulsum
 ⚙ arka: A17 · figurler: peri, cengo · set: tayyor · cset: takim
@@ -112,10 +112,10 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **GÜLSÜM [normal]:** Seninkini bilmiyorum. Çayı koy. {kime: cengo, ekran: cengo+gulsum, yuz: cengo.normal}
 **PERİ [normal]:** Dün akşam çıkarken gelinlik neredeydi? {ekran: peri+gulsum, yuz: gulsum.normal}
 **GÜLSÜM [normal]:** Mankendeydi, açık. Sekizde ben çıktım. {kime: peri, ekran: peri+gulsum, yuz: peri.normal}
-**PERİ [merakli]:** Açık mı? Örtüsüz? {ekran: peri+gulsum, yuz: gulsum.normal}
+**PERİ [merakli]:** Açık mı? Üstünde örtü yok muydu? {ekran: peri+gulsum, yuz: gulsum.normal}
 **GÜLSÜM [normal]:** Ben gelinliğe örtü örtmem. Tül yapışır. Kırk yıllık usul. {ekran: peri+gulsum, yuz: peri.merakli}
-**GÜLSÜM:** Sabah geldim, manken örtülü. Kaldırdım: çıplak. {kare: D6}
-**CENGO [kas]:** Kapı? Cam? {ekran: cengo+gulsum, yuz: gulsum.normal}
+**GÜLSÜM:** Sabah geldim, manken örtülüydü. Örtüyü kaldırdım: manken çıplak, gelinlik yok. {kare: D6}
+**CENGO [kas]:** Kapı ya da cam kırılmış mı? {ekran: cengo+gulsum, yuz: gulsum.normal}
 **GÜLSÜM [normal]:** Kilitli. Camlar sağlam. Kimse bir şey kırmamış. {kime: cengo, ekran: cengo+gulsum, yuz: cengo.kas}
 **CENGO [kas]:** Örtüyü kim örttü o zaman? {kime: peri, ekran: peri+cengo, yuz: peri.merakli}
 **PERİ [kas]:** Güzel soru. {ekran: peri+cengo, yuz: cengo.kas}
@@ -125,18 +125,18 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 ⚙ arka: A18 · figurler: peri, cengo · set: tayyor · cset: takim
 ⚙ Kural 21c: vale yüzü görmedi. Bağ sahnede söylenir ("O akşam atölyede genç kadın kim vardı?" "Gelin."); Defne ekranda görünür hâle gelir.
 
-*Teşvikiye. Atölyenin sokağı. Kırmızı yelekli genç bir vale, anahtar panosunun başında.* {gir: bulent, ekran: bulent, yuz: bulent.normal}
+*Teşvikiye. Atölyenin sokağı. Kasketli, hardal ceketli, iri yarı genç bir vale, anahtar panosunun başında.* {gir: bulent, ekran: bulent, yuz: bulent.normal}
 **BÜLENT [normal]:** Cengo abi! Arabayı çizdiğimi kimseye söylemedin, sağ ol. {gir: bulent, kime: cengo, ekran: cengo+bulent, yuz: cengo.normal}
 **CENGO [gulen]:** Ben görmem. Ama sen görmüşsündür. Salı akşamı ne gördün? {ekran: cengo+bulent, yuz: bulent.normal}
 **BÜLENT [normal]:** Gördüm abi. Organizatör var ya, kulaklıklı. Sekizi çeyrek geçe ön kapıdan çıktı, eli boş. {kime: cengo, ekran: cengo+bulent, yuz: cengo.gulen}
 **BÜLENT [normal]:** Sekiz buçukta da arka kapıdan bir kadın çıktı. Elinde uzun, siyah bir elbise kılıfı. Taksiye bindi. {ekran: cengo+bulent, yuz: cengo.gulen}
-**PERİ [merakli]:** Lâl Hanım mı? {ekran: peri+bulent, yuz: bulent.normal}
+**PERİ [merakli]:** O kadın Lâl Hanım mıydı? {ekran: peri+bulent, yuz: bulent.normal}
 **BÜLENT [normal]:** Yok abla, Lâl Hanım'ı tanırım. Genç bir kadındı. Başında şal vardı, yüzünü görmedim. {kime: peri, ekran: peri+bulent, yuz: peri.merakli}
 **CENGO [kas]:** Taksiciye ne dedi? {ekran: cengo+bulent, yuz: bulent.normal}
 **BÜLENT [normal]:** "Kurtuluş'a, terziye." Kapı açıktı, duydum. {kime: cengo, ekran: cengo+bulent, yuz: cengo.kas}
 **CENGO [kas]:** Genç bir kadın. O akşam atölyede genç kadın kim vardı? {kime: peri, ekran: peri+cengo, yuz: peri.merakli}
-**PERİ [kas]:** Gelin. {ekran: peri+cengo, yuz: cengo.kas}
-**CENGO [gulen]:** Bülent, çiziği unuttum. {gir: bulent, kime: bulent, ekran: cengo+bulent, yuz: bulent.normal}
+**PERİ [kas]:** Gelin vardı. Defne. {ekran: peri+cengo, yuz: cengo.kas}
+**CENGO [gulen]:** Bülent, arabadaki çiziği ben de unuttum. {gir: bulent, kime: bulent, ekran: cengo+bulent, yuz: bulent.normal}
 **BÜLENT [normal]:** Sağ ol abi. {cik, ekran: cengo+bulent, yuz: cengo.gulen}
 
 ## ipucu defne
@@ -146,15 +146,15 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 *Nişantaşı. Ersoy'ların salonu. Defne pencerenin önünde; ipek gömleği belde düğümlü, saçları omzunda. Sakin.* {gir: defne, ekran: defne, yuz: defne.normal}
 **PERİ [normal]:** Defne Hanım. Gelinliğiniz için çok üzgünüm. {gir: defne, kime: defne, ekran: peri+defne, yuz: defne.normal}
 **DEFNE [normal]:** Bulunur. Böyle şeyler bulunur. {gir: defne, ekran: peri+defne, yuz: peri.normal}
-**PERİ [kas]:** Çok sakinsiniz. {ekran: peri+defne, yuz: defne.normal}
+**PERİ [kas]:** Gelinliğiniz kayıp ama çok sakinsiniz. {ekran: peri+defne, yuz: defne.normal}
 **DEFNE [normal]:** Annem yeterince telaşlı. İkimize yeter. {ekran: peri+defne, yuz: peri.kas}
 **CENGO [normal]:** Düğüne üç gün var. Beş yüz kişi. {ekran: cengo+defne, yuz: defne.normal}
 **DEFNE [bardak]:** *(bardağı sıkarak)* Biliyorum kaç kişi. {kime: cengo, ekran: cengo+defne, yuz: cengo.normal}
 **PERİ [kas]:** Kimden şüpheleniyorsunuz? {ekran: peri+defne, yuz: defne.bardak}
 **DEFNE [gergin]:** Tolga Bey. Annemle kavgalı. Düğünü ertelemek istiyordu, annem izin vermedi. {kime: peri, ekran: peri+defne, yuz: peri.kas}
 **DEFNE [normal]:** Lâl Hanım değil. O gelinliği çok sevdi. {ekran: peri+defne, yuz: peri.kas}
-**CENGO [kas]:** Siz? {ekran: cengo+defne, yuz: defne.normal}
-**DEFNE [normal]:** Ben de sevdim. {kime: cengo, ekran: cengo+defne, yuz: cengo.kas}
+**CENGO [kas]:** Peki siz? Siz gelinliği sevdiniz mi? {ekran: cengo+defne, yuz: defne.normal}
+**DEFNE [normal]:** Ben de çok sevdim. {kime: cengo, ekran: cengo+defne, yuz: cengo.kas}
 *Defne pencereye dönüyor. Peri ile Cengo kapıya yürüyor.* {cik, ekran: peri+cengo, yuz: peri.kas+cengo.kas}
 **PERİ [kas]:** Gelinliği soruyorum, rahat. Düğünü soruyorum, bardağı sıkıyor. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
 **CENGO [kas]:** Gelinler gergin olur. {ekran: peri+cengo, yuz: peri.kas}
@@ -170,7 +170,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **TOLGA [normal]:** Kim olursan. Kolunu dördüncü nedimeye ver. Adım, dur, adım. {kime: cengo, ekran: cengo+tolga, yuz: cengo.gulen}
 *Cengo, kolunda pembe saten bir nedime, balon kemerinin altından yürüyor. Peri kapıda, kollarını kavuşturmuş.* {kare: K21}
 **NEDİME:** Gelin de provaya gelmiyor ki. "Cuma sabahı işim var, beni beklemeyin" dedi. {kare: K21}
-**PERİ [kas]:** Cuma sabahı. {ekran: peri+nedime, yuz: nedime.normal}
+**PERİ [kas]:** Cuma sabahı işi varmış demek. {ekran: peri+nedime, yuz: nedime.normal}
 *Tolga'nın kulaklığı ötüyor.* {ekran: tolga, yuz: tolga.normal}
 **TOLGA [normal]:** Canım, cumartesi salon boşalırsa sizin düğünü oraya alırım. Söz veremem ama umut var. {gir: tolga, kime: peri, ekran: peri+tolga, yuz: peri.kas}
 **CENGO [kas]:** Hangi düğün boşalıyor? {ekran: cengo+tolga, yuz: tolga.normal}
@@ -188,10 +188,10 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 
 *Kurtuluş. Dar bir sokakta eski bir terzi dükkânı. Mankende bir gelinlik; kuyruğu yarıya kadar sökülmüş.* {mekan, kare: D7}
 **PERİ [normal]:** Kurtuluş'ta kuyruk kesen bir tek usta kaldı. Sarkis Usta. {kare: D7}
-**SARKİS [normal]:** *(gözlüğünü düzeltip)* Kraliçe. Dergide görmüştüm. Taçlı. {gir: sarkis, ekran: peri+sarkis, yuz: peri.normal}
-**PERİ [utanmis]:** Şimdi taçsız. {ekran: peri+sarkis, yuz: sarkis.normal}
+**SARKİS [normal]:** *(gözlüğünü düzeltip)* Siz o kraliçesiniz. Dergide görmüştüm, başınızda taç vardı. {gir: sarkis, ekran: peri+sarkis, yuz: peri.normal}
+**PERİ [utanmis]:** Şimdi taçsızım. {ekran: peri+sarkis, yuz: sarkis.normal}
 **SARKİS [normal]:** Herkes sonunda taçsız. Gelinliğe mi geldiniz? Lâl işi. Dantelden tanırım. {ekran: peri+sarkis, yuz: peri.utanmis}
-**CENGO [kas]:** Kim getirdi? {ekran: cengo+sarkis, yuz: sarkis.normal}
+**CENGO [kas]:** Bu gelinliği size kim getirdi? {ekran: cengo+sarkis, yuz: sarkis.normal}
 **SARKİS [normal]:** Salı gece, genç bir hanım. Adını sormadım; parası peşin. {kime: cengo, ekran: cengo+sarkis, yuz: cengo.kas}
 **SARKİS [normal]:** Kuyruğu kesilecek, kısa olacak. Cuma sabah sekizde alacak. {ekran: cengo+sarkis, yuz: cengo.kas}
 **PERİ [merakli]:** Kısa mı? Beş yüz kişilik düğüne kısa gelinlik? {gir: sarkis, kime: sarkis, ekran: peri+sarkis, yuz: sarkis.normal}
@@ -349,7 +349,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 ⚙ etiket: Defne'nin parasını al, sırrını sakla
 
 **ÖNİZLEME:** Defne sana 15.000 ₺ verir; anneye "atölyeden çalınmış, terzide bulduk" dersin. Suç Lâl'in atölyesine kalır.
-**SONUÇ:** Defne'nin parasını aldın ve Müjgan Hanım'a hırsızın bulunamadığını söyledin. Gelinlik cumartesiye döndü; Defne nikâhından vazgeçti. Müjgan Hanım Nişantaşı'nda "Lâl'in atölyesi kalbur gibi" dedi. İki müşteri siparişini geri çekti.
+**SONUÇ:** Defne'nin parasını aldın ve Müjgan Hanım'a gelinliğin atölyeden çalınıp terzide bulunduğunu söyledin. Gelinlik cumartesiye döndü; Defne nikâhından vazgeçti. Müjgan Hanım Nişantaşı'nda "Lâl'in atölyesi kalbur gibi" dedi. İki müşteri siparişini geri çekti.
 **SEÇENEK:** “Parayı ver. Sırrın bende kalır.”
 **CENGO [kas]:** Parayı saydım, Peri. Lâl Hanım'ın atölyesine bir daha kim gider? {yuz: peri.utanmis}
 **DEFTER:** Defne'nin sırrı bende kaldı. Lâl Hanım'ın iki müşterisi gitti.
@@ -362,7 +362,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 
 *Akşam. Büro. Peri hâlâ masa örtüsüne sarılı, saçında krema. Cengo kravatını gevşetiyor.* {set: ortulu, ekran: peri+cengo, yuz: peri.normal+cengo.normal}
 *Kapı çalınıyor: üç kere.* {ekran: peri+cengo, yuz: peri.normal+cengo.normal}
-**PERİ [sasirmis]:** Ev sahibi! {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
+**PERİ [sasirmis]:** Ev sahibi! Kira için geldi! {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
 *Peri masanın arkasına çömeliyor. Cengo kapıyı açıyor. Eşikte Lâl Hanım, elinde siyah bir elbise kılıfı.* {gizle: peri, gir: lal, gi: kilif, ekran: peri+cengo, yuz: peri.sasirmis+cengo.normal}
 **LÂL [kilif]:** Tayyörünü pastaya gömmüşsün. Bunu giy. {gir: lal, kime: cengo, ekran: cengo+lal, yuz: cengo.normal}
 **PERİ [utanmis]:** *(masanın arkasından doğrularak)* Lâl Hanım. Beni sonunda hatırladınız mı? {gir: peri, kime: lal, ekran: peri+lal, yuz: lal.kilif}
@@ -371,9 +371,9 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **LÂL [kas]:** Bir kraliçe unutulunca nasıl bakar, merak ettim. {ekran: peri+lal, yuz: peri.sasirmis}
 *Lâl Hanım kapıda dönüyor.* {ekran: lal, yuz: lal.kas}
 **LÂL [normal]:** Geçen hafta elime bir müzayede kataloğu geçti. İçinde senin tanıyacağın bir şey vardı. {kime: peri, ekran: peri+lal, yuz: peri.sasirmis}
-**PERİ [sasirmis]:** Ne? {ekran: peri+lal, yuz: lal.normal}
-**LÂL [kas]:** Sonra. {cik, ekran: peri+lal, yuz: peri.sasirmis}
-**CENGO [normal]:** Gitti. {kime: peri, bag: dusuk, ekran: peri+cengo, yuz: peri.sasirmis}
+**PERİ [sasirmis]:** Ne vardı? {ekran: peri+lal, yuz: lal.normal}
+**LÂL [kas]:** Sonra anlatırım, Peri. {cik, ekran: peri+lal, yuz: peri.sasirmis}
+**CENGO [normal]:** Lâl Hanım gitti. {kime: peri, bag: dusuk, ekran: peri+cengo, yuz: peri.sasirmis}
 *Cengo kravatını çözüp masaya bırakıyor.* {bag: dusuk, kare: K32}
 **CENGO [normal]:** Takım yarın sahibine döner. İyi akşamlar. {bag: dusuk, kime: peri, ekran: peri+cengo, yuz: peri.sasirmis}
 **PERİ [sasirmis]:** Cengo… {bag: dusuk, ekran: peri+cengo, yuz: cengo.normal}

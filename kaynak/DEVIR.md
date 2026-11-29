@@ -8,6 +8,14 @@
 
 ---
 
+> ## 🔎 ORTAKTAN NOT — VAKA 2 RESİMLERİ ÖNCESİ DENETİM (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
+> V2 V3'teki gibi denetlendi: doğrulayıcı PASS, kapı V2 hikâye GEÇTİ, 8 test, sigara yok. **V2'nin kalan metin işleri kapandı** (Oğuz Bey):
+> kısa replik taraması yol (a) — 37 replik açıldı (ortalama 41; K21 uyarısı bilerek kalır); "Defne'nin parası" sonucu önizlemeye uydu;
+> hatırlatma listesi adım 3–5 (`vaka2_hatirlatma.md`, 138 madde, sorun yok). **SATIR-23:** giriş "Kızımın gelinliği kayboldu…" satırında A7'ye.
+> Resim benzerliği: **Bülent Tolga'nın aynısıydı → görünüşü tamamen yenilenir** (iri, traşlı, kumral, siyah vale kasketi, hardal vale ceketi;
+> form, anlatı, `adaylar.tsv`). Müjgan~Lâl, Gülsüm~Tuba, Sarkis~Vedat, Defne~Tuba Oğuz Bey "kalsın". Parti 1 istemleri G64/G64z,
+> durum `uretim/v2/DURUM.md`. **Bilgi:** V3 bitti ama Sedat, Ferruh vb. hâlâ `adaylar.tsv`'de (havuza yalnız Ayla taşındı).
+
 > ## 🖼️ ORTAKTAN NOT — VAKA 3 RESİMLERİ YENİLENDİ, KAPI GEÇTİ (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > V3 bugünkü kurallarla denetlendi: doğrulayıcı PASS, kapı V3 hikâye GEÇTİ, 8 test, sigara yok. Resim benzerliğinde Ayla~Şebnem → **Ayla'nın
 > yüzü ve saçı yenilendi** (yetmişlerinin sonu, uzun düz kül sarısı–gümüş saç, toka; kıyafet aynı) — G112/G113, form, diyalog anlatısı, `adaylar.tsv`.
