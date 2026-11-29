@@ -80,7 +80,7 @@
 - [u] **SATIR-20** Adı geçen herkes ekranda (iki yönlü)
 - [u] **SATIR-21** Yeni gelen: `{mekan}`, `{gir, gi}` ve yalnız gelen ekranda
 - [u] **SATIR-22** Sahneden ayrılan ve saklanan kişi
-- [X] **SATIR-23** Mekân ve açı çeşitliliği · NOT: giriş 23 replik tek arka planda (A6, bir kare K36); Gizem 18 (A27), Kenan 17 (A25) — sahibi (24 Kasım 2026): yeni açılar üretilecek (resim işi, Oğuz Bey; DEVIR V3 resim notu)
+- [u] **SATIR-23** Mekân ve açı çeşitliliği · NOT: 29 Kasım 2026 — giriş "Ben Nadide…" satırında A7'ye, Gizem "Pazar gece…" satırında A27b'ye (G114), Kenan "Soygunu sabah…" satırında A25c'ye (G115) geçer (Oğuz Bey)
 - [u] **SATIR-24** Hareket sahneleri (kovalamaca) kareleri
 - [u] **SATIR-25** Satır → görsel tablosu
 - [u] **SATIR-26** Diyaloğu satır satır yazmak (adım 3)

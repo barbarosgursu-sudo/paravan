@@ -766,7 +766,9 @@
     "portre_rana": "portre/portre_rana.webp",
     "portre_sadik": "portre/portre_sadik.webp",
     "portre_zerrin": "portre/portre_zerrin.webp",
-    "portre_sebnem": "portre/portre_sebnem.webp"
+    "portre_sebnem": "portre/portre_sebnem.webp",
+    "A27b": "arka_a27b.webp",
+    "A25c": "arka_a25c.webp"
   },
   "takma": {"_not": "Kendi görseli olmayan ifade başka bir sprite'ı kullanır."},
   "genis": [
@@ -983,9 +985,7 @@
     "nihat.sasirmis",
     "nihat.pazarlik",
     "defne.bardak",
-    "gizem.kadife4",
-    "A27b",
-    "A25c"
+    "gizem.kadife4"
   ],
   "_not_yer_tutucu": "Görseli henüz üretilmemiş ifadeler. Ekranda gri 'görsel yok' kutusu çıkar (görselsiz test, şablon 7. parça adım 5). Görsel gelince dosyalar'a eklenir, buradan silinir.",
   "yer_tutucu_metin": {
@@ -995,9 +995,7 @@
     "portre_jale": "Jale Hanım (portre)",
     "MASA_V7": "Masada Süheyla Hanım'ın kataloğu ve bir büyüteç",
     "defne.bardak": "Defne (defne.gergin ile aynı yüz, saç, kıyafet, ölçek): gergin, elinde bir su bardağını iki eliyle sıkıyor",
-    "MASA_V8": "Masada Bahar Hanım'ın reçel kavanozu ve kadife kutu",
-    "A27b": "Tophane, aynı sokağın ikinci açısı: eski apartmanın taş basamakları ve ahşap kapısı, yakından",
-    "A25c": "Susam imalathanesinin ikinci açısı: taş fırının ağzı, yanında duvarda kapalı ahşap dolap"
+    "MASA_V8": "Masada Bahar Hanım'ın reçel kavanozu ve kadife kutu"
   },
   "kesim_yz": [
     "muzeyyen.normal",
@@ -1237,6 +1235,54 @@
     "sebnem.kasik",
     "tarik.ofkeli",
     "tarik.telefon",
-    "tarik.utanmis"
+    "tarik.utanmis",
+    "ayla.normal",
+    "ayla.bakiyor",
+    "peri.trenckot.normal",
+    "peri.onluklu.normal",
+    "cengo.haki.normal",
+    "cengo.unlu.normal",
+    "nadide.normal",
+    "ferruh.normal",
+    "kenan.normal",
+    "gizem.normal",
+    "sedat.normal",
+    "rustem.normal",
+    "peri.trenckot.kas",
+    "peri.trenckot.merakli",
+    "peri.trenckot.kiskanc",
+    "peri.onluklu.kas",
+    "peri.onluklu.sasirmis",
+    "peri.onluklu.utanmis",
+    "cengo.haki.kas",
+    "cengo.haki.gulen",
+    "cengo.unlu.kas",
+    "cengo.unlu.gulen",
+    "nadide.kirgin",
+    "ferruh.terli",
+    "ferruh.itiraf",
+    "kenan.kizgin",
+    "gizem.isveli",
+    "gizem.kas",
+    "gizem.korkmus",
+    "ferruh.alingan",
+    "peri.trenckot_acik.normal",
+    "peri.trenckot_acik.kas",
+    "peri.trenckot_acik.sinirli",
+    "peri.trenckot_acik.utanmis",
+    "peri.trenckot_acik.sasirmis",
+    "peri.trenckot_acik.merakli",
+    "peri.trenckot_acik.kiskanc",
+    "peri.onluklu.simit_elinde",
+    "peri.onluklu.simit_isiriyor",
+    "gizem.telefon",
+    "gizem.ofkeli",
+    "gizem.suzuyor",
+    "gizem.simit",
+    "kenan.esniyor",
+    "kenan.onluksuz",
+    "ferruh.bembeyaz",
+    "sedat.tablet",
+    "gizem.tabla"
   ]
 }

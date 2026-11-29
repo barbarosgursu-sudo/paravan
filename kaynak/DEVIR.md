@@ -8,6 +8,13 @@
 
 ---
 
+> ## 🖼️ ORTAKTAN NOT — VAKA 3 RESİMLERİ YENİLENDİ, KAPI GEÇTİ (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
+> V3 bugünkü kurallarla denetlendi: doğrulayıcı PASS, kapı V3 hikâye GEÇTİ, 8 test, sigara yok. Resim benzerliğinde Ayla~Şebnem → **Ayla'nın
+> yüzü ve saçı yenilendi** (yetmişlerinin sonu, uzun düz kül sarısı–gümüş saç, toka; kıyafet aynı) — G112/G113, form, diyalog anlatısı, `adaylar.tsv`.
+> Öbür benzerlikler (Ferruh~Recep, Nadide~Müzeyyen, Rüstem~Nedim, Sedat~Emir, Kenan~Serkan) Oğuz Bey "kalsın". **SATIR-23:** giriş ortak büro A7'ye,
+> Gizem sahnesi yeni A27b'ye (G114), Kenan sahnesi yeni A25c'ye (G115) geçer (kanon + diyalog etiketi). Eski 46 figür yapay zekâyla yeniden
+> kesildi, poz tablosu yazıldı, 80 resme el onayı, 16 K11 kalsın. **`arac_kapi.js V3 resim` GEÇTİ.** Sırada görselli tur, SATIR-30, tablet, 19 ekran.
+
 > ## 🖼️ ORTAKTAN NOT — VAKA 4 RESİMLERİ BAŞLADI (28 Kasım 2026 akşam, Oğuz Bey'in bilgisayarı)
 > V4 üretimi Oğuz Bey'in bilgisayarında (aynı anda üretme). Parti 1 istemleri hazır: G1–G20 (26 dosya) — 5 kart (Peri `kase`/`kase_acik`,
 > Cengo `deri`, Gizem `kadife4`/`kirmizi`), 6 konuk temeli, 9 mekân (A30, A30b–d, A31–A35); büro ortak A6/A7/A8. `istem_kontrol.sh` çıkış 0,
