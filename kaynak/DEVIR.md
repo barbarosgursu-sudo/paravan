@@ -16,6 +16,9 @@
 > (form §16, diyalog anlatısı, `adaylar.tsv`): Feraye düz uzun saç + desenli şal; Sadık tıknaz, at kuyruklu; Tarık traşlı + iri siyah
 > gözlük; Rana kâkül + köşeli yüz; Zerrin bakır kızılı; Şebnem dikilmiş sarı saç + kırmızı yakalı aşçı ceketi. Kalsın: G11, G22, G30
 > (`vaka4_kapi.md`). Sırada Parti 3.
+> **29 Kasım — VAKA 4 RESİMLERİ BİTTİ VE GÖMÜLDÜ:** 87/87 onaylı, 75 görsel oyunda, 6 konuğun boyu, `kart_v4`, `masa_v4`, 6 portre, poz kaydı.
+> **`arac_kapi.js V4 resim` GEÇTİ**; görselli tur temiz, 8 test. 54 K11 Oğuz Bey "kalsın". **Barbaros için:** ortak araç `arac_kapi.js`
+> değişti (K9 nesneye bakışı kişi sanmıyor; K13 görünüşü aynı cümlede adı geçene bağlıyor) — yalnız bulgu azaltır. Ayrıntı `uretim/v4/DURUM.md`.
 
 > ## 🔎 ORTAKTAN NOT — VAKA 4 RESİMLERİ ÖNCESİ DENETİM (28 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > V4 metni V6–V8 kurallarıyla denetlendi: doğrulayıcı PASS, kapı V4 hikâye GEÇTİ, 8 test. Düzeltilen: **benzerlik bütün vakalarla** —

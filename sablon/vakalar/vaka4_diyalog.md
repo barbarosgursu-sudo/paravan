@@ -104,9 +104,9 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 
 *Kafenin önündeki yokuş. Kafası traşlı, iri siyah gözlüklü, keten gömlekli bir adam, elinde yeşil bir smoothie, telefonuna konuşuyor.* {gir: tarik, gi: telefon, ekran: tarik}
 **TARIK [ofkeli]:** …ve o kadın sırrımı falında söyledi! Takipçilerim bilsin, Cihangir bilsin! {kime: peri, ekran: peri+tarik, yuz: peri.normal}
-**CENGO [normal]:** Tarık Bey. Feraye Abla'nın işine bakıyoruz. Bir dakikanız var mı? {kime: tarik, ekran: cengo+tarik, yuz: tarik.ofkeli}
+**CENGO [normal]:** Tarık Bey. Feraye Abla'nın işine bakıyoruz. Bir dakikanız var mı? {kime: tarik, ekran: cengo+tarik, yuz: tarik.telefon}
 **TARIK [ofkeli]:** O kadının işine mi? Siz de mi onun adamısınız? {kime: cengo, ekran: cengo+tarik, yuz: cengo.normal}
-**CENGO [gulen]:** Ben kimsenin adamı değilim. Ama bir smoothie'ye hayır demem. {ekran: cengo+tarik, yuz: tarik.ofkeli}
+**CENGO [gulen]:** Ben kimsenin adamı değilim. Ama bir smoothie'ye hayır demem. {ekran: cengo+tarik, yuz: tarik.normal}
 **TARIK [normal]:** Smoothie yok. Ama konuşalım; şu kadının ne olduğunu herkes bilsin. {kime: cengo, ekran: cengo+tarik, yuz: cengo.gulen}
 **PERİ [kas]:** Size gelen mesajda "Sırrın bende" yazıyor. Neymiş o sır? {ekran: peri+tarik, yuz: tarik.normal}
 **TARIK [utanmis]:** Ben sabah beşi hiç görmedim. Öğlene kadar uyurum; "sabah beş" videolarını akşamdan çekiyoruz. {kime: peri, ekran: peri+tarik, yuz: peri.kas}
@@ -115,7 +115,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **CENGO [kas]:** Parayı ödediniz mi? {ekran: cengo+tarik, yuz: tarik.utanmis}
 **TARIK [ofkeli]:** Geçen perşembe akşam altıda yeşil kitaba yirmi bin koydum. Cuma sabah zarf yoktu. {kime: cengo, ekran: cengo+tarik, yuz: cengo.kas}
 **TARIK [ofkeli]:** Aynı mesaj Şebnem Hanım'a da gelmiş. Dizideki aşçı. O da ödemiş. {ekran: cengo+tarik, yuz: cengo.kas}
-**PERİ [merakli]:** Kafeye her gün öğlen geliyorsunuz. Kitabınızın adı da "Sabah Beşte Kalk". {gir: tarik, kime: tarik, ekran: peri+tarik, yuz: tarik.ofkeli}
+**PERİ [merakli]:** Kafeye her gün öğlen geliyorsunuz. Kitabınızın adı da "Sabah Beşte Kalk". {gir: tarik, kime: tarik, ekran: peri+tarik, yuz: tarik.utanmis}
 **TARIK [utanmis]:** Akşam beşte de kalkarım. Kafeden kalkıp eve uyumaya giderim. {kime: peri, ekran: peri+tarik, yuz: peri.merakli}
 **TARIK [normal]:** *(Peri'ye gülümseyerek)* Siz bir videoma gelin. Işığınız çok güzel. {ekran: peri+tarik, yuz: peri.merakli}
 **PERİ [kas]:** Akşamdan mı çekeceğiz? {ekran: peri+tarik, yuz: tarik.normal}
@@ -249,7 +249,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **ZERRİN [normal]:** Sadık, telveyi avludaki bidona boşalt. Komşular sabah saksılarına alıyor. {gir: zerrin, kime: sadik, ekran: zerrin+sadik, yuz: sadik.kova}
 **CENGO [kas]:** Kahvenin artığını mı satıyorsunuz? {gir: zerrin, kime: zerrin, ekran: cengo+zerrin, yuz: zerrin.normal}
 **ZERRİN [normal]:** Bedava veriyoruz. Telve iyi gübredir. {kime: cengo, ekran: cengo+zerrin, yuz: cengo.kas}
-**PERİ [kas]:** Tarık Bey. Mesajları siz yazdınız. {gir: tarik, kime: tarik, ekran: peri+tarik, yuz: tarik.ofkeli}
+**PERİ [kas]:** Tarık Bey. Mesajları siz yazdınız. {gir: tarik, kime: tarik, ekran: peri+tarik, yuz: tarik.utanmis}
 **TARIK [ofkeli]:** Ben mi? Ben de ödedim! Yirmi bin lira! {kime: peri, ekran: peri+tarik, yuz: peri.kas}
 **TARIK [telefon]:** Bakın, o numarayı kaç kere aradım! *(telefonunu uzatıp numaraya bir daha basarak)* {ekran: peri+tarik, yuz: peri.kas}
 *Garsonun önlük cebi titriyor; tepsideki fincanlar şıngırdıyor.* {kare: K63}
@@ -291,9 +291,9 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **SADIK [itiraf]:** Feraye Hanım'ın sözünü her gün kahve taşırken ezberledim. Mesajları onunla yazdım, herkes falcıya baksın diye. {ekran: peri+sadik, yuz: peri.kas}
 **SADIK [itiraf]:** Telefonu her akşam kapanışta açardım, mesajlara bakmak için. Bu akşam da açıktı. {ekran: peri+sadik, yuz: peri.kas}
 **SADIK [itiraf]:** Tarık Bey'den, Şebnem Hanım'dan, bir kişiden daha yirmişer bin aldım. Hepsi personel dolabımda. {ekran: peri+sadik, yuz: peri.kas}
-*Feraye nefes nefese yetişiyor.* {gir: feraye, gi: ofkeli, ekran: feraye}
+*Feraye nefes nefese yetişiyor.* {gir: feraye, gi: dertli, ekran: feraye}
 **FERAYE [ofkeli]:** Benim sözümle mi, Sadık? Ben sana ekmek verdim. {kime: sadik, ekran: feraye+sadik, yuz: sadik.itiraf}
-**SADIK [itiraf]:** Siz de benden sır aldınız, Feraye Hanım. {kime: feraye, ekran: sadik+feraye, yuz: feraye.ofkeli}
+**SADIK [itiraf]:** Siz de benden sır aldınız, Feraye Hanım. {kime: feraye, ekran: sadik+feraye, yuz: feraye.cokmus}
 *Feraye şalı Cengo'nun başından alıp Peri'nin telveli omuzlarına atıyor. Sonra Peri'nin elbisesindeki telveye eğiliyor.* {kare: K70, set: salli, cset: deri}
 **FERAYE [fal]:** Burada uzun bir yol görüyorum… {gir: feraye, kime: peri, ekran: peri+feraye, yuz: peri.kas}
 **PERİ [kas]:** Fala inanmam. {kime: feraye, ekran: peri+feraye, yuz: feraye.fal}

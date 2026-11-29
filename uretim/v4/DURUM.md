@@ -2,6 +2,16 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**29 Kasım 2026 — VAKA 4 GÖMÜLDÜ.** `arac_paket.js --yaz` (PARAVAN_IPLIK=4, 44 figür, ~1,5–2 saat): 75 görsel. Konuk boyları
+GOMME-13 tablosundan (Feraye 0,92 · Sadık 1,05 · Tarık 1,02 · Rana 0,96 · Zerrin 0,95 · Şebnem 0,96); ölçek `arac_yanyana.js --kesik --oran`:
+feraye 0,60 · sadik 0,68 · tarik 0,66 · rana 0,62 · zerrin 0,62 · sebnem 0,62. `kart_v4` (G87), `masa_v4` (900×500, y=180), 6 portre.
+Poz kaydı `vaka4_kapi.md → ## poz` (44 figür; feraye.normal kahkaha → "konuşmuyor" sayıldı). K12 için 6 satırda dinleme yüzü değişti
+(söz aynı): Tarık telefon/normal/utanmis, Feraye gelişte dertli, Sadık'ın lafında cokmus. Kapı aracı: K9 nesneye bakışı (kamera, fincan)
+kişi sanmıyor; K13 görünüşü aynı cümlede adı geçene bağlıyor ("mor şallı bir kadın" Peri'ye yazılmıyordu). 54 K11 (yan yana binme)
+Oğuz Bey "kalsın". **`arac_kapi.js V4 resim` GEÇTİ** (kapının içindeki derleme bir kez Windows dosya kilidinden düştü; yeniden koşunca geçti).
+Görselli tur (soz · dogru, --hepsi): JS hatası yok, taşma yok; adı geçen bayrakları 045 (mekân satırı) ve 127 (Feraye'nin şalı), ikisi de
+bilerek. Bilerek yer tutucu: `peri.telveli.sinirli`, `peri.kase.sinirli`, `cengo.salli.kas`, `cengo.salli.gulen` (yalnız kare arkasında).
+
 **29 Kasım 2026, 01:00 — PARTİ 3 TAMAM: 87/87 ONAYLI, el onayı G31–G87 (Oğuz Bey; G85 kişisiz).** Kalsın (`vaka4_kapi.md`):
 G36, G37 (paltosuz Peri, tarz), G54 (Feraye, benzerlik Bahar), G55 (Rana, benzerlik Peri), G60, G61 (Şebnem, benzerlik), G77 (tarz).
 El onayında Oğuz Bey'in iki düzeltmesi: G48 Gizem'in saçı tutan sol elinde parmak sırası (başparmak omuz tarafında) → yeniden üretildi;

@@ -4894,7 +4894,7 @@
                 "m": "Tarık Bey. Feraye Abla'nın işine bakıyoruz. Bir dakikanız var mı?",
                 "kime": "tarik",
                 "ekran": "cengo+tarik",
-                "yuz": "tarik.ofkeli"
+                "yuz": "tarik.telefon"
               },
               {
                 "k": "tarik",
@@ -4909,7 +4909,7 @@
                 "i": "gulen",
                 "m": "Ben kimsenin adamı değilim. Ama bir smoothie'ye hayır demem.",
                 "ekran": "cengo+tarik",
-                "yuz": "tarik.ofkeli"
+                "yuz": "tarik.normal"
               },
               {
                 "k": "tarik",
@@ -4971,7 +4971,7 @@
                 "gir": "tarik",
                 "kime": "tarik",
                 "ekran": "peri+tarik",
-                "yuz": "tarik.ofkeli"
+                "yuz": "tarik.utanmis"
               },
               {
                 "k": "tarik",
@@ -6160,7 +6160,7 @@
               "gir": "tarik",
               "kime": "tarik",
               "ekran": "peri+tarik",
-              "yuz": "tarik.ofkeli"
+              "yuz": "tarik.utanmis"
             },
             {
               "k": "tarik",
@@ -6356,7 +6356,7 @@
               "ekran": "peri+sadik",
               "yuz": "peri.kas"
             },
-            {"k": "not", "m": "Feraye nefes nefese yetişiyor.", "gir": "feraye", "gi": "ofkeli", "ekran": "feraye"},
+            {"k": "not", "m": "Feraye nefes nefese yetişiyor.", "gir": "feraye", "gi": "dertli", "ekran": "feraye"},
             {
               "k": "feraye",
               "i": "ofkeli",
@@ -6371,7 +6371,7 @@
               "m": "Siz de benden sır aldınız, Feraye Hanım.",
               "kime": "feraye",
               "ekran": "sadik+feraye",
-              "yuz": "feraye.ofkeli"
+              "yuz": "feraye.cokmus"
             },
             {
               "k": "not",

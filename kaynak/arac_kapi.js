@@ -207,12 +207,15 @@ function resimDenetle(g) {
     for (const mm of String(r.m).matchAll(BAK)) {
       const hedef = KIMLER.find(id => adlar(id).some(s => katla(mm[1]) === s));
       const bakan = r.k !== 'not' ? r.k : anilanlar(String(r.m).slice(0, mm.index)).find(x => x !== hedef);
+      if (!hedef) continue; // nesneye (kamera, fincan) bakış: kişi değil, bakış yönü serbest
       const f = figs.find(x => fid(x) === bakan);
       if (f && poz[f] && poz[f].bakis !== 'karşı') B2('K9', `${bakan} ${hedef}'e bakıyor, ama ${f} pozu ${poz[f].bakis} bakıyor`);
     }
     // K13
     if (r.k === 'not') for (const w of GORUNUS) if (katla(r.m).includes(w)) {
-      const kim = anilanlar(r.m)[0]; const f = figs.find(x => fid(x) === kim);
+      // görünüşün sahibi aynı cümlede, sözcükten önce adı geçen kişi; adı geçmiyorsa (ör. "mor şallı bir kadın giriyor") denetlenmez
+      const yer = katla(r.m).indexOf(w), cumle = String(r.m).slice(0, yer).split(/[.!?…]\s/).pop();
+      const kim = anilanlar(cumle)[0]; if (!kim) continue; const f = figs.find(x => fid(x) === kim);
       if (f && poz[f] && !poz[f].gorunus.some(x => x.startsWith(w.slice(0, 4)))) B2('K13', `metin ${kim} için "${w}" diyor, ${f} pozunda yok`);
     }
   }
