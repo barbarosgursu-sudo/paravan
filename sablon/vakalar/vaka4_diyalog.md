@@ -215,11 +215,11 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **ZERRİN [normal]:** Sadık, telveyi avludaki bidona boşalt. Komşular sabah saksılarına alıyor. {gir: zerrin, kime: sadik, ekran: zerrin+sadik, yuz: sadik.kova}
 **CENGO [kas]:** Kahvenin artığını mı satıyorsunuz? {gir: zerrin, kime: zerrin, ekran: cengo+zerrin, yuz: zerrin.normal}
 **ZERRİN [normal]:** Bedava veriyoruz. Telve iyi gübredir. {kime: cengo, ekran: cengo+zerrin, yuz: cengo.kas}
-*Sadık kovayı boşaltıp tepsisiyle geri geliyor.* {gir: sadik, gi: normal, ekran: sadik}
-**PERİ [normal]:** Sadık. Şantajcı sensin. Nasıl yaptığını da biliyorum. {gir: sadik, kime: sadik, ekran: peri+sadik, yuz: sadik.normal}
-**SADIK [normal]:** *(tepsiyi tutup gülümseyerek)* Ben kahve taşırım, efendim. {kime: peri, ekran: peri+sadik, yuz: peri.normal}
-**PERİ [kas]:** Elimde iki kanıt var. İkisi de seni gösteriyor. {ekran: peri+sadik, yuz: sadik.normal}
-**PERİ [kas]:** Şantajcı bu odadaysa, telefonu da üstündedir. Numarayı arıyorum. {ekran: peri+sadik, yuz: sadik.normal}
+*Sadık kovayı boşaltıp tepsisiyle geri geliyor.* {gir: sadik, gi: tepsi, ekran: sadik}
+**PERİ [normal]:** Sadık. Şantajcı sensin. Nasıl yaptığını da biliyorum. {gir: sadik, kime: sadik, ekran: peri+sadik, yuz: sadik.tepsi}
+**SADIK [tepsi]:** *(tepsiyi tutup gülümseyerek)* Ben kahve taşırım, efendim. {kime: peri, ekran: peri+sadik, yuz: peri.normal}
+**PERİ [kas]:** Elimde iki kanıt var. İkisi de seni gösteriyor. {ekran: peri+sadik, yuz: sadik.tepsi}
+**PERİ [kas]:** Şantajcı bu odadaysa, telefonu da üstündedir. Numarayı arıyorum. {ekran: peri+sadik, yuz: sadik.tepsi}
 *Peri numarayı arıyor. Sadık'ın önlük cebi titriyor; tepsideki fincanlar şıngırdıyor.* {kare: K63}
 *Herkes Sadık'a dönüyor. Sadık tepsiyi bırakıp arka kapıya koşuyor.* {cik, kare: K64}
 
@@ -232,9 +232,9 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **ZERRİN [normal]:** Sadık, telveyi avludaki bidona boşalt. Komşular sabah saksılarına alıyor. {gir: zerrin, kime: sadik, ekran: zerrin+sadik, yuz: sadik.kova}
 **CENGO [kas]:** Kahvenin artığını mı satıyorsunuz? {gir: zerrin, kime: zerrin, ekran: cengo+zerrin, yuz: zerrin.normal}
 **ZERRİN [normal]:** Bedava veriyoruz. Telve iyi gübredir. {kime: cengo, ekran: cengo+zerrin, yuz: cengo.kas}
-*Sadık kovayı boşaltıp tepsisiyle geri geliyor.* {gir: sadik, gi: normal, ekran: sadik}
-**PERİ [normal]:** Sadık. Şantajcı sensin. {gir: sadik, kime: sadik, ekran: peri+sadik, yuz: sadik.normal}
-**SADIK [normal]:** İki yıldır burada çalışıyorum, efendim. Bir kahve fazlası almadım. Kanıtınız ne? {kime: peri, ekran: peri+sadik, yuz: peri.normal}
+*Sadık kovayı boşaltıp tepsisiyle geri geliyor.* {gir: sadik, gi: tepsi, ekran: sadik}
+**PERİ [normal]:** Sadık. Şantajcı sensin. {gir: sadik, kime: sadik, ekran: peri+sadik, yuz: sadik.tepsi}
+**SADIK [tepsi]:** İki yıldır burada çalışıyorum, efendim. Bir kahve fazlası almadım. Kanıtınız ne? {kime: peri, ekran: peri+sadik, yuz: peri.normal}
 **PERİ [utanmis]:** …Elimde bir şey var ama sizi ikna edecek kadar değil. {ekran: peri+sadik, yuz: sadik.normal}
 **TARIK [ofkeli]:** Ben o numarayı yine arıyorum. Belki bu sefer açarlar! {gir: tarik, ekran: peri+tarik, yuz: peri.utanmis}
 *Tarık numarayı arıyor. Sadık'ın önlük cebi titriyor; tepsideki fincanlar şıngırdıyor.* {kare: K63}

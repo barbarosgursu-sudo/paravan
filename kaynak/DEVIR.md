@@ -19,6 +19,7 @@
 > **29 Kasım — VAKA 4 RESİMLERİ BİTTİ VE GÖMÜLDÜ:** 87/87 onaylı, 75 görsel oyunda, 6 konuğun boyu, `kart_v4`, `masa_v4`, 6 portre, poz kaydı.
 > **`arac_kapi.js V4 resim` GEÇTİ**; görselli tur temiz, 8 test. 54 K11 Oğuz Bey "kalsın". **Barbaros için:** ortak araç `arac_kapi.js`
 > değişti (K9 nesneye bakışı kişi sanmıyor; K13 görünüşü aynı cümlede adı geçene bağlıyor) — yalnız bulgu azaltır. Ayrıntı `uretim/v4/DURUM.md`.
+> Son denetimler de bitti: SATIR-30 tablosu (`uretim/v4/satir_resim_tablo.md`), tablet turu, 19 ekran boyu — V4 tamam.
 
 > ## 🔎 ORTAKTAN NOT — VAKA 4 RESİMLERİ ÖNCESİ DENETİM (28 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > V4 metni V6–V8 kurallarıyla denetlendi: doğrulayıcı PASS, kapı V4 hikâye GEÇTİ, 8 test. Düzeltilen: **benzerlik bütün vakalarla** —

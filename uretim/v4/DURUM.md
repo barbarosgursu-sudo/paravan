@@ -2,6 +2,11 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (28 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**29 Kasım 2026 — VAKA 4 SON DENETİMLER.** SATIR-30 tablosu `uretim/v4/satir_resim_tablo.md` (bütün yollar, 213 satır; uymayan yok):
+yüzleşmede Sadık'a `sadik.tepsi` (metin "tepsiyle geri geliyor / tepsiyi tutup", söz aynı); 4 eşleşme kısmen (Sadık fincan silmiyor, Zerrin
+kahve çekmiyor, Rana suçlarken Feraye gülüyor, Tarık sert sözde gülümsüyor) — kalsın önerisi. Tepsili Sadık 6 yeni K11 → Oğuz Bey "kalsın".
+Tablet turu (`--tablet`): JS hatası yok, taşma yok. 19 ekran boyu (`--cihaz`): 11 bayrak, hepsi açılış/V1 karar (bilinen), V4'te yok.
+
 **29 Kasım 2026 — VAKA 4 GÖMÜLDÜ.** `arac_paket.js --yaz` (PARAVAN_IPLIK=4, 44 figür, ~1,5–2 saat): 75 görsel. Konuk boyları
 GOMME-13 tablosundan (Feraye 0,92 · Sadık 1,05 · Tarık 1,02 · Rana 0,96 · Zerrin 0,95 · Şebnem 0,96); ölçek `arac_yanyana.js --kesik --oran`:
 feraye 0,60 · sadik 0,68 · tarik 0,66 · rana 0,62 · zerrin 0,62 · sebnem 0,62. `kart_v4` (G87), `masa_v4` (900×500, y=180), 6 portre.

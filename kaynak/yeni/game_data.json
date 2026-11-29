@@ -5966,7 +5966,7 @@
               "k": "not",
               "m": "Sadık kovayı boşaltıp tepsisiyle geri geliyor.",
               "gir": "sadik",
-              "gi": "normal",
+              "gi": "tepsi",
               "ekran": "sadik"
             },
             {
@@ -5976,11 +5976,11 @@
               "gir": "sadik",
               "kime": "sadik",
               "ekran": "peri+sadik",
-              "yuz": "sadik.normal"
+              "yuz": "sadik.tepsi"
             },
             {
               "k": "sadik",
-              "i": "normal",
+              "i": "tepsi",
               "m": "(tepsiyi tutup gülümseyerek) Ben kahve taşırım, efendim.",
               "kime": "peri",
               "ekran": "peri+sadik",
@@ -5991,14 +5991,14 @@
               "i": "kas",
               "m": "Elimde iki kanıt var. İkisi de seni gösteriyor.",
               "ekran": "peri+sadik",
-              "yuz": "sadik.normal"
+              "yuz": "sadik.tepsi"
             },
             {
               "k": "peri",
               "i": "kas",
               "m": "Şantajcı bu odadaysa, telefonu da üstündedir. Numarayı arıyorum.",
               "ekran": "peri+sadik",
-              "yuz": "sadik.normal"
+              "yuz": "sadik.tepsi"
             },
             {
               "k": "not",
@@ -6061,7 +6061,7 @@
               "k": "not",
               "m": "Sadık kovayı boşaltıp tepsisiyle geri geliyor.",
               "gir": "sadik",
-              "gi": "normal",
+              "gi": "tepsi",
               "ekran": "sadik"
             },
             {
@@ -6071,11 +6071,11 @@
               "gir": "sadik",
               "kime": "sadik",
               "ekran": "peri+sadik",
-              "yuz": "sadik.normal"
+              "yuz": "sadik.tepsi"
             },
             {
               "k": "sadik",
-              "i": "normal",
+              "i": "tepsi",
               "m": "İki yıldır burada çalışıyorum, efendim. Bir kahve fazlası almadım. Kanıtınız ne?",
               "kime": "peri",
               "ekran": "peri+sadik",

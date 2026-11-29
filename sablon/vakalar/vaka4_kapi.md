@@ -142,3 +142,10 @@ Sahibinin "kalsın" dediği bulgular (`- K<n> | <satırın başı>`). Bir daha s
 - K11 | O telefonu çekmecede tutma, Peri. Bir gü
 - K11 | Fincan bilmedi, Peri. Ama bu boncuğu yin
 - K11 | Biliyorum.
+<!-- K11: tepsili Sadık, yan yana binme — Oğuz Bey "kalsın" (29 Kasım 2026) -->
+- K11 | Sadık. Şantajcı sensin. Nasıl yaptığını
+- K11 | (tepsiyi tutup gülümseyerek) Ben kahve
+- K11 | Elimde iki kanıt var. İkisi de seni gö
+- K11 | Şantajcı bu odadaysa, telefonu da üstün
+- K11 | Sadık. Şantajcı sensin.
+- K11 | İki yıldır burada çalışıyorum, efendim.
