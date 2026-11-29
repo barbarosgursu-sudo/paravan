@@ -2,6 +2,11 @@
 
 > **Yenileme üretimi Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**29 Kasım 2026 gece — VAKA 3 SON DENETİMLER.** SATIR-30 tablosu `uretim/v3/satir_resim_tablo.md` (bütün yollar, 235 satır; uymayan yok):
+4 eşleşme kısmen (Peri suçlarken Ferruh `normal` iki satırda gülümsüyor, Nadide eksperi anarken de; Peri suçlarken Gizem `normal`) — sonraki
+satırda yüz değişiyor, kalsın önerisi. Satır 128 K11 de Oğuz Bey "kalsın" (toplam 16). Ferruh `terli`/`itiraf` poz kaydında konuşmuyor.
+Tablet turu (`--tablet`): JS hatası yok, taşma yok. 19 ekran boyu (`--cihaz`): 11 bayrak, hepsi açılış/V1 karar (bilinen), V3'te yok. **V3 tamam.**
+
 **29 Kasım 2026 akşam — VAKA 3 RESİM KAPISI GEÇTİ (Oğuz Bey).** G114 (A27b), G115 (A25c) onaylı (tarz GEÇTİ +0,198 / +0,204) ve gömüldü; Ayla'nın yeni figürleri ve portresi oyunda. 46 eski figür yapay zekâyla yeniden kesildi (GOMME-1; boylar aynı, temas sayfası temiz). Poz tablosu `vaka3_kapi.md → ## poz` (55 figür). 80 resmin el sayfasına bakıldı, hepsi temiz → el onayı (6 kişi sayısı uyarısı duvardaki Peri portresi). 16 K11 el binmesi Oğuz Bey "kalsın". `arac_kapi.js V3 resim` **GEÇTİ**. Hatırlatma kaydında SATIR-23 `[u]`. Sırada: görselli tur (`--hepsi`), SATIR-30 tablosu, tablet, 19 ekran boyu.
 
 **29 Kasım 2026, 17:00 — PARTİ 2 İSTEMLERİ (SATIR-23).** Giriş: "Ben Nadide…" satırında ortak büro A7'ye geçer (yeni resim yok, Oğuz Bey).

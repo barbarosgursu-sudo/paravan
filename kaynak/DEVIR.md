@@ -13,7 +13,8 @@
 > yüzü ve saçı yenilendi** (yetmişlerinin sonu, uzun düz kül sarısı–gümüş saç, toka; kıyafet aynı) — G112/G113, form, diyalog anlatısı, `adaylar.tsv`.
 > Öbür benzerlikler (Ferruh~Recep, Nadide~Müzeyyen, Rüstem~Nedim, Sedat~Emir, Kenan~Serkan) Oğuz Bey "kalsın". **SATIR-23:** giriş ortak büro A7'ye,
 > Gizem sahnesi yeni A27b'ye (G114), Kenan sahnesi yeni A25c'ye (G115) geçer (kanon + diyalog etiketi). Eski 46 figür yapay zekâyla yeniden
-> kesildi, poz tablosu yazıldı, 80 resme el onayı, 16 K11 kalsın. **`arac_kapi.js V3 resim` GEÇTİ.** Sırada görselli tur, SATIR-30, tablet, 19 ekran.
+> kesildi, poz tablosu yazıldı, 80 resme el onayı, 16 K11 kalsın. **`arac_kapi.js V3 resim` GEÇTİ.**
+> Son denetimler de bitti: SATIR-30 tablosu (`uretim/v3/satir_resim_tablo.md`, uymayan yok, 4 kısmen), tablet turu, 19 ekran boyu — V3 tamam.
 
 > ## 🖼️ ORTAKTAN NOT — VAKA 4 RESİMLERİ BAŞLADI (28 Kasım 2026 akşam, Oğuz Bey'in bilgisayarı)
 > V4 üretimi Oğuz Bey'in bilgisayarında (aynı anda üretme). Parti 1 istemleri hazır: G1–G20 (26 dosya) — 5 kart (Peri `kase`/`kase_acik`,
