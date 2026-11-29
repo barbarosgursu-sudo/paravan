@@ -2,6 +2,10 @@
 
 > **Yenileme üretimi Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**29 Kasım 2026, 16:40 — YENİLEME PARTİ 1 TAMAM: G112, G113 onaylı, el onayı (Oğuz Bey).** G112 tarz GEÇTİ (+0,119) · benzerlik GEÇTİ
+(en yakın Nadide 0,15); G113 tarz GEÇTİ (+0,094) · benzerlik GEÇTİ (en yakın Nesrin 0,14). Ayla havuza taşındı. Gömme V3'ün öbür yeni resimleriyle
+birlikte (eski `figur_ayla_normal`, `figur_ayla_bakiyor` ve `portre_ayla` yenisiyle değişir; boy 1,00 aynı).
+
 **29 Kasım 2026 — RESİM ÖNCESİ DENETİM VE YENİLEME PARTİ 1.** V3 bugünkü kurallarla denetlendi: doğrulayıcı PASS (V3 uyarısı yok), kapı V3 hikâye
 GEÇTİ, 8 test, sigara yok, kesinti yok, Gizem'in kıyafeti V3'e özgü. Resim benzerliği: Ferruh~Recep, Nadide~Müzeyyen, Rüstem~Nedim,
 Sedat~Emir, yazıda Rüstem~Ferruh → Oğuz Bey "kalsın" (V3 eski ve yayında). **Ayla~Şebnem (1,90) → Ayla'nın yüzü ve saçı yenilenir**
