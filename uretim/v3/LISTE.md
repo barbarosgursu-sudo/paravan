@@ -170,3 +170,10 @@ Baş kırpıkları temel onaylanınca hazırlanır: `peri_trenckot2_bas` (G1), `
 | G95 | arka plan | Susam'ın merkezi, dışarıdan: kapı önü (gündüz) | `A23d` | G10 |
 | G96 | ara kare | Kovalamaca sonu: Peri pembe önlüğü bağlıyor, Gizem omzundan susam yiyor | `K45b` | G58 (yeniden), G103 |
 | G97 | ara kare | Kovalamaca sonu: Gizem "Susamın kavrulmamış" diye takılıyor, önlüklü Peri ters bakıyor | `K45c` | G96, G103 |
+
+## Yenileme Parti 1 (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
+
+| G | tür | ne | anahtar | önce |
+|---|---|---|---|---|
+| G112 | figür | Ayla Hanım, normal — yeni yüz ve saç (G13'ün yerine) | `ayla.normal` | — |
+| G113 | figür | Ayla Hanım, Cengo'nun ellerine bakıyor — yeni yüz ve saç (G86'nın yerine) | `ayla.bakiyor` | G112 |

@@ -250,7 +250,7 @@ Para çuvaldan çıktı; 480.000 ₺ Susam'ın kendi parası. Soru, sigortaya ne
 - **Gizem:** 25, orta boy, kıvrımlı; **koyu bal rengi, omuz boyu dalgalı saç, kahküllü**; iri ela gözler, çilli burun, kırmızı değil **pembe-mercan ruj**; tezgâhta **pembe tezgâh önlüğü** dar beyaz tişörtün üstünde, önlük belden sıkı bağlı, kısa kot etek, beyaz spor ayakkabı; kulağında küçük simit şeklinde küpe. Sokakta: önlüksüz, dar beyaz tişört + kot etek + kot ceket omzunda. İşveli, kalçası tezgâha yaslı duruş. *(Peri'den açıkça daha az gösterişli: spor, genç, sokak; Peri saten/stiletto/film yıldızı. Defne koyu kestane uzun, Müjgan platin, Lâl gümüş kısa, Saadet koyu kızıl — bal rengi kahküllü ayrışır.)*
 - **Nadide:** 72, iri yapılı, dimdik; bembeyaz saç arkada topuz, altın çerçeveli gözlük boynunda zincirle; koyu yeşil yün elbise, üstünde el örgüsü bej hırka, iri altın broş (simit biçimli değil, düz); elinde baston ama kullanmıyor.
 - **Sedat (alarmcı):** 30'larında, kısa boylu, tıknaz, kel değil — kısa kıvırcık saç; iş tulumu (gri), belde alet çantası, kulakta kalem.
-- **Ayla Hanım (Badem'in şefi):** 50'lerinde, uzun boylu, kısa kesim kırçıl saç, beyaz şef ceketi, kollar sıvalı, elinde sıkma torbası; sert, iş bilen.
+- **Ayla Hanım (Badem'in şefi):** 70'lerinin sonunda, uzun boylu; yuvarlak, yumuşak, kırışık yüz, gülünce kısılan küçük gözler; göğsüne inen uzun, düz, ortadan ayrık saç, kül sarısı ile gümüş grisi karışık, bir yanında küçük bir toka (29 Kasım 2026, Oğuz Bey: Şebnem'e benziyordu); beyaz şef ceketi, kollar sıvalı, elinde sıkma torbası; sert, iş bilen.
 - **Rüstem Bey (un toptancısı):** 60'larında, iri, gür beyaz bıyık, yelek, takke yok; ceketinde un izi, elinde tespih değil hesap makinesi.
 
 **Kişiler (künye):**

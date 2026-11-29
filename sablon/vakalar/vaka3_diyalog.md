@@ -172,7 +172,7 @@ metnin andığı nesne görünüyor mu?* Adı geçen her kişi o satırda ekrand
 ⚙ arka: A28 · figurler: peri, cengo · set: trenckot_acik · cset: haki
 ⚙ Kural 21c: Kenan'ı aklar; Ferruh için yalnız sebep (merkezi satmak istemesi suç değildir).
 
-*Kadıköy. Badem Pastanesi: parlak bir vitrin, mutfak kapısı aralık. Beyaz şef ceketli, kısa kırçıl saçlı, uzun boylu bir kadın elinde sıkma torbasıyla.* {gir: ayla, ekran: ayla, yuz: ayla.normal}
+*Kadıköy. Badem Pastanesi: parlak bir vitrin, mutfak kapısı aralık. Beyaz şef ceketli, uzun düz kırçıl saçlı, yaşlıca, uzun boylu bir kadın elinde sıkma torbasıyla.* {gir: ayla, ekran: ayla, yuz: ayla.normal}
 **CENGO [normal]:** İş arıyorum. Hamurdan anlarım. {gir: ayla, kime: ayla, ekran: cengo+ayla, yuz: ayla.normal}
 **AYLA [bakiyor]:** *(Cengo'nun ellerine bakıp)* Bu eller hamur görmemiş. Sen iş aramıyorsun. {gir: ayla, kime: cengo, ekran: cengo+ayla, yuz: cengo.normal}
 **PERİ [normal]:** Haklısınız. Susam'ın müdürü Kenan'ı soracaktık. {ekran: peri+ayla, yuz: ayla.bakiyor}

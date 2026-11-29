@@ -1,5 +1,15 @@
 # Vaka 3 — durum
 
+> **Yenileme üretimi Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
+
+**29 Kasım 2026 — RESİM ÖNCESİ DENETİM VE YENİLEME PARTİ 1.** V3 bugünkü kurallarla denetlendi: doğrulayıcı PASS (V3 uyarısı yok), kapı V3 hikâye
+GEÇTİ, 8 test, sigara yok, kesinti yok, Gizem'in kıyafeti V3'e özgü. Resim benzerliği: Ferruh~Recep, Nadide~Müzeyyen, Rüstem~Nedim,
+Sedat~Emir, yazıda Rüstem~Ferruh → Oğuz Bey "kalsın" (V3 eski ve yayında). **Ayla~Şebnem (1,90) → Ayla'nın yüzü ve saçı yenilenir**
+(Oğuz Bey'in verdiği örnek fotoğraftaki tip sözle tarif edildi, fotoğraf referans değil): yetmişlerinin sonu, yuvarlak kırışık yüz,
+göğse inen uzun düz kül sarısı–gümüş saç, yanda toka; kıyafet, poz, renk aynı. Form, diyalog anlatısı, `adaylar.tsv` değişti; benzerlik
+`arac_benzerlik.js ayla` GEÇTİ. İstemler G112 (`ayla.normal`), G113 (`ayla.bakiyor`), zemin gri-mavi (`zemin.tsv`), `istem_kontrol.sh` çıkış 0.
+Açık: 3 yeni açı (SATIR-23: giriş A6, Gizem A27, Kenan A25) — giriş için ortak büro A7 kullanılabilir mi, Oğuz Bey'e soruldu.
+
 **Aşama (8 Kasım 2026 gece, Onay 3): K45 düzeltmesi OYUNDA.** Sahibi K45'te Gizem'in susamı 5. satırdan önce yediğini,
 Peri'nin elinde ayakkabı olduğunu, "önlüğü bağlıyor" satırının resimde olmadığını bulmuştu.
 - **G58 (K45):** yalnız uzatma anı (ilk 4 satır); eski `eski_onay3/G58_2.png`. **G96 (K45b, yeni):** Peri önlüğü bağlıyor,

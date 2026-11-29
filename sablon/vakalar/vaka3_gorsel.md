@@ -30,7 +30,7 @@ Referans dosyaları: `vaka3_sayfa/ref/`. **Susam dörtlüsü şeridi** (K39, K40
 | G10 | arka plan | Susam'ın merkezi: tezgâh ve afiş | `A23` | tarz_mekan_ic.jpg, L1_peri_yuz.jpg | Aşama 1 · Ana referanslar |
 | G11 | arka plan | Susam'ın imalathanesi: fırın, pekmez kazanı, susam tablaları | `A25` | tarz_mekan_ic.jpg | Aşama 1 · Ana referanslar |
 | G12 | figür | Sedat (alarmcı) | `sedat.normal` | tarz_govde_erkek.jpg | Beklemeden · onaya bağlı değil |
-| G13 | figür | Ayla Hanım (Badem'in şefi) | `ayla.normal` | tarz_govde_kadin.jpg | Beklemeden · onaya bağlı değil |
+| G13 | figür | Ayla Hanım (Badem'in şefi) — YERİNİ G112 ALDI (29 Kas, yeni yüz ve saç) | — | tarz_govde_kadin.jpg | Beklemeden · onaya bağlı değil |
 | G14 | figür | Rüstem Bey (un toptancısı) | `rustem.normal` | tarz_govde_iri_erkek.jpg | Beklemeden · onaya bağlı değil |
 | G15 | arka plan | Susam'ın arka sokağı | `A26` | tarz_sokak.jpg | Beklemeden · onaya bağlı değil |
 | G16 | arka plan | Tophane: eski apartmanın önü | `A27` | tarz_sokak.jpg | Beklemeden · onaya bağlı değil |
@@ -104,7 +104,7 @@ Referans dosyaları: `vaka3_sayfa/ref/`. **Susam dörtlüsü şeridi** (K39, K40
 | G83 | figür | Kenan, önlüksüz, önlük elinde, öfkeli | `kenan.onluksuz` | uretim/v3/prompts | Onay 3 |
 | G84 | figür | Ferruh, yüzü bembeyaz | `ferruh.bembeyaz` | uretim/v3/prompts | Onay 3 |
 | G85 | figür | Sedat, tableti açık, ekrana bakıyor | `sedat.tablet` | uretim/v3/prompts | Onay 3 |
-| G86 | figür | Ayla Hanım, Cengo'nun ellerine bakıyor | `ayla.bakiyor` | uretim/v3/prompts | Onay 3 |
+| G86 | figür | Ayla Hanım, Cengo'nun ellerine bakıyor — YERİNİ G113 ALDI (29 Kas) | — | uretim/v3/prompts | Onay 3 |
 | G87 | ara kare | Yüzleşme (Kenan yolu): herkes Ferruh'a dönmüş, Ferruh donmuş | `K40a` | uretim/v3/prompts | Onay 3 |
 | G88 | ara kare | Yüzleşme (Gizem yolu): fotoğraf elden ele, herkes Ferruh'a dönmüş | `K40b` | uretim/v3/prompts | Onay 3 |
 | G89 | ara kare | İmalathane girişi: Kenan hamur kesiyor | `K54` | uretim/v3/prompts | Onay 3 |
@@ -116,3 +116,5 @@ Referans dosyaları: `vaka3_sayfa/ref/`. **Susam dörtlüsü şeridi** (K39, K40
 | G95 | arka plan | Susam'ın merkezi, dışarıdan: kapı önü (gündüz) | `A23d` | uretim/v3/prompts | Onay 3 |
 | G96 | ara kare | Kovalamaca sonu: Peri pembe önlüğü bağlıyor, Gizem omzundan susam yiyor | `K45b` | uretim/v3/prompts | Onay 3 |
 | G97 | ara kare | Kovalamaca sonu: Gizem "Susamın kavrulmamış" diye takılıyor, önlüklü Peri ters bakıyor | `K45c` | uretim/v3/prompts | Onay 3 |
+| G112 | figür | Ayla Hanım, normal — yeni yüz ve saç, kıyafet aynı (G13'ün yerine; 29 Kasım 2026, Oğuz Bey) | `ayla.normal` | uretim/v3/prompts | Parti 1 (29 Kas) |
+| G113 | figür | Ayla Hanım, Cengo'nun ellerine bakıyor — yeni yüz ve saç (G86'nın yerine) | `ayla.bakiyor` | uretim/v3/prompts | Parti 1 (29 Kas) |
