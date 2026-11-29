@@ -286,7 +286,9 @@
         "A70",
         "A71",
         "A72",
-        "A73"
+        "A73",
+        "A27b",
+        "A25c"
       ],
       "kareler": [
         "D1",
@@ -3213,6 +3215,7 @@
                 "k": "gizem",
                 "i": "normal",
                 "m": "Pazar gece on bir buçukta dükkâna geri döndüm. Artan simitler için. Patron yasaklıyor; artanı çöpe attırır.",
+                "arka": "A27b",
                 "kime": "cengo",
                 "cengo": "kas",
                 "ekran": "cengo+gizem"
@@ -3353,6 +3356,7 @@
                 "k": "cengo",
                 "i": "kas",
                 "m": "Soygunu sabah ilk sen görmüşsün. Altı buçukta.",
+                "arka": "A25c",
                 "ekran": "cengo+kenan",
                 "yuz": "kenan.kizgin"
               },
@@ -3870,6 +3874,7 @@
               "k": "nadide",
               "i": "normal",
               "m": "Ben Nadide. Susam Pastanesi benim. Kırk beş yıl önce kocamla tek tezgâhla açtık, şimdi dört dükkân.",
+              "arka": "A7",
               "kime": "peri",
               "ekran": "peri+nadide",
               "yuz": "peri.kas"

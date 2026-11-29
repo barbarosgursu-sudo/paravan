@@ -177,3 +177,12 @@ Baş kırpıkları temel onaylanınca hazırlanır: `peri_trenckot2_bas` (G1), `
 |---|---|---|---|---|
 | G112 | figür | Ayla Hanım, normal — yeni yüz ve saç (G13'ün yerine) | `ayla.normal` | — |
 | G113 | figür | Ayla Hanım, Cengo'nun ellerine bakıyor — yeni yüz ve saç (G86'nın yerine) | `ayla.bakiyor` | G112 |
+
+## Yenileme Parti 2 (29 Kasım 2026) — SATIR-23 ikinci açılar
+
+Giriş (büro A6) için yeni resim yok: sahne ortasında ortak büro A7'ye geçer (Oğuz Bey).
+
+| G | tür | ne | anahtar | önce |
+|---|---|---|---|---|
+| G114 | arka plan | Tophane, apartman kapısı (A27'nin ters açısı) | `A27b` | — |
+| G115 | arka plan | İmalathane, fırın ve dolap (A25'in ikinci açısı) | `A25c` | — |

@@ -2,6 +2,10 @@
 
 > **Yenileme üretimi Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**29 Kasım 2026, 17:00 — PARTİ 2 İSTEMLERİ (SATIR-23).** Giriş: "Ben Nadide…" satırında ortak büro A7'ye geçer (yeni resim yok, Oğuz Bey).
+Gizem sahnesi "Pazar gece on bir buçukta…" satırında A27b'ye (G114, sokağın ters açısı), Kenan sahnesi "Soygunu sabah…" satırında
+A25c'ye (G115, fırın + dolap) geçer. Anahtarlar kanonda ve yer tutucu; söz farkı 0. `istem_kontrol.sh` çıkış 0.
+
 **29 Kasım 2026, 16:40 — YENİLEME PARTİ 1 TAMAM: G112, G113 onaylı, el onayı (Oğuz Bey).** G112 tarz GEÇTİ (+0,119) · benzerlik GEÇTİ
 (en yakın Nadide 0,15); G113 tarz GEÇTİ (+0,094) · benzerlik GEÇTİ (en yakın Nesrin 0,14). Ayla havuza taşındı. Gömme V3'ün öbür yeni resimleriyle
 birlikte (eski `figur_ayla_normal`, `figur_ayla_bakiyor` ve `portre_ayla` yenisiyle değişir; boy 1,00 aynı).

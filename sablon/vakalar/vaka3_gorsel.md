@@ -118,3 +118,5 @@ Referans dosyaları: `vaka3_sayfa/ref/`. **Susam dörtlüsü şeridi** (K39, K40
 | G97 | ara kare | Kovalamaca sonu: Gizem "Susamın kavrulmamış" diye takılıyor, önlüklü Peri ters bakıyor | `K45c` | uretim/v3/prompts | Onay 3 |
 | G112 | figür | Ayla Hanım, normal — yeni yüz ve saç, kıyafet aynı (G13'ün yerine; 29 Kasım 2026, Oğuz Bey) | `ayla.normal` | uretim/v3/prompts | Parti 1 (29 Kas) |
 | G113 | figür | Ayla Hanım, Cengo'nun ellerine bakıyor — yeni yüz ve saç (G86'nın yerine) | `ayla.bakiyor` | uretim/v3/prompts | Parti 1 (29 Kas) |
+| G114 | arka plan | Tophane, aynı sokak ters açıdan: apartman kapısı ve basamaklar (SATIR-23; 29 Kasım 2026, Oğuz Bey) | `A27b` | uretim/v3/prompts | Parti 2 (29 Kas) |
+| G115 | arka plan | Susam imalathanesi, fırın ağzı ve duvardaki ahşap dolap (SATIR-23; 29 Kasım 2026, Oğuz Bey) | `A25c` | uretim/v3/prompts | Parti 2 (29 Kas) |

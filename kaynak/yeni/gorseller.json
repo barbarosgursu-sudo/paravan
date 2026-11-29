@@ -952,7 +952,9 @@
     "A70": {"ad": "Yeniköy · iskele", "grup": "yenikoy", "aksam": true},
     "A71": {"ad": "Büro · akşam (V8)", "grup": "buro_aksam", "aksam": true},
     "A72": {"ad": "Büro · gündüz (V5)", "grup": "buro_gunduz"},
-    "A73": {"ad": "Büro · akşam (V5)", "grup": "buro_aksam", "aksam": true}
+    "A73": {"ad": "Büro · akşam (V5)", "grup": "buro_aksam", "aksam": true},
+    "A27b": {"ad": "Tophane · apartman kapısı", "grup": "tophane"},
+    "A25c": {"ad": "Susam · imalathane, fırın", "grup": "imalathane"}
   },
   "yer_tutucu": [
     "peri.telveli.sinirli",
@@ -981,7 +983,9 @@
     "nihat.sasirmis",
     "nihat.pazarlik",
     "defne.bardak",
-    "gizem.kadife4"
+    "gizem.kadife4",
+    "A27b",
+    "A25c"
   ],
   "_not_yer_tutucu": "Görseli henüz üretilmemiş ifadeler. Ekranda gri 'görsel yok' kutusu çıkar (görselsiz test, şablon 7. parça adım 5). Görsel gelince dosyalar'a eklenir, buradan silinir.",
   "yer_tutucu_metin": {
@@ -991,7 +995,9 @@
     "portre_jale": "Jale Hanım (portre)",
     "MASA_V7": "Masada Süheyla Hanım'ın kataloğu ve bir büyüteç",
     "defne.bardak": "Defne (defne.gergin ile aynı yüz, saç, kıyafet, ölçek): gergin, elinde bir su bardağını iki eliyle sıkıyor",
-    "MASA_V8": "Masada Bahar Hanım'ın reçel kavanozu ve kadife kutu"
+    "MASA_V8": "Masada Bahar Hanım'ın reçel kavanozu ve kadife kutu",
+    "A27b": "Tophane, aynı sokağın ikinci açısı: eski apartmanın taş basamakları ve ahşap kapısı, yakından",
+    "A25c": "Susam imalathanesinin ikinci açısı: taş fırının ağzı, yanında duvarda kapalı ahşap dolap"
   },
   "kesim_yz": [
     "muzeyyen.normal",

@@ -29,7 +29,7 @@ metnin andığı nesne görünüyor mu?* Adı geçen her kişi o satırda ekrand
 **PERİ [kas]:** Ben o değilim. {ekran: peri+nadide, yuz: nadide.normal}
 **NADİDE [normal]:** Tabii, tabii. {ekran: peri+nadide, yuz: peri.kas}
 **CENGO [gulen]:** Kılık çok işe yaradı. Kapıdan girer girmez tanıdı. {kime: peri, ekran: peri+cengo, yuz: peri.kas}
-**NADİDE [normal]:** Ben Nadide. Susam Pastanesi benim. Kırk beş yıl önce kocamla tek tezgâhla açtık, şimdi dört dükkân. {kime: peri, ekran: peri+nadide, yuz: peri.kas}
+**NADİDE [normal]:** Ben Nadide. Susam Pastanesi benim. Kırk beş yıl önce kocamla tek tezgâhla açtık, şimdi dört dükkân. {arka: A7, kime: peri, ekran: peri+nadide, yuz: peri.kas}
 **NADİDE [kirgin]:** Pazar gece Karaköy'deki merkezi soymuşlar. Arka cam kırık, kasa açık. Hafta sonunun hasılatı gitmiş. {ekran: peri+nadide, yuz: peri.kas}
 **CENGO [kas]:** Ne kadar? {ekran: cengo+nadide, yuz: nadide.kirgin}
 **NADİDE [kirgin]:** Yedi yüz yirmi bin lira. Ferruh defterden hesaplayıp sigortaya bildirdi. Kamera da tam o gece bozukmuş. {kime: cengo, ekran: cengo+nadide, yuz: cengo.kas}
@@ -132,7 +132,7 @@ metnin andığı nesne görünüyor mu?* Adı geçen her kişi o satırda ekrand
 **GİZEM [isveli]:** Tabii, tatlım. {ekran: peri+gizem, yuz: peri.kas}
 **GİZEM [isveli]:** Sana anlatırım, Cengo. Afiş hanıma değil. {kime: cengo, ekran: cengo+gizem, yuz: cengo.gulen}
 **PERİ [kiskanc]:** Afiş hanım burada ve duyuyor. {ekran: peri+gizem, yuz: gizem.isveli}
-**GİZEM [normal]:** Pazar gece on bir buçukta dükkâna geri döndüm. Artan simitler için. Patron yasaklıyor; artanı çöpe attırır. {kime: cengo, cengo: kas, ekran: cengo+gizem}
+**GİZEM [normal]:** Pazar gece on bir buçukta dükkâna geri döndüm. Artan simitler için. Patron yasaklıyor; artanı çöpe attırır. {arka: A27b, kime: cengo, cengo: kas, ekran: cengo+gizem}
 **GİZEM [normal]:** Arka kapıdan girdim. Alarm ötmedi. Ofiste ışık vardı. {ekran: cengo+gizem, yuz: cengo.kas}
 **GİZEM [korkmus]:** Ofisin kapısı aralıktı. Kasanın başında biri vardı, sırtı bana dönüktü. {ekran: cengo+gizem, yuz: cengo.kas}
 **GİZEM [korkmus]:** Telefonu çıkarıp çektim. Elim titriyordu; tablayı bırakmak aklıma bile gelmedi. {ekran: cengo+gizem, yuz: cengo.kas}
@@ -155,7 +155,7 @@ metnin andığı nesne görünüyor mu?* Adı geçen her kişi o satırda ekrand
 *Kenan kocaman esniyor. Gözlerinin altında koyu halkalar var.* {gir: kenan, gi: esniyor, ekran: kenan}
 **PERİ [kas]:** Onda yatan biri öğlen böyle esnemez, Kenan Bey. Siz o gece hiç uyumamışsınız. {gir: kenan, gi: normal, kime: kenan, ekran: peri+kenan}
 **KENAN [kizgin]:** Uykumu da mı size soracağım? {kime: peri, ekran: peri+kenan, yuz: peri.kas}
-**CENGO [kas]:** Soygunu sabah ilk sen görmüşsün. Altı buçukta. {ekran: cengo+kenan, yuz: kenan.kizgin}
+**CENGO [kas]:** Soygunu sabah ilk sen görmüşsün. Altı buçukta. {arka: A25c, ekran: cengo+kenan, yuz: kenan.kizgin}
 **KENAN [normal]:** Her sabah fırını ben açarım. O sabah da açtım, kasayı açık buldum. {kime: cengo, ekran: cengo+kenan, yuz: cengo.kas}
 **KENAN [kizgin]:** Maaşlar iki aydır geç yatıyor. Maaşı Ferruh Bey yatırır. {kime: peri, ekran: peri+kenan, yuz: peri.kas}
 **KENAN [kizgin]:** Bu dükkân batıyor, hanımefendi. Herkes biliyor, Nadide Hanım hariç. {ekran: peri+kenan, yuz: peri.kas}
