@@ -14,7 +14,7 @@
 > hatırlatma listesi adım 3–5 (`vaka2_hatirlatma.md`, 138 madde, sorun yok). **SATIR-23:** giriş "Kızımın gelinliği kayboldu…" satırında A7'ye.
 > Resim benzerliği: **Bülent Tolga'nın aynısıydı → görünüşü tamamen yenilenir** (iri, traşlı, kumral, siyah vale kasketi, hardal vale ceketi;
 > form, anlatı, `adaylar.tsv`). Müjgan~Lâl, Gülsüm~Tuba, Sarkis~Vedat, Defne~Tuba Oğuz Bey "kalsın". Parti 1 istemleri G64/G64z,
-> durum `uretim/v2/DURUM.md`. **Bilgi:** V3 bitti ama Sedat, Ferruh vb. hâlâ `adaylar.tsv`'de (havuza yalnız Ayla taşındı).
+> durum `uretim/v2/DURUM.md`. **Akşam:** V2'ye kanıt kısa adları eklendi (`## kanit`, 15 ad; doğrulayıcı K19 bunu yalnız bölüm varsa denetliyor — V1'de de yok). **Bilgi:** V3 bitti ama Sedat, Ferruh vb. hâlâ `adaylar.tsv`'de (havuza yalnız Ayla taşındı).
 
 > ## 🖼️ ORTAKTAN NOT — VAKA 3 RESİMLERİ YENİLENDİ, KAPI GEÇTİ (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > V3 bugünkü kurallarla denetlendi: doğrulayıcı PASS, kapı V3 hikâye GEÇTİ, 8 test, sigara yok. Resim benzerliğinde Ayla~Şebnem → **Ayla'nın

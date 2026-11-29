@@ -2093,6 +2093,23 @@
           "tolga_gordu": {"i": "normal", "yuz": "peri.kas"},
           "cuma_sekiz": {"i": "normal", "yuz": "peri.kas"},
           "defne_cuma": {"i": "normal", "yuz": "peri.kas"}
+        },
+        "kanit_ad": {
+          "lal_kilitledi": "Lâl'in kilitlediği kapılar",
+          "defne_kaldi": "Defne prova odasında yalnız",
+          "lal_borc": "Atölyenin kumaş borcu",
+          "ortu_ortulmez": "Gelinliğe örtü örtülmez",
+          "kapi_saglam": "Sağlam kapılar, boş manken",
+          "tolga_eli_bos": "Tolga eli boş çıktı",
+          "kilifli_kadin": "Kılıflı genç kadın",
+          "kurtulus": "\"Kurtuluş'a, terziye\"",
+          "defne_sakin": "Gelinin rahatlığı",
+          "tolga_kavga": "Tolga ile anne kavgalı",
+          "tolga_telefon": "Tolga'nın telefonu",
+          "tolga_gordu": "Tolga'nın atölye ziyareti",
+          "defne_cuma": "Gelinin cuma işi",
+          "terzi_gelinlik": "Terzideki gelinlik",
+          "cuma_sekiz": "Cuma sabah sekiz"
         }
       },
       "anahtarlar": {

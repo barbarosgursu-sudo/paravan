@@ -2,6 +2,8 @@
 
 > **Yenileme üretimi Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**29 Kasım 2026 akşam — KANIT KISA ADLARI (KOD-89).** V2'de `## kanit` yoktu (V3–V8'de var; Kim yaptı? ekranı tam metne düşüyordu). 15 kısa ad yazıldı; doğrulayıcı PASS, kapı V2 hikâye GEÇTİ, sızıntı V2 40 temiz, 8 test. Oğuz Bey resimsiz hâli oyunda deniyor; Bülent'in eski resmi yeni resim gelene dek oyunda.
+
 **29 Kasım 2026 — RESİM ÖNCESİ DENETİM VE YENİLEME PARTİ 1 İSTEMLERİ.** V2 bugünkü kurallarla denetlendi (V3'teki gibi):
 doğrulayıcı PASS, kapı V2 hikâye GEÇTİ, 8 test, sigara yok, Gizem V2'de yok, Peri ince ten rengi çoraplı (ISTEM-20).
 Kalan metin işleri kapandı (Oğuz Bey): kısa replik taraması yol (a), 37 replik açıldı (ortalama 37 → 41; K21 uyarısı bilerek kalır);

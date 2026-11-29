@@ -302,6 +302,25 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **MASUM lal:** Lâl masumdu: anahtar ondaydı ama gelinliği provadan sonra Defne aldı.
 **MASUM tolga:** Tolga masumdu: uğradığında gelinlik yerindeydi, gelin de yanındaydı. Gelinliği Defne aldı.
 
+## kanit
+⚙ Kim yaptı? ekranında kanıtın kısa adı (KOD-89; V2'ye 29 Kasım 2026'da eklendi, Oğuz Bey). Listede yalnız ad görünür, tam metin dokununca açılır. Ad olgunun kendi metninde olanı söyler, fazlasını değil (Nurcan). 2–4 kelime.
+
+**lal_kilitledi:** Lâl'in kilitlediği kapılar
+**defne_kaldi:** Defne prova odasında yalnız
+**lal_borc:** Atölyenin kumaş borcu
+**ortu_ortulmez:** Gelinliğe örtü örtülmez
+**kapi_saglam:** Sağlam kapılar, boş manken
+**tolga_eli_bos:** Tolga eli boş çıktı
+**kilifli_kadin:** Kılıflı genç kadın
+**kurtulus:** "Kurtuluş'a, terziye"
+**defne_sakin:** Gelinin rahatlığı
+**tolga_kavga:** Tolga ile anne kavgalı
+**tolga_telefon:** Tolga'nın telefonu
+**tolga_gordu:** Tolga'nın atölye ziyareti
+**defne_cuma:** Gelinin cuma işi
+**terzi_gelinlik:** Terzideki gelinlik
+**cuma_sekiz:** Cuma sabah sekiz
+
 ## ani
 ⚙ Anı defterinde vakanın hatırlatması (Peri'nin notunun üstünde, bütün kararlarda aynı). Yalnız her yolda oynayan itiraf sahnesinin (kovalamaca) söylediği; karara göre değişen hiçbir şey yazılmaz. 2–3 cümle: müşteri ve kayıp, kim almıştı, neden.
 
