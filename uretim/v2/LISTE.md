@@ -60,3 +60,56 @@ ile `zemin.tsv`'de: Peri `tayyor`/`kremali`/`ortulu` ve Cengo `takim` açık bej
 | G28 | kıyafet kartı | Bülent: siyah pantolon, siyah bağcıklı ayakkabı | — | G9 |
 | G29 | kıyafet kartı | Sarkis: koyu gri pileli pantolon, eski kahverengi ayakkabı | — | G10 |
 
+## Parti 3 (3 Aralık 2026 gece; Parti 1 ve 2 onaylı, 29 resim)
+
+İstemler `uret_istem_parti3a.py` (figürler G30–G56) ve `uret_istem_parti3b.py` (detaylar, kareler, kart afişi G57–G76); `istem_kontrol.sh` çıkış 0. Satır dökümü kapının son çalışmasından yenilendi (Lâl ve Tolga anlatısı). Referanslar `referanslar/`: Peri tayyör baş kırpığı (G20'den), büro A5b/A6/A7/A8, şerit Müjgan–Defne–Lâl–Tolga. **Nedime yeni konuk:** `adaylar.tsv`, benzerlik GEÇTİ (önce Gizem/Dilek'e benzedi, değişti); temel G55 + G55z, kart G56. Sıra: G36 (örtülü temel) G37–G40 ve karelerden (G66, G72) önce; G55→G56→nedimeli kareler (G61, G62, G65, G73).
+
+| # | tür | ne | anahtar |
+|---|---|---|---|
+| G30 | figür | Peri, tayyor, kaşı kalkık | `peri.tayyor.kas` |
+| G31 | figür | Peri, tayyor, meraklı, soruyor | `peri.tayyor.merakli` |
+| G32 | figür | Peri, tayyor, şaşırmış (kapı çalınıyor) | `peri.tayyor.sasirmis` |
+| G33 | figür | Peri, tayyor, mahcup (zayıf kanıt) | `peri.tayyor.utanmis` |
+| G34 | figür | Peri, tayyor, içi acıyor, ciddi | `peri.tayyor.aci` |
+| G35 | figür | Peri, kremali, kremalı, sinirli (pastadan sonra) | `peri.kremali.sinirli` |
+| G36 | figür | Peri, ortulu, masa örtüsüne sarılı (bu hâlin temeli) | `peri.ortulu.normal` |
+| G37 | figür | Peri, ortulu, örtülü, kaşı kalkık | `peri.ortulu.kas` |
+| G38 | figür | Peri, ortulu, örtülü, şaşırmış | `peri.ortulu.sasirmis` |
+| G39 | figür | Peri, ortulu, örtülü, sinirli | `peri.ortulu.sinirli` |
+| G40 | figür | Peri, ortulu, örtülü, mahcup | `peri.ortulu.utanmis` |
+| G41 | figür | Cengo, takım, kaşı kalkık | `cengo.takim.kas` |
+| G42 | figür | Cengo, takım, gülen | `cengo.takim.gulen` |
+| G43 | figür | Cengo, takım, yumuşak | `cengo.takim.yumusak` |
+| G44 | figür | Cengo, takım, elinde gelin buketi | `cengo.takim.buket` |
+| G45 | figür | Müjgan Hanım, süzüyor, kaşı kalkık | `mujgan.kas` |
+| G46 | figür | Müjgan Hanım, öfkeli, telaşlı | `mujgan.ofkeli` |
+| G47 | figür | Defne, gergin | `defne.gergin` |
+| G48 | figür | Defne, itiraf (patlıyor) | `defne.itiraf` |
+| G49 | figür | Defne, panik, yalınayak | `defne.panik` |
+| G50 | figür | Defne, elinde su bardağı (sıkıyor) | `defne.bardak` |
+| G51 | figür | Lâl Hanım, kaşı kalkık (kim olduğunu kestiremiyor) | `lal.kas` |
+| G52 | figür | Lâl Hanım, sinirli (hırsız yaptılar) | `lal.sinirli` |
+| G53 | figür | Lâl Hanım, elinde siyah elbise kılıfı | `lal.kilif` |
+| G54 | figür | Tolga, sinirli, savunmada | `tolga.sinirli` |
+| G55 | figür | Nedime, normal (temel) | `nedime.normal` |
+| G56 | kıyafet kartı | Nedime (kıyafet kartı) | — |
+| G57 | detay | Detay: el örtüyü kaldırıyor, manken boş | `D6` |
+| G58 | detay | Detay: kuyruğu yarı sökülmüş gelinlik | `D7` |
+| G59 | ara kare | Giriş: Peri masanın kenarında bacak bacak üstüne; Müjgan süzüyor; Cengo kravatına bakıyor | `K19` |
+| G60 | ara kare | Konuşma: kapıda tepsili Saadet ve Cengo; Peri masanın altında saklanmış | `K20` |
+| G61 | ara kare | İpucu prova: Cengo kolunda nedimeyle balon kemerinin altında; Peri kapıda kollarını kavuşturmuş | `K21` |
+| G62 | ara kare | Kovalamaca 1: Defne nedimelerin arasından fırlıyor; Cengo balon kemerine dolanmış, balonlar patlıyor | `K22` |
+| G63 | ara kare | Kovalamaca 2: Peri beş katlı pastanın içine oturmuş | `K23` |
+| G64 | ara kare | Kovalamaca 3: kremalı Peri pistte buz pateni gibi kayıyor, bir bacağı havada | `K24` |
+| G65 | ara kare | Kovalamaca 4: Defne pirinçte kaymış, örtü yığınına düşmüş; Cengo buketle yetişiyor | `K25` |
+| G66 | ara kare | Kovalamaca sonu: Peri masa örtüsüne sarınmış; Cengo parmağındaki kremayı tadıyor | `K26` |
+| G67 | ara kare | Karar (anneye anlat): cumartesi düğün; Defne uzun kuyruklu gelinlikle, Müjgan gururlu | `K27` |
+| G68 | ara kare | Karar (nikâhtan sonra): terzide Defne kuyruğu kesilmiş kısa gelinlikle; Peri ve Sarkis Usta | `K28` |
+| G69 | ara kare | Karar (yüz yüze): boş balo salonunda Müjgan ve Defne bir masada konuşuyor | `K29` |
+| G70 | ara kare | Karar (Defne'nin parası): Lâl Hanım atölyesinde yalnız, iki boş mankenin arasında | `K30` |
+| G71 | ara kare | Kapanış (bağ yüksek): Cengo kravatı gevşek, merdivende gülümseyerek dönüp bakıyor | `K31` |
+| G72 | ara kare | Kapanış (bağ düşük): akşam büro; masada çözülmüş bordo kravat ve börek tepsisi; Peri örtüye sarılı, tek başına | `K32` |
+| G73 | ara kare | Yüzleşme açılışı: son prova; Defne sıranın başında, dört nedime, Tolga, Lâl | `K33` |
+| G74 | ara kare | Yüzleşme, kaçıştan önce: herkes Defne'ye dönüyor; Defne sandaletlerini çıkarıp koşuyor | `K34` |
+| G75 | ara kare | Atölyeye geliş: atölyenin kapısında faturayla bekleyen kumaşçının adamı | `K35` |
+| G76 | kart afişi | Kart afişi: Gelinlik | `KART_V2` |

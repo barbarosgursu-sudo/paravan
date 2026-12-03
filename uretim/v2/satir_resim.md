@@ -11,7 +11,7 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 | tür | sahne | satır | not |
 |---|---|---|---|
 | EYLEM | V2_giris | not: Müjgan Hanım merdivenden iniyor. Kapı yine çalınıyor: üç kere. | SR-M1: giriş/çıkış, bakış — figür ve ifadesi taşır |
-| EYLEM | V2_ipucu | not: Siyahlar içinde, gözlüğü zincirde, gümüş saçlı bir kadın kapıyı açıyor. | sahibi: kalsın |
+| EYLEM | V2_ipucu | not: Morlar içinde, bembeyaz saçları kabarık, iri siyah gözlüklü bir kadın kapıyı açıyor. | sahibi: kalsın |
 | JEST | V2_ipucu | defne: (bardağı sıkarak) Biliyorum kaç kişi. | SR-M4: figür nesneyi gösteriyor (defne.bardak) |
 | EYLEM | V2_ipucu | not: Defne pencereye dönüyor. Peri ile Cengo kapıya yürüyor. | SR-M1: giriş/çıkış, bakış — figür ve ifadesi taşır |
 | EYLEM | V2_kapanis | not: Peri masanın arkasına çömeliyor. Cengo kapıyı açıyor. Eşikte Lâl Hanım, elinde siyah bir elbise kılıfı. | sahibi: kalsın |
@@ -220,7 +220,7 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 
 ### lal.kas (11 satır)
 
-- *anlatı*: Siyahlar içinde, gözlüğü zincirde, gümüş saçlı bir kadın kapıyı açıyor.  _(dinliyor)_
+- *anlatı*: Morlar içinde, bembeyaz saçları kabarık, iri siyah gözlüklü bir kadın kapıyı açıyor.  _(dinliyor)_
 - **lal**: Siz… Pervin?
 - **peri**: Peri. Adım Peri.  _(dinliyor)_
 - **lal**: Gelinliğe tekrar tekrar bakılmaz, canım. Uğursuzluk. Siz kimsiniz?
@@ -475,7 +475,7 @@ Bayraklar kuralla ayıklanır (`sablon/kurallar/KURALLAR.md` → SATIR-11): **OT
 
 ### tolga.normal (13 satır)
 
-- *anlatı*: Boğaz'da bir otelin balo salonu. Pembe saten elbiseli dört nedime, balon kemerinin altında sıra olmuş. Kulaklıklı, ince bir adam tabletine bakıyor.  _(dinliyor)_
+- *anlatı*: Boğaz'da bir otelin balo salonu. Pembe saten elbiseli dört nedime, balon kemerinin altında sıra olmuş. Kulaklıklı, ufak tefek, sarı kıvırcık saçlı bir adam tabletine bakıyor.  _(dinliyor)_
 - **tolga**: Kuzen sen misin canım? Geç kaldın. Sıraya!
 - **cengo**: Benim. Kimin kuzeniydim, bir hatırlatır mısınız?  _(dinliyor)_
 - **tolga**: Kim olursan. Kolunu dördüncü nedimeye ver. Adım, dur, adım.

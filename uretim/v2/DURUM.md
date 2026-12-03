@@ -2,6 +2,8 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**3 Aralık 2026 gece — PARTİ 3 İSTEMLERİ HAZIR (G30–G76, 48 istem).** 26 figür (Peri tayyör 5 ifade, kremalı 1, örtülü 5; Cengo takım 4; Müjgan 2, Defne 4, Lâl 3, Tolga 1; nedime temel + zemin denemesi + kart), detay D6–D7, kareler K19–K35, kart afişi. `istem_kontrol.sh` çıkış 0. Nedime yeni konuk (benzerlik GEÇTİ). Oğuz Bey onaylarsa döngü. Ayrıntı `LISTE.md`.
+
 **3 Aralık 2026 19:25 — PARTİ 2 BİTTİ (10/10 ONAYLI).** G20 Peri tayyör, G21 Cengo takım (temeller, açık bej), G22–G29 sekiz konuğun
 tam boy kıyafet kartı; hepsi ilk denemede geçti, el onayı Oğuz Bey'den. Müjgan'ın zemini gri-mavi kalsın (Oğuz Bey, `zemin.tsv`).
 Sırada Parti 3 (ifadeler, nesneli pozlar, hâller `kremali`/`ortulu`, nedime, detaylar, kareler, kart afişi).
