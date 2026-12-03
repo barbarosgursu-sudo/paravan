@@ -775,7 +775,7 @@
               "m": "Cengo nefes nefese kestirmeden çıkıyor ve yerdeki Serkan'ın yakasına yapışıyor.",
               "kare": "K12"
             },
-            {"k": "cengo", "i": "gulen", "m": "Siz düştünüz, o kaydı. Ekip işi.", "set": "balikli"},
+            {"k": "cengo", "i": "gulen", "m": "Sen düştün, o kaydı. Ekip işi.", "set": "balikli"},
             {"k": "peri", "i": "sinirli", "m": "(saçından pul ayıklayarak) Planlamıştım."},
             {
               "k": "serkan",
@@ -834,7 +834,7 @@
               "kare": "K18"
             },
             {"k": "peri", "i": "tel", "m": "Ben hırsız değilim. Kilit kurcalamam.", "bag": "yuksek"},
-            {"k": "cengo", "i": "yumusak", "m": "Biliyorum. Cebinizde dursun.", "bag": "yuksek"},
+            {"k": "cengo", "i": "yumusak", "m": "Biliyorum. Cebinde dursun.", "bag": "yuksek"},
             {"k": "not", "m": "Peri teli bir süre tutuyor. Sonra mantosunun cebine koyuyor.", "bag": "yuksek"},
             {"k": "peri", "i": "normal", "m": "Yarın kaçta geliyorsunuz?"},
             {"k": "cengo", "i": "kas", "m": "Ben pazartesileri geliyordum."},
@@ -1071,7 +1071,7 @@
           "cengo_sonuc": [
             {
               "kosul": "varsayilan",
-              "metin": "Levrek kasası buzdolabına sığmadı, Peri. Bir hafta balık yiyoruz. Maaşımdan düşmeyin."
+              "metin": "Levrek kasası buzdolabına sığmadı, Peri. Bir hafta balık yiyoruz. Maaşımdan düşme."
             }
           ],
           "kare": "K4",
@@ -2393,7 +2393,7 @@
             {
               "k": "cengo",
               "i": "kas",
-              "m": "Lâl Hanım sizi gerçekten tanır mı?",
+              "m": "Lâl Hanım seni gerçekten tanır mı?",
               "ekran": "peri+cengo",
               "yuz": "peri.normal"
             },
@@ -2862,7 +2862,7 @@
             {
               "k": "cengo",
               "i": "gulen",
-              "m": "Gitti. Merdiven üç kat; örtüyle yetişemezsiniz.",
+              "m": "Gitti. Merdiven üç kat; örtüyle yetişemezsin.",
               "kime": "peri",
               "bag": "yuksek",
               "ekran": "peri+cengo",
@@ -2871,7 +2871,7 @@
             {
               "k": "cengo",
               "i": "yumusak",
-              "m": "Siz evlenseniz kaç kişi çağırırdınız?",
+              "m": "Sen evlensen kaç kişi çağırırdın?",
               "kime": "peri",
               "bag": "yuksek",
               "ekran": "peri+cengo",

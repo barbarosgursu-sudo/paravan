@@ -65,7 +65,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **PERİ [utanmis]:** Ben utanmadım, Cengo. {gir: peri, ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [gulen]:** Börekten yemedin ki daha. {ekran: peri+cengo, yuz: peri.utanmis}
 **PERİ [normal]:** Plan şu. Atölyeye müşteri olarak girerim. Lâl beni tanır. {arka: A7, ekran: peri+cengo, yuz: cengo.gulen}
-**CENGO [kas]:** Lâl Hanım sizi gerçekten tanır mı? {ekran: peri+cengo, yuz: peri.normal}
+**CENGO [kas]:** Lâl Hanım seni gerçekten tanır mı? {ekran: peri+cengo, yuz: peri.normal}
 **PERİ [kas]:** …Tanır. {ekran: peri+cengo, yuz: cengo.kas}
 **CENGO [normal]:** Ben de kuzen olurum. Takım hazır. Nedime provasına sızarım. {ekran: peri+cengo, yuz: peri.kas}
 **PERİ [kas]:** Kimin kuzeni olacaksın? {ekran: peri+cengo, yuz: cengo.normal}
@@ -397,8 +397,8 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **CENGO [normal]:** Takım yarın sahibine döner. İyi akşamlar. {bag: dusuk, kime: peri, ekran: peri+cengo, yuz: peri.sasirmis}
 **PERİ [sasirmis]:** Cengo… {bag: dusuk, ekran: peri+cengo, yuz: cengo.normal}
 *Cengo dönmüyor; merdivenden iniyor. Peri örtüsüne sarılı, boş büroda tek başına kalıyor.* {bag: dusuk, kare: K32}
-**CENGO [gulen]:** Gitti. Merdiven üç kat; örtüyle yetişemezsiniz. {kime: peri, bag: yuksek, ekran: peri+cengo, yuz: peri.sasirmis}
-**CENGO [yumusak]:** Siz evlenseniz kaç kişi çağırırdınız? {kime: peri, bag: yuksek, ekran: peri+cengo, yuz: peri.normal}
+**CENGO [gulen]:** Gitti. Merdiven üç kat; örtüyle yetişemezsin. {kime: peri, bag: yuksek, ekran: peri+cengo, yuz: peri.sasirmis}
+**CENGO [yumusak]:** Sen evlensen kaç kişi çağırırdın? {kime: peri, bag: yuksek, ekran: peri+cengo, yuz: peri.normal}
 **PERİ [normal]:** İki. {bag: yuksek, ekran: peri+cengo, yuz: cengo.yumusak}
 **PERİ [kas]:** Ben ve şahit. {bag: yuksek, cengo: yumusak, ekran: peri+cengo}
 *Cengo gülümsüyor. Kravatını gevşetiyor ama çıkarmıyor; merdivende dönüp Peri'ye bir kez daha bakıyor.* {bag: yuksek, arka: A5b, kare: K31}

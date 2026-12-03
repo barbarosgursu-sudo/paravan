@@ -221,7 +221,7 @@ Peri mantolu acı, Cengo sinirli) ekranda gri "görsel yok" kutusuyla görünür
 *Peri çarşafı üstünden atıyor, koşmaya devam ediyor.* {kare: K11c, arka: A9}
 *Serkan iskeleye doğru kaçıyor; ıslak rıhtımda balıkçıların sabah avıyla dolu kasalara takılıyor. Kasa devriliyor, levrekler rıhtıma saçılıyor. Serkan levreklere basıyor, kayıyor, sırt üstü düşüyor. Arkadan topuklularıyla koşan Peri de levreklerin üstünde kayıyor ve kasaların içine oturuyor.* {kare: K8, arka: A9}
 *Cengo nefes nefese kestirmeden çıkıyor ve yerdeki Serkan'ın yakasına yapışıyor.* {kare: K12}
-**CENGO [gulen]:** Siz düştünüz, o kaydı. Ekip işi. {set: balikli}
+**CENGO [gulen]:** Sen düştün, o kaydı. Ekip işi. {set: balikli}
 **PERİ [sinirli]:** *(saçından pul ayıklayarak)* Planlamıştım.
 **SERKAN [normal]:** Tamam! Ben aldım. Yedek anahtar bendeydi; babam yıllar önce vermişti, unuttu. Cuma borcum var. Sete kiraladım; cumartesi geri getirecektim. {gir: serkan}
 **CENGO [sinirli]:** Babana söyleyecek miydin?
@@ -278,7 +278,7 @@ Peri mantolu acı, Cengo sinirli) ekranda gri "görsel yok" kutusuyla görünür
 
 **ÖNİZLEME:** Tekne yarın döner. Baba oğul küser.
 **SONUÇ:** Rıza Reis'e her şeyi anlattın: tekneyi, seti, oğlunu, cuma günkü borcu. Rıza Reis kasketini çıkardı, taktı, yine çıkardı. Ertesi sabah Nazlı iskeledeydi. Baba oğul bir hafta konuşmadı; sonra Rıza Reis borcun yarısını ödedi. Büroya bir kasa levrek geldi.
-**CENGO [gulen]:** Levrek kasası buzdolabına sığmadı, Peri. Bir hafta balık yiyoruz. Maaşımdan düşmeyin. {yuz: peri.normal}
+**CENGO [gulen]:** Levrek kasası buzdolabına sığmadı, Peri. Bir hafta balık yiyoruz. Maaşımdan düşme. {yuz: peri.normal}
 **DEFTER:** Rıza Reis her şeyi benden duydu. Büro bir hafta balık koktu.
 
 ## karar serkanla_anlas
@@ -313,7 +313,7 @@ Peri mantolu acı, Cengo sinirli) ekranda gri "görsel yok" kutusuyla görünür
 *Peri teli almıyor. Cengo dönünce kilitten çekip mantosunun cebine koyuyor.* {bag: dusuk}
 *Teli Peri'nin avucuna koyuyor. Eli bir an orada kalıyor.* {bag: yuksek, kare: K18}
 **PERİ [tel]:** Ben hırsız değilim. Kilit kurcalamam. {bag: yuksek}
-**CENGO [yumusak]:** Biliyorum. Cebinizde dursun. {bag: yuksek}
+**CENGO [yumusak]:** Biliyorum. Cebinde dursun. {bag: yuksek}
 *Peri teli bir süre tutuyor. Sonra mantosunun cebine koyuyor.* {bag: yuksek}
 **PERİ [normal]:** Yarın kaçta geliyorsunuz?
 **CENGO [kas]:** Ben pazartesileri geliyordum.

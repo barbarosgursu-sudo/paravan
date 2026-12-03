@@ -72,7 +72,7 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 > **Mekân değişir (A7):** büro, pencere tarafı (ortak büro)
 
 `67` **PERİ:** Plan şu. Atölyeye müşteri olarak girerim. Lâl beni tanır.  
-`68` **CENGO:** Lâl Hanım sizi gerçekten tanır mı?  
+`68` **CENGO:** Lâl Hanım seni gerçekten tanır mı?  
 `69` **PERİ:** …Tanır.  
 `70` **CENGO:** Ben de kuzen olurum. Takım hazır. Nedime provasına sızarım.  
 `71` **PERİ:** Kimin kuzeni olacaksın?  
@@ -435,8 +435,8 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `397` *(bağ düşükse)* **CENGO:** Takım yarın sahibine döner. İyi akşamlar.  
 `398` *(bağ düşükse)* **PERİ:** Cengo…  
 `399` *(bağ düşükse)* *Cengo dönmüyor; merdivenden iniyor. Peri örtüsüne sarılı, boş büroda tek başına kalıyor.* 🖼 K32  
-`400` *(bağ yüksekse)* **CENGO:** Gitti. Merdiven üç kat; örtüyle yetişemezsiniz.  
-`401` *(bağ yüksekse)* **CENGO:** Siz evlenseniz kaç kişi çağırırdınız?  
+`400` *(bağ yüksekse)* **CENGO:** Gitti. Merdiven üç kat; örtüyle yetişemezsin.  
+`401` *(bağ yüksekse)* **CENGO:** Sen evlensen kaç kişi çağırırdın?  
 `402` *(bağ yüksekse)* **PERİ:** İki.  
 `403` *(bağ yüksekse)* **PERİ:** Ben ve şahit.  
 `404` *(bağ yüksekse; koridorda, A5b)* *Cengo gülümsüyor. Kravatını gevşetiyor ama çıkarmıyor; merdivende dönüp Peri'ye bir kez daha bakıyor.* 🖼 K31  
