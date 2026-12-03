@@ -2,6 +2,10 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**3 Aralık 2026 19:25 — PARTİ 2 BİTTİ (10/10 ONAYLI).** G20 Peri tayyör, G21 Cengo takım (temeller, açık bej), G22–G29 sekiz konuğun
+tam boy kıyafet kartı; hepsi ilk denemede geçti, el onayı Oğuz Bey'den. Müjgan'ın zemini gri-mavi kalsın (Oğuz Bey, `zemin.tsv`).
+Sırada Parti 3 (ifadeler, nesneli pozlar, hâller `kremali`/`ortulu`, nedime, detaylar, kareler, kart afişi).
+
 **3 Aralık 2026 19:15 — PARTİ 2 İSTEMLERİ HAZIR (G20–G29).** Peri tayyör ve Cengo takım temelleri karttan, 8 konuğun kıyafet kartı.
 `istem_kontrol.sh` çıkış 0; zeminler `zemin.tsv`'de. Müjgan'ın zemini sahibine soruldu (araç iki zemine de %5'i az aşıyor). Ayrıntı `LISTE.md`.
 
