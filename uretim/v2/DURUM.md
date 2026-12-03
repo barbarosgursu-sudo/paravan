@@ -2,9 +2,9 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
-**3 Aralık 2026 18:35 — PARTİ 1'DE 18/19 ONAYLI.** G1–G17, G19 onaylı; figürlerin el onayı Oğuz Bey'den (G1–G10). Kalsın
+**3 Aralık 2026 18:55 — PARTİ 1 BİTTİ (19/19 ONAYLI).** G1–G19 onaylı; figürlerin el onayı Oğuz Bey'den (G1–G10). Kalsın
 (Oğuz Bey): G3 Müjgan, G6 Gülsüm, G7 Saadet, G10 Sarkis — `vaka2_kapi.md ## kalsın`. Havuza taşındı: Tolga, Sarkis dahil 8 konuk.
-G18 (pasta mutfağı) dört katlı pasta yüzünden reddedildi, Düzeltme 1 ile yeniden üretimde. Sırada Parti 2.
+G18 (pasta mutfağı) dört katlı çıkınca bir kez reddedildi, Düzeltme 1 ile beş katlı onaylandı. Sırada Parti 2.
 
 **3 Aralık 2026 akşam — VAKA 2'NİN BÜTÜN RESİMLERİ BAŞTAN (Oğuz Bey'in kararı), PARTİ 1 İSTEMLERİ HAZIR.** Metinde eksik kalmadı;
 resimler V4/V5 gibi V6–V8 kurallarıyla sıfırdan üretilecek, eski V2 resimleri kalkar (SATIR-43'ün "eskisinden farklı görünmesin"i V2'de
