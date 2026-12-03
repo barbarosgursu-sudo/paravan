@@ -2445,7 +2445,7 @@
           "satirlar": [
             {
               "k": "not",
-              "m": "Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında, yanında annesi.",
+              "m": "Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında; Müjgan Hanım daha gelmemiş.",
               "kare": "K33"
             },
             {
@@ -2473,21 +2473,20 @@
               "yuz": "defne.gergin"
             },
             {
-              "k": "mujgan",
-              "i": "ofkeli",
-              "m": "Kızım?",
-              "gir": "mujgan",
-              "kime": "peri",
-              "ekran": "peri+mujgan",
+              "k": "peri",
+              "i": "kas",
+              "m": "Annenize ben mi anlatayım, siz mi?",
+              "ekran": "peri+defne",
+              "yuz": "defne.gergin"
+            },
+            {
+              "k": "defne",
+              "i": "panik",
+              "m": "Annem bilmeyecek. Kimse bilmeyecek!",
+              "ekran": "peri+defne",
               "yuz": "peri.kas"
             },
-            {"k": "defne", "i": "panik", "m": "Anne…", "gir": "defne", "ekran": "defne+mujgan", "yuz": "mujgan.ofkeli"},
-            {
-              "k": "not",
-              "m": "Defne annesine bakıyor, kapıya bakıyor. Sandaletlerini çıkarıp koşuyor.",
-              "cik": true,
-              "kare": "K34"
-            }
+            {"k": "not", "m": "Defne kapıya bakıyor. Sandaletlerini çıkarıp koşuyor.", "cik": true, "kare": "K34"}
           ]
         },
         "yuzlesme_zayif": {
@@ -2498,7 +2497,7 @@
           "satirlar": [
             {
               "k": "not",
-              "m": "Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında, yanında annesi.",
+              "m": "Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında; Müjgan Hanım daha gelmemiş.",
               "kare": "K33"
             },
             {
@@ -2520,15 +2519,19 @@
             },
             {"k": "peri", "i": "utanmis", "m": "…Bir his.", "ekran": "peri+defne", "yuz": "defne.normal"},
             {
-              "k": "mujgan",
-              "i": "ofkeli",
-              "m": "His mi? Kızım, gel buraya.",
-              "gir": "mujgan",
-              "kime": "peri",
-              "ekran": "peri+mujgan",
-              "yuz": "peri.utanmis"
+              "k": "peri",
+              "i": "kas",
+              "m": "Annenize de anlatayım mı bu hissi?",
+              "ekran": "peri+defne",
+              "yuz": "defne.normal"
             },
-            {"k": "defne", "i": "panik", "m": "(annesi bir adım yaklaşınca) Gelme anne!", "gir": "defne", "kare": "K34"},
+            {
+              "k": "defne",
+              "i": "panik",
+              "m": "Hayır! Annem hiçbir şey duymayacak!",
+              "ekran": "peri+defne",
+              "yuz": "peri.kas"
+            },
             {"k": "not", "m": "Defne sandaletlerini fırlatıp koşuyor.", "cik": true, "kare": "K34"}
           ]
         },

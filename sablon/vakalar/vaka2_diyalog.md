@@ -205,23 +205,23 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 ⚙ arka: A20b · figurler: peri, cengo · set: tayyor · cset: takim
 ⚙ Oyuncu hangi doğru çifti seçtiyse seçsin aynı sahne; kanıtı adıyla anmaz.
 
-*Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında, yanında annesi.* {kare: K33}
+*Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında; Müjgan Hanım daha gelmemiş.* {kare: K33}
 **PERİ [normal]:** Defne Hanım. Gelinliği siz aldınız. Nasıl aldığınızı da biliyorum. {gir: defne, kime: defne, ekran: peri+defne, yuz: defne.normal}
 **DEFNE [gergin]:** Ne diyorsunuz siz? {gir: defne, ekran: peri+defne, yuz: peri.normal}
 **PERİ [kas]:** İki şey diyorum. İkisini de biliyorsunuz. {ekran: peri+defne, yuz: defne.gergin}
-**MÜJGAN [ofkeli]:** Kızım? {gir: mujgan, kime: peri, ekran: peri+mujgan, yuz: peri.kas}
-**DEFNE [panik]:** Anne… {gir: defne, ekran: defne+mujgan, yuz: mujgan.ofkeli}
-*Defne annesine bakıyor, kapıya bakıyor. Sandaletlerini çıkarıp koşuyor.* {cik, kare: K34}
+**PERİ [kas]:** Annenize ben mi anlatayım, siz mi? {ekran: peri+defne, yuz: defne.gergin}
+**DEFNE [panik]:** Annem bilmeyecek. Kimse bilmeyecek! {ekran: peri+defne, yuz: peri.kas}
+*Defne kapıya bakıyor. Sandaletlerini çıkarıp koşuyor.* {cik, kare: K34}
 
 ## sahne yuzlesme_zayif
 ⚙ arka: A20b · figurler: peri, cengo · set: tayyor · cset: takim
 
-*Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında, yanında annesi.* {kare: K33}
+*Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında; Müjgan Hanım daha gelmemiş.* {kare: K33}
 **PERİ [normal]:** Gelinliği siz aldınız. {gir: defne, kime: defne, ekran: peri+defne, yuz: defne.normal}
 **DEFNE [normal]:** Ben mi? Kendi gelinliğimi mi? Ne kanıtla? {gir: defne, ekran: peri+defne, yuz: peri.normal}
 **PERİ [utanmis]:** …Bir his. {ekran: peri+defne, yuz: defne.normal}
-**MÜJGAN [ofkeli]:** His mi? Kızım, gel buraya. {gir: mujgan, kime: peri, ekran: peri+mujgan, yuz: peri.utanmis}
-**DEFNE [panik]:** *(annesi bir adım yaklaşınca)* Gelme anne! {gir: defne, kare: K34}
+**PERİ [kas]:** Annenize de anlatayım mı bu hissi? {ekran: peri+defne, yuz: defne.normal}
+**DEFNE [panik]:** Hayır! Annem hiçbir şey duymayacak! {ekran: peri+defne, yuz: peri.kas}
 *Defne sandaletlerini fırlatıp koşuyor.* {cik, kare: K34}
 
 ## sahne yuzlesme_lal
@@ -276,7 +276,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 
 ## sahne karar_soru
 ⚙ arka: A20 · figurler: peri, cengo, defne · set: ortulu · cset: takim · secim_kare: K26
-⚙ 24 Kasım 2026 (YAPI-23): kararı kovalamacanın sonunda, balo salonunda Defne sorar (Müjgan lâl/tolga yollarında orada değil);
+⚙ 24 Kasım 2026 (YAPI-23): kararı kovalamacanın sonunda, balo salonunda Defne sorar (Müjgan hiçbir yüzleşmede ve kovalamacada yok; olayı ilk kez Peri'nin kararıyla öğrenir — 3 Aralık 2026, Oğuz Bey);
 ⚙ seçim kutusu ("Peri ne yapsın?") arayüzce eklenir, seçenekler kararların SEÇENEK satırları. Ücret kesintisi yok (YAPI-32): eski `## ucret` bölümü silindi.
 
 **DEFNE [itiraf]:** Cumaya iki gün var, Peri Hanım. Anneme ne diyeceksiniz? {kime: peri, ekran: peri+defne, yuz: peri.kas}
@@ -434,13 +434,13 @@ Görselsiz turda hepsi gri yer tutucu. Tam liste ve promptlar adım 8'de (`vaka2
 | K31 | Cengo kravatı gevşek, merdivende gülümseyerek dönüp bakıyor | kapanış (bağ yüksek) |
 | K32 | Akşam büro: masada çözülmüş bordo kravat ve börek tepsisi; Peri örtüye sarılı, tek başına | kapanış (bağ düşük) |
 | K35 | Atölyenin kapısı: faturayla bekleyen kumaşçının adamı | atölyeye geliş |
-| K34 | Herkes Defne'ye dönüyor; Müjgan bir adım atmış | yüzleşme, kaçıştan önce (dört sonuç) |
-| K33 | Son prova: Defne sıranın başında, yanında Müjgan; dört nedime, Tolga, Lâl | yüzleşme açılışı (dört sonuç) |
+| K34 | Herkes Defne'ye dönüyor | yüzleşme, kaçıştan önce (dört sonuç) |
+| K33 | Son prova: Defne sıranın başında; dört nedime, Tolga, Lâl (Müjgan yok) | yüzleşme açılışı (dört sonuç) |
 | Peri `tayyor` | normal, kas, sinirli, aci, utanmis, sasirmis, merakli | her yerde |
 | Peri `kremali` | sinirli, utanmis | kovalamaca |
 | Peri `ortulu` | normal, kas, sasirmis, utanmis | kovalamaca sonu, kapanış |
 | Cengo `takim` | normal, kas, gulen, yumusak, buket | her yerde |
-| Müjgan | normal, kas, ofkeli | giriş, yüzleşme |
+| Müjgan | normal, kas, ofkeli | giriş |
 | Defne | normal, gergin, panik, itiraf | ipucu defne, yüzleşme, kovalamaca |
 | Lâl | normal, kas, sinirli | atolye, yüzleşme, kapanış |
 | Tolga | normal, sinirli | prova, yüzleşme |

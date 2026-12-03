@@ -225,13 +225,13 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 
 > **Açıklama:** Ertesi gün, son prova. Peri Defne'yi doğru iki kanıtla suçlar. Annesi oradadır; Defne panikler, sandaletlerini çıkarıp kaçar.
 
-`208` *Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında, yanında annesi.* 🖼 K33  
+`208` *Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında; Müjgan Hanım daha gelmemiş.* 🖼 K33  
 `209` **PERİ:** Defne Hanım. Gelinliği siz aldınız. Nasıl aldığınızı da biliyorum.  
 `210` **DEFNE:** Ne diyorsunuz siz?  
 `211` **PERİ:** İki şey diyorum. İkisini de biliyorsunuz.  
-`212` **MÜJGAN:** Kızım?  
-`213` **DEFNE:** Anne…  
-`214` *Defne annesine bakıyor, kapıya bakıyor. Sandaletlerini çıkarıp koşuyor.* 🖼 K34  
+`212` **PERİ:** Annenize ben mi anlatayım, siz mi?  
+`213` **DEFNE:** Annem bilmeyecek. Kimse bilmeyecek!  
+`214` *Defne kapıya bakıyor. Sandaletlerini çıkarıp koşuyor.* 🖼 K34  
 
 ## 4b. Yüzleşme — zayıf kanıtla (Defne)
 
@@ -239,12 +239,12 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 
 > **Açıklama:** Peri Defne'yi suçlar ama kanıtı yok ("Bir his"). Annesi yaklaşınca Defne yine de kaçar.
 
-`219` *Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında, yanında annesi.* 🖼 K33  
+`219` *Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında; Müjgan Hanım daha gelmemiş.* 🖼 K33  
 `220` **PERİ:** Gelinliği siz aldınız.  
 `221` **DEFNE:** Ben mi? Kendi gelinliğimi mi? Ne kanıtla?  
 `222` **PERİ:** …Bir his.  
-`223` **MÜJGAN:** His mi? Kızım, gel buraya.  
-`224` **DEFNE:** *(annesi bir adım yaklaşınca)* Gelme anne! 🖼 K34  
+`223` **PERİ:** Annenize de anlatayım mı bu hissi?  
+`224` **DEFNE:** Hayır! Annem hiçbir şey duymayacak!  
 `225` *Defne sandaletlerini fırlatıp koşuyor.* 🖼 K34  
 
 ## 4c. Yüzleşme — Lâl suçlanırsa (yanlış)
@@ -455,6 +455,6 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 - **K26:** Peri masa örtüsüne sarılı; Cengo kremayı tadıyor
 - **K31:** Cengo kravatı gevşek, merdivende gülümseyerek dönüp bakıyor
 - **K32:** Akşam büro: masada çözülmüş bordo kravat ve börek tepsisi; Peri örtüye sarılı, tek başına
-- **K33:** Son prova: Defne sıranın başında, yanında Müjgan; dört nedime, Tolga, Lâl
-- **K34:** Herkes Defne'ye dönüyor; Müjgan bir adım atmış
+- **K33:** Son prova: Defne sıranın başında; dört nedime, Tolga, Lâl (Müjgan yok)
+- **K34:** Herkes Defne'ye dönüyor
 - **K35:** Atölyenin kapısı: faturayla bekleyen kumaşçının adamı
