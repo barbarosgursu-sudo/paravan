@@ -11,14 +11,7 @@ vaka	id	ad	cins	yas	beden	yuz	sac_renk	sac_kesim	isaret	ust_renk	kaynak
 1	tuba	Tuba	k	42	orta	oval	koyu_kahve	topuz	-	lacivert	resim
 1	kemal	Kemal Reis	e	55	iri	kare	kir	kisa	sakal,onluk	lacivert	resim
 1	cayci	Çaycı	e	65	tombul	yuvarlak	beyaz	kel	biyik,onluk	beyaz	resim
-2	defne	Defne	k	29	ince	oval	koyu_kahve	uzun_dalgali	-	beyaz	resim
-2	lal	Lâl Hanım	k	62	orta	kare	beyaz	kut	-	mor	metin
-2	tolga	Tolga	e	42	ufak	yuvarlak	sari	kisa_kivircik	kulaklik,papyon	turuncu	metin
-2	mujgan	Müjgan	k	58	orta	oval	platin	omuz	-	krem	resim
-2	gulsum	Gülsüm	k	55	ince	uzun	kir	at_kuyrugu	kolluk,onluk	yesil	metin
-2	bulent	Bülent (vale)	e	25	iri	uzun	kumral	kisa	kasket	hardal	metin
-2	sarkis	Sarkis Usta	e	72	tombul	oval	kir	kabarik	gozluk,kolluk	gri	metin
-2	saadet	Saadet Hanım	k	70	ufak	yuvarlak	kizil	mizanpli	-	bordo	resim
+2	sarkis	Sarkis Usta	e	72	ince	kemikli	siyah	kisa	gozluk,kolluk	gri	metin
 3	ferruh	Ferruh	e	55	tombul	yuvarlak	kir	geriye	biyik,papyon,onluk	lacivert	resim
 3	kenan	Kenan	e	42	ince	uzun	siyah	kisa	sakal,onluk	lacivert	resim
 3	nadide	Nadide Hanım	k	72	iri	yuvarlak	beyaz	topuz	gozluk,hirka	yesil	resim

@@ -55,3 +55,21 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Resim benzerliği (3 Aralık 2026, `arac_benzerlik_resim.py`): ilk resim Peri'ye benzedi (KALDI 1,58; Şebnem 1,42). Görünüş formdaki gibi
+kalır (platin fönlü omuz saç, krem ipek elbise); yüz, saç dalgası, ruj ve poz Peri'den uzaklaşır. G3_red1'de istemde olmayan altın küpe vardı.
+
+```text
+DÜZELTME: Bu kadın Peri'ye (kızıl-kahve saçlı, dolgun dudaklı, kırmızı rujlu, yeşil gözlü genç güzel) HİÇ benzemiyor. Yüzü İNCE ve UZUN, elmacık kemikleri sivri, burnu ince ve hafif kemerli, dudakları İNCE; gözleri AÇIK MAVİ, soğuk; elli sekiz yaşında: alında ve göz kenarlarında belirgin ince kırışıklar, boyunda yaşın izleri. Ruj SOLUK PEMBE (kırmızı DEĞİL). Platin saçı dalgalı bukleler DEĞİL: düz, geriye ve yana doğru sert fönlenmiş, kaskı gibi sabit, omuz hizasında. KÜPE YOK. Poz: kollarını göğsünün altında KAVUŞTURMUŞ, dimdik, mesafeli; yüzüklü eli kavuşan kolun üstünde görünüyor; elini göğsüne koymuyor, belini kırmıyor. Geri kalan her şey istemdeki gibi.
+```
+
+## Düzeltme 2
+
+Resim benzerliği (3 Aralık 2026): Düzeltme 1'li resim bu kez V6 Jale'ye (1,83) ve Müzeyyen'e benzedi (omuz boyu küt saç, kavuşturulmuş kollar).
+Görünüş değişti (form §16, `adaylar.tsv`; `arac_benzerlik.js 2` GEÇTİ): UZUN düz platin saç, YUVARLAK dolgun yüz, BRONZ ten. Düzeltme 1'in saç ve poz satırları GEÇERSİZ.
+
+```text
+DÜZELTME (öncekinin yerine): Müjgan'ın saçı PLATİN SARI, UZUN, DÜMDÜZ, parlak; sırtının ortasına kadar iniyor, ortadan ayrılmış; omuz boyu ya da küt DEĞİL, dalgalı DEĞİL. Başının üstünde iri, BEYAZ çerçeveli, koyu camlı bir güneş gözlüğü. Yüzü YUVARLAK, DOLGUN, pürüzsüz, bakımlı (estetikli gibi), yanakları dolgun; teni BRONZ, güneşte yanmış. Dudakları dolgun, ruj SOLUK PEMBE. Gözleri açık mavi. KÜPE YOK; boynunda kalın, altın bir zincir kolye. Poz: bir eli belinde, öbür eli yüzüklü parmaklarıyla saçının ucunu omzunun arkasına atıyor; kollar KAVUŞTURULMAMIŞ. İfade: kibirli, beğenmeyen, çenesi kalkık. Krem ipek elbise ve ince altın kemer istemdeki gibi.
+```

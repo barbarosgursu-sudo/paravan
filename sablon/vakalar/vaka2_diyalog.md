@@ -82,7 +82,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 ⚙ Kural 21c: Defne'nin yalnız kalması Lâl'i de içeride bırakır; Lâl kilitledi ve borçlu.
 
 *Teşvikiye. Lâl'in atölyesi: aynalar, kumaş topları, mankenler. Kapının önünde elinde faturayla bekleyen bir adam: kumaşçının adamı.* {kare: K35}
-*Morlar içinde, bembeyaz saçı çene hizasında küt kesilmiş, uzun boylu bir kadın kapıyı açıyor.* {gir: lal, gi: kas, ekran: lal}
+*Morlar içinde, bembeyaz saçları kabarık, iri siyah gözlüklü bir kadın kapıyı açıyor.* {gir: lal, gi: kas, ekran: lal}
 **LÂL [kas]:** Siz… Pervin? {gir: lal, kime: peri, ekran: peri+lal, yuz: peri.normal}
 **PERİ [kas]:** Peri. Adım Peri. {ekran: peri+lal, yuz: lal.kas}
 **LÂL [normal]:** Tabii. Pervin. Buyrun canım. Gelinlik mi? {ekran: peri+lal, yuz: peri.kas}

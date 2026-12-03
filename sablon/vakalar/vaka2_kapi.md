@@ -31,6 +31,9 @@ Vaka 2'nin figürleri VAR; tablo gömme kapısından önce figürlere bakılarak
 ## kalsın
 
 Sahibinin "kalsın" dediği bulgular (`- K<n> | <satırın başı>`). Bir daha sorulmaz.
+- G6 | benzerlik | Gülsüm 3. deneme Şebnem 1,64 (önce Nadide, Nesrin; sarı at kuyruğu, çiçekli önlük, çay bardağı — gözle ayrı). Oğuz Bey, 3 Aralık 2026
+- G7 | benzerlik | Saadet Feraye 1,44 şüpheli, yalnız yüzden (koyu kızıl mizanpli, bordo kadife, börek tepsisi — gözle ayrı). Oğuz Bey, 3 Aralık 2026
+- G3 | benzerlik | Müjgan 3. deneme Peri 1,66 (puan çoğu duruştan; platin uzun saç, bronz ten, krem elbise — gözle ayrı). Oğuz Bey, 3 Aralık 2026
 - K4 | Kapı çalınıyor. Eşikte uzun boylu
 - K4 | Müjgan Hanım merdivenden iniyor
 - K4 | Peri masanın arkasına çömeliyor

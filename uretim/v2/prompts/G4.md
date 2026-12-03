@@ -55,3 +55,12 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Resim benzerliği (3 Aralık 2026): ilk resim Peri'ye çok benzedi (KALDI 2,15; uzun dalgalı koyu saç, dolgun dudak). Görünüş değişti
+(form §4, `adaylar.tsv`; `arac_benzerlik.js 2` GEÇTİ): SİYAH, DÜZ, OMUZ hizasında saç; ince siyah çerçeveli gözlük.
+
+```text
+DÜZELTME: Defne'nin saçı SİMSİYAH, DÜMDÜZ, tam OMUZ hizasında kesilmiş, ortadan ayrılmış, kulaklarının arkasına atılmış; uzun DEĞİL, dalgalı DEĞİL, kahverengi DEĞİL, kâkül YOK. Gözünde İNCE, SİYAH, dikdörtgen çerçeveli bir GÖZLÜK (mimar). Yüzü ince oval, teni açık, kaşları düz ve kalın, dudakları İNCE, ruj yok denecek kadar doğal. Peri'ye (kızıl-kahve dalgalı saç, kırmızı ruj, dolgun dudak) HİÇ benzemiyor. Beyaz ipek gömlek belde düğümlü, bej yüksek bel pantolon, gümüş nişan yüzüğü ve kollarını gevşekçe kavuşturmuş poz istemdeki gibi.
+```

@@ -55,3 +55,12 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+G8_red1, G8z_red1 (3 Aralık 2026): görünüş doğru (sarı kıvırcık, turuncu yelek, papyon, kulaklık, tablet), ama tarz ŞÜPHELİ (+0,018 / +0,010):
+yüz karikatüre kaçtı (kocaman açık ağız, fırlak gözler). G8'de benzerlik V3 Sedat'a KALDI (1,58, yüzden).
+
+```text
+DÜZELTME: Yüz ve ifade ABARTISIZ, gerçekçi oranlarda: ağız KAPALI ya da çok az aralık, ölçülü, yapmacık nazik bir gülümseme; gözler normal açıklıkta, kaşlar hafif kalkık; karikatür, komik surat, fırlak göz YOK. Yüz yuvarlak, yanaklar dolgun, ince bıyık ya da sakal YOK. Yüzde ve gömlekte yumuşak, katmanlı boya gölgeleri; ince kontur. Görünüş, kıyafet, kulaklık, tablet ve poz istemdeki gibi.
+```

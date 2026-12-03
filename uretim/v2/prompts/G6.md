@@ -55,3 +55,21 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Resim benzerliği (3 Aralık 2026): ilk resim V3 Nadide'ye şüpheli (1,54; baş +2,6 — geriye toplanmış kır saç). Görünüş değişti
+(form §16, `adaylar.tsv`; `arac_benzerlik.js 2` GEÇTİ): saç SAPSARI boyalı, dipleri koyu. Çay bardağı, önlük, mezura, kolluk doğruydu.
+
+```text
+DÜZELTME: Gülsüm'ün saçı KIR ya da gri DEĞİL: SAPSARI, kendi kendine boyanmış, dipleri bir parmak KOYU KAHVE çıkmış; arkada yüksek, uzun bir AT KUYRUĞU. Kaşları koyu. Geri kalan her şey (ince uzun yüz, zeytin yeşili kazak, siyah kolluk, koyu gri önlük, toplu iğneler, sarı mezura, elde ince belli çay bardağı, öbür eli belde) istemdeki gibi.
+```
+
+## Düzeltme 2
+
+G6_red2 (3 Aralık 2026): sarı saç doğru, ama bu kez V7 Nesrin'e benzedi (KALDI 1,66; ince uzun yüz, koyu önlük, koyu üst).
+Görünüş değişti (form §16, `adaylar.tsv`; `arac_benzerlik.js 2` GEÇTİ): yüz YUVARLAK ve DOLGUN, beden orta-dolgun; önlük açık renkli, çiçekli.
+
+```text
+DÜZELTME (Düzeltme 1'e ek; istemdeki "ince, uzun yüz" GEÇERSİZ): Gülsüm'ün yüzü YUVARLAK, DOLGUN, elmacık kemikleri yuvarlak, gıdısı hafif; bedeni orta, dolgun, kıvrımlı; ince ve kemikli DEĞİL. Saç Düzeltme 1'deki gibi SAPSARI, dipleri koyu, yüksek at kuyruğu. Kazağı canlı FISTIK YEŞİLİ. Önlüğü koyu gri DEĞİL: KREM zeminli, küçük KIRMIZI ÇİÇEK desenli, göğsü saran bir iş önlüğü; göğsünde toplu iğneler. Siyah kolluk, sarı mezura, elde çay bardağı, öbür eli belde istemdeki gibi.
+```

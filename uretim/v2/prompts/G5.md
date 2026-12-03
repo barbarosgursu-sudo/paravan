@@ -55,3 +55,21 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Resim benzerliği (3 Aralık 2026): ilk resim V6 Jale'ye benzedi (KALDI 1,84; çene boyu küt saç, koyu dar elbise). Görünüş değişti
+(form §4, diyalog anlatısı, `adaylar.tsv`; `arac_benzerlik.js 2` GEÇTİ): GÜR, KABARIK bembeyaz saç; İRİ, YUVARLAK, kalın siyah çerçeveli gözlük. G5_red1'de istemde olmayan iri gümüş küpe vardı.
+
+```text
+DÜZELTME: Lâl'in saçı BEMBEYAZ, GÜR, KABARIK, başının çevresinde bulut gibi kabarmış, kısa-orta boy; küt kesim DEĞİL, düz DEĞİL, çene hizasında düz bir hat YOK. Gözünde İRİ, YUVARLAK, KALIN SİYAH çerçeveli bir GÖZLÜK (iddialı bir moda tasarımcısının imzası). KÜPE YOK. Kırmızı ruj ve tırnaklar, koyu mor kalem elbise, gümüş makas kolye, bir eli belde poz istemdeki gibi. İfade: kendinden emin, ölçen, alaycı; gözlüğünün arkasından kaşı kalkık.
+```
+
+## Düzeltme 2
+
+G5_red2 (3 Aralık 2026): saç ve gözlük doğru, ama tarz KALDI (−0,004; poster gibi düz, kontur kalın) ve benzerlik ŞÜPHELİ Müjgan 1,45
+(ikisi de V yakalı sarmal elbise + belde el). Elbisenin yakası ve poz değişti (form §4).
+
+```text
+DÜZELTME (Düzeltme 1'e ek): Çizim tarzı öbür karakterler gibi BOYALI olsun: yüzde ve kumaşta yumuşak, katmanlı boya gölgeleri, İNCE kontur; düz renkli poster ya da karikatür DEĞİL. Elbise KOYU MOR, vücudu saran kalem elbise, ama yakası KAYIK YAKA (köprücük kemiği hizasında yatay, düz), V yaka ya da sarmal (kruvaze) DEĞİL; uzun kollu, yırtmaç görünmüyor. Poz: elleri gövdesinin önünde, bel hizasında; bir eli öbür elinin bileğini tutuyor; eli belde DEĞİL, belini kırmıyor; dimdik. Gümüş makas kolye kayık yakanın üstünde. Saç (gür, kabarık, bembeyaz) ve iri yuvarlak siyah gözlük Düzeltme 1'deki gibi.
+```
