@@ -2787,7 +2787,7 @@
             {
               "k": "lal",
               "i": "kilif",
-              "m": "Tayyörünü pastaya gömmüşsün. Bunu giy.",
+              "m": "Tayyörünle pasta savaşı yapmışsın. Sana getirdim.",
               "gir": "lal",
               "kime": "cengo",
               "ekran": "cengo+lal",
@@ -2805,7 +2805,7 @@
             {
               "k": "lal",
               "i": "kas",
-              "m": "Hiç unutmadım, Peri. Taç gecesi elbiseni ben diktim.",
+              "m": "Hiç unutmadım, Peri. Taç gecesi elbiseni ben dikmiştim.",
               "kime": "peri",
               "ekran": "peri+lal",
               "yuz": "peri.utanmis"
@@ -2822,20 +2822,13 @@
             {
               "k": "lal",
               "i": "normal",
-              "m": "Geçen hafta elime bir müzayede kataloğu geçti. İçinde senin tanıyacağın bir şey vardı.",
+              "m": "Geçen hafta elime bir müzayede kataloğu geçti. İçinde seni ilgilendiren bir şey var.",
               "kime": "peri",
               "ekran": "peri+lal",
               "yuz": "peri.sasirmis"
             },
-            {"k": "peri", "i": "sasirmis", "m": "Ne vardı?", "ekran": "peri+lal", "yuz": "lal.normal"},
-            {
-              "k": "lal",
-              "i": "kas",
-              "m": "Sonra anlatırım, Peri.",
-              "cik": true,
-              "ekran": "peri+lal",
-              "yuz": "peri.sasirmis"
-            },
+            {"k": "peri", "i": "sasirmis", "m": "Ne var?", "ekran": "peri+lal", "yuz": "lal.normal"},
+            {"k": "lal", "i": "kas", "m": "Hoşça kal, Peri.", "cik": true, "ekran": "peri+lal", "yuz": "peri.sasirmis"},
             {
               "k": "cengo",
               "i": "normal",

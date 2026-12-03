@@ -421,15 +421,15 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `383` *Kapı çalınıyor: üç kere.*  
 `384` **PERİ:** Ev sahibi! Kira için geldi!  
 `385` *Peri masanın arkasına çömeliyor. Cengo kapıyı açıyor. Eşikte Lâl Hanım, elinde siyah bir elbise kılıfı.*  
-`386` **LÂL:** Tayyörünü pastaya gömmüşsün. Bunu giy.  
+`386` **LÂL:** Tayyörünle pasta savaşı yapmışsın. Sana getirdim.  
 `387` **PERİ:** *(masanın arkasından doğrularak)* Lâl Hanım. Beni sonunda hatırladınız mı?  
-`388` **LÂL:** Hiç unutmadım, Peri. Taç gecesi elbiseni ben diktim.  
+`388` **LÂL:** Hiç unutmadım, Peri. Taç gecesi elbiseni ben dikmiştim.  
 `389` **PERİ:** Peki neden "Pervin"?  
 `390` **LÂL:** Bir kraliçe unutulunca nasıl bakar, merak ettim.  
 `391` *Lâl Hanım kapıda dönüyor.*  
-`392` **LÂL:** Geçen hafta elime bir müzayede kataloğu geçti. İçinde senin tanıyacağın bir şey vardı.  
-`393` **PERİ:** Ne vardı?  
-`394` **LÂL:** Sonra anlatırım, Peri.  
+`392` **LÂL:** Geçen hafta elime bir müzayede kataloğu geçti. İçinde seni ilgilendiren bir şey var.  
+`393` **PERİ:** Ne var?  
+`394` **LÂL:** Hoşça kal, Peri.  
 `395` *(bağ düşükse)* **CENGO:** Lâl Hanım gitti.  
 `396` *(bağ düşükse)* *Cengo kravatını çözüp masaya bırakıyor.* 🖼 K32  
 `397` *(bağ düşükse)* **CENGO:** Takım yarın sahibine döner. İyi akşamlar.  

@@ -383,15 +383,15 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 *Kapı çalınıyor: üç kere.* {ekran: peri+cengo, yuz: peri.normal+cengo.normal}
 **PERİ [sasirmis]:** Ev sahibi! Kira için geldi! {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
 *Peri masanın arkasına çömeliyor. Cengo kapıyı açıyor. Eşikte Lâl Hanım, elinde siyah bir elbise kılıfı.* {gizle: peri, gir: lal, gi: kilif, ekran: peri+cengo, yuz: peri.sasirmis+cengo.normal}
-**LÂL [kilif]:** Tayyörünü pastaya gömmüşsün. Bunu giy. {gir: lal, kime: cengo, ekran: cengo+lal, yuz: cengo.normal}
+**LÂL [kilif]:** Tayyörünle pasta savaşı yapmışsın. Sana getirdim. {gir: lal, kime: cengo, ekran: cengo+lal, yuz: cengo.normal}
 **PERİ [utanmis]:** *(masanın arkasından doğrularak)* Lâl Hanım. Beni sonunda hatırladınız mı? {gir: peri, kime: lal, ekran: peri+lal, yuz: lal.kilif}
-**LÂL [kas]:** Hiç unutmadım, Peri. Taç gecesi elbiseni ben diktim. {kime: peri, ekran: peri+lal, yuz: peri.utanmis}
+**LÂL [kas]:** Hiç unutmadım, Peri. Taç gecesi elbiseni ben dikmiştim. {kime: peri, ekran: peri+lal, yuz: peri.utanmis}
 **PERİ [sasirmis]:** Peki neden "Pervin"? {ekran: peri+lal, yuz: lal.kas}
 **LÂL [kas]:** Bir kraliçe unutulunca nasıl bakar, merak ettim. {ekran: peri+lal, yuz: peri.sasirmis}
 *Lâl Hanım kapıda dönüyor.* {ekran: lal, yuz: lal.kas}
-**LÂL [normal]:** Geçen hafta elime bir müzayede kataloğu geçti. İçinde senin tanıyacağın bir şey vardı. {kime: peri, ekran: peri+lal, yuz: peri.sasirmis}
-**PERİ [sasirmis]:** Ne vardı? {ekran: peri+lal, yuz: lal.normal}
-**LÂL [kas]:** Sonra anlatırım, Peri. {cik, ekran: peri+lal, yuz: peri.sasirmis}
+**LÂL [normal]:** Geçen hafta elime bir müzayede kataloğu geçti. İçinde seni ilgilendiren bir şey var. {kime: peri, ekran: peri+lal, yuz: peri.sasirmis}
+**PERİ [sasirmis]:** Ne var? {ekran: peri+lal, yuz: lal.normal}
+**LÂL [kas]:** Hoşça kal, Peri. {cik, ekran: peri+lal, yuz: peri.sasirmis}
 **CENGO [normal]:** Lâl Hanım gitti. {kime: peri, bag: dusuk, ekran: peri+cengo, yuz: peri.sasirmis}
 *Cengo kravatını çözüp masaya bırakıyor.* {bag: dusuk, kare: K32}
 **CENGO [normal]:** Takım yarın sahibine döner. İyi akşamlar. {bag: dusuk, kime: peri, ekran: peri+cengo, yuz: peri.sasirmis}
