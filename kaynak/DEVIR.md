@@ -8,6 +8,12 @@
 
 ---
 
+> ## 🖼️ ORTAKTAN NOT — VAKA 2 RESİMLERİ BAŞTAN ÜRETİLİYOR (3 Aralık 2026 akşam, Oğuz Bey'in bilgisayarı)
+> **Barbaros için — karar değişti:** Oğuz Bey'in kararıyla V2'nin **bütün resimleri V6–V8 kurallarıyla sıfırdan** üretilir (V4/V5 gibi);
+> 19 Kasım'daki "V1–V3'te yalnız uymayan resim yenilenir, eskisinden farklı görünmesin" kuralı **V2 için kalktı**. Eski tablo
+> `arsiv/sablon/vakalar/vaka2_gorsel_eski.md`. Parti 1 istemleri hazır (G1–G19, `uretim/v2/LISTE.md`). Benzerlik DURDU → Lâl, Tolga, Gülsüm,
+> Sarkis'in görünüşü değişti (form, `adaylar.tsv`, diyalogda 2 anlatı satırı). V2 resimleri bitene kadar oyunda eski resimler durur.
+
 > ## 🔎 ORTAKTAN NOT — VAKA 2 RESİMLERİ ÖNCESİ DENETİM (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > - **3 Aralık:** Oğuz Bey'in 44 satırlık düzeltme listesi `vaka2_diyalog.md`'ye işlendi (29 Müjgan girişi, 46/47 yer değişti, Saadet/börek, Bülent, Sarkis, kovalamaca esprileri; Cengo Peri'ye 55/64/66'da "sen" diyor). Kapı, sızıntı turu, 8 test temiz; `vaka2_okuma.md` yenilendi.
 > V2 V3'teki gibi denetlendi: doğrulayıcı PASS, kapı V2 hikâye GEÇTİ, 8 test, sigara yok. **V2'nin kalan metin işleri kapandı** (Oğuz Bey):

@@ -82,7 +82,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 ⚙ Kural 21c: Defne'nin yalnız kalması Lâl'i de içeride bırakır; Lâl kilitledi ve borçlu.
 
 *Teşvikiye. Lâl'in atölyesi: aynalar, kumaş topları, mankenler. Kapının önünde elinde faturayla bekleyen bir adam: kumaşçının adamı.* {kare: K35}
-*Siyahlar içinde, gözlüğü zincirde, gümüş saçlı bir kadın kapıyı açıyor.* {gir: lal, gi: kas, ekran: lal}
+*Morlar içinde, bembeyaz saçı çene hizasında küt kesilmiş, uzun boylu bir kadın kapıyı açıyor.* {gir: lal, gi: kas, ekran: lal}
 **LÂL [kas]:** Siz… Pervin? {gir: lal, kime: peri, ekran: peri+lal, yuz: peri.normal}
 **PERİ [kas]:** Peri. Adım Peri. {ekran: peri+lal, yuz: lal.kas}
 **LÂL [normal]:** Tabii. Pervin. Buyrun canım. Gelinlik mi? {ekran: peri+lal, yuz: peri.kas}
@@ -164,7 +164,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 ⚙ arka: A20 · figurler: peri, cengo · set: tayyor · cset: takim
 ⚙ Kural 21c: Tolga'nın gördüğü, onu da atölyeye koyar; nedimenin "cuma sabahı" tek başına bir gelinin işine de uyar.
 
-*Boğaz'da bir otelin balo salonu. Pembe saten elbiseli dört nedime, balon kemerinin altında sıra olmuş. Kulaklıklı, ince bir adam tabletine bakıyor.* {gir: tolga, ekran: tolga, yuz: tolga.normal}
+*Boğaz'da bir otelin balo salonu. Pembe saten elbiseli dört nedime, balon kemerinin altında sıra olmuş. Kulaklıklı, ufak tefek, sarı kıvırcık saçlı bir adam tabletine bakıyor.* {gir: tolga, ekran: tolga, yuz: tolga.normal}
 **TOLGA [normal]:** Kuzen sen misin canım? Geç kaldın. Sıraya! {gir: tolga, kime: cengo, ekran: cengo+tolga, yuz: cengo.normal}
 **CENGO [gulen]:** Benim. Kimin kuzeniydim, bir hatırlatır mısınız? {ekran: cengo+tolga, yuz: tolga.normal}
 **TOLGA [normal]:** Kim olursan. Kolunu dördüncü nedimeye ver. Adım, dur, adım. {kime: cengo, ekran: cengo+tolga, yuz: cengo.gulen}

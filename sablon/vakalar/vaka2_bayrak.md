@@ -6,6 +6,6 @@ araç bunu figür adından anlayamıyor. Yeni resim gerekmez.
 
 - kalsın: (masanın arkasından doğrularak)
 - kalsın: (nedimelere dönüp)
-- kalsın: Siyahlar içinde, gözlüğü zincirde
+- kalsın: Morlar içinde, bembeyaz saçı çene hizasında
 - kalsın: Peri masanın arkasına çömeliyor
 - kalsın: (gözlüğünü düzeltip)

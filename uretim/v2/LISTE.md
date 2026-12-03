@@ -1,18 +1,42 @@
-# Vaka 2 — yenileme listesi
+# Vaka 2 — resim listesi (Parti 1: temeller)
 
-Numara, tür ve anahtar `sablon/vakalar/vaka2_gorsel.md` ile AYNI (gömme aracı oradan okur). Eski V2 resimleri oyunda
-(`kaynak/yeni_gorsel/`); yalnız yenilenen ya da yeni olanlar burada üretilir (SATIR-43: yeni resim eskisinden farklı görünmez,
-yenilenen konuk hariç). Boylar GOMME-13'te (Bülent 1,02); çerçeve 4:5.
+3 Aralık 2026, Oğuz Bey'in bilgisayarında. **Vaka 2'nin bütün resimleri baştan** (Oğuz Bey: "V6, 7 ve 8'de geçerli kurallar üzerinden";
+V4, V5 gibi). Hikâye `sablon/vakalar/vaka2_diyalog.md` (bugün kapı V2 hikâye GEÇTİ, metinde eksik yok). İstemler `uret_istem_parti1.py`
+ile üretildi (`python -I uret_istem_parti1.py satir_resim.md`), `istem_kontrol.sh` çıkış 0. Benzerlik `arac_benzerlik.js 2` GEÇTİ.
+Eski Bülent istemleri (G64/G64z) `eski/`'de; yeni Bülent G9.
 
-## Parti 1 (29 Kasım 2026)
+**Sıra (V4'teki gibi):** Parti 1 = temeller (Peri ve Cengo kıyafet kartları, 8 konuğun temel figürü iki zeminle, 9 mekân).
+Oğuz Bey onaylayınca Parti 2 (Peri `tayyor` ve Cengo `takim` temel figürleri karttan; konuk kıyafet kartları), sonra Parti 3
+(ifadeler — SATIR-35, nesneli pozlar `defne.bardak`, `lal.kilif`, `cengo.takim.buket`; hâller `kremali`, `ortulu`; nedime; detaylar D6, D7;
+kareler K19–K35; kart afişi). Tam liste `sablon/vakalar/vaka2_gorsel.md`'ye aynı numaralarla geçer.
 
-| # | tür | ne | anahtar | önce hazır olmalı |
+**Görünüş kararları (3 Aralık 2026):** Peri zümrüt yeşili tayyör, ince ten rengi çorap (ISTEM-20), kırmızı stiletto, tek inci küpe, sıkı topuz.
+Cengo ödünç lacivert takım, bordo kravat. Gizem V2'de yok. **Benzerlik aracı (SEZON-26) DURDU → dört konuğun görünüşü değişti** (form §4/§16,
+diyalog anlatısı, `adaylar.tsv`): Lâl bembeyaz küt saç + koyu mor kalem elbise, gözlüksüz (Nesrin, Zerrin); Tolga ufak tefek, sarı kıvırcık,
+turuncu yelek + papyon (Ercan); Gülsüm ince uzun, kır at kuyruğu, zeytin yeşili kazak + kolluk, gözlüksüz (Süheyla, Nesrin); Sarkis tombul,
+gür kabarık kır saç (Vedat, İsmet, Tahsin, Yusuf). Elde nesne yalnız tek figürlü konukta ve satır istiyorsa: Gülsüm çay bardağı, Saadet börek
+tepsisi, Bülent anahtar demeti, Tolga tablet.
+
+| # | tür | ne | anahtar | bekler |
 |---|---|---|---|---|
-| G64 | figür | Bülent (vale), normal — yeni görünüş (G32'nin yerine), açık bej | `bulent.normal` | — |
-| G64z | figür | aynısı, zemin denemesi gri-mavi | `bulent.normal` | — |
+| G1 | kıyafet kartı | Peri, zümrüt yeşili tayyör, ince ten rengi çorap, kırmızı stiletto, inci küpe, sıkı topuz (`tayyor`; `kremali`, `ortulu` bu karttan) | — | — |
+| G2 | kıyafet kartı | Cengo, ödünç lacivert takım (kısa kol/paça), beyaz gömlek, bordo kravat (`takim`; `buket` bu karttan) | — | — |
+| G3 | figür | Müjgan Hanım, normal (temel) — gri-mavi / açık bej | `mujgan.normal` | tur |
+| G4 | figür | Defne, normal (temel) — gri-mavi / açık bej | `defne.normal` | tur |
+| G5 | figür | Lâl Hanım, normal (temel) — açık bej / gri-mavi | `lal.normal` | tur |
+| G6 | figür | Gülsüm, çay bardağıyla (tek figür) — açık bej / gri-mavi | `gulsum.normal` | tur |
+| G7 | figür | Saadet Hanım, örtülü börek tepsisiyle (tek figür) — açık bej / gri-mavi | `saadet.normal` | tur |
+| G8 | figür | Tolga, tabletle (temel) — gri-mavi / açık bej | `tolga.normal` | tur |
+| G9 | figür | Bülent (vale), anahtar demetiyle (tek figür) — gri-mavi / açık bej | `bulent.normal` | tur |
+| G10 | figür | Sarkis Usta (tek figür) — açık bej / gri-mavi | `sarkis.normal` | tur |
+| G11 | arka plan | Lâl'in atölyesi, salon: boy aynası, iki boş manken, kumaş topları | `A15` | — |
+| G12 | arka plan | Atölye, prova odası: çıplak manken, örtü sandalyede, arka kapı | `A16` | G11 |
+| G13 | arka plan | Atölyenin arka avlusu: tabure, çaydanlık, demir bahçe kapısı | `A17` | G11 |
+| G14 | arka plan | Teşvikiye, atölyenin sokağı: vale kürsüsü, anahtar panosu | `A18` | — |
+| G15 | arka plan | Ersoy'ların salonu, Nişantaşı: avize, tül perde, orkide | `A19` | — |
+| G16 | arka plan | Otel balo salonu: balon kemeri, dans pisti, Boğaz, beş katlı pasta | `A20` | — |
+| G17 | arka plan | Balo salonu, ters açı: istifli sandalyeler, örtü yığını, çift kanatlı kapı | `A20b` | G16 |
+| G18 | arka plan | Otelin pasta mutfağı: çelik tezgâh, beş katlı pasta, ıslak zemin | `A21` | G16 |
+| G19 | arka plan | Sarkis Usta'nın dükkânı: dikiş makinesi, kuyruğu sökülmüş gelinlik | `A22` | — |
 
-## Sırada (Parti 1 onaylanınca)
-
-- Bülent'in kıyafet kartı (ISTEM-18; G64'ten) ve zemin kararı (`arac_zemin.py --uretim v2 G64 --kiyafet bulent --yaz`).
-- `defne.bardak` yeni poz (DEVIR: temel `defne.normal`, yüz `defne.gergin` gibi; tarif `gorseller.json → yer_tutucu_metin`).
-- Eski figürlerin yapay zekâyla yeniden kesimi (GOMME-1), poz tablosu (`vaka2_kapi.md → ## poz`), el onayı, `arac_kapi.js V2 resim`.
+**Satır dökümü:** `satir_resim.md` (kapının dört yolu, 3 Aralık 16:22: 0 ortu dogru, 1 vale zayif, 2 terzi lal, 3 defne tolga; OTO 11 · İŞ 0 · SOR 0).

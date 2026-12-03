@@ -1,6 +1,14 @@
 # Vaka 2 — durum
 
-> **Yenileme üretimi Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
+> **Üretim Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
+
+**3 Aralık 2026 akşam — VAKA 2'NİN BÜTÜN RESİMLERİ BAŞTAN (Oğuz Bey'in kararı), PARTİ 1 İSTEMLERİ HAZIR.** Metinde eksik kalmadı;
+resimler V4/V5 gibi V6–V8 kurallarıyla sıfırdan üretilecek, eski V2 resimleri kalkar (SATIR-43'ün "eskisinden farklı görünmesin"i V2'de
+uygulanmaz). Eski tablo `arsiv/sablon/vakalar/vaka2_gorsel_eski.md`, eski Bülent istemleri `eski/`. Yeni tablo `sablon/vakalar/vaka2_gorsel.md`.
+Parti 1 (G1–G19, 27 istem): Peri `tayyor` ve Cengo `takim` kıyafet kartları, 8 konuk temeli (iki zemin), 9 mekân (A15–A22).
+**Benzerlik DURDU → 4 konuk yenilendi** (Lâl, Tolga, Gülsüm, Sarkis; V7 konuklarına benziyorlardı) — form, anlatı (2 satır, `[söz onaylı]`),
+`adaylar.tsv`; `arac_benzerlik.js 2` GEÇTİ. `istem_kontrol.sh` çıkış 0. Ayrıntı `LISTE.md`. Sırada: Oğuz Bey Parti 1'i onaylarsa döngü
+(`KOL=2 ./dongu.sh 2`).
 
 **29 Kasım 2026 akşam — KANIT KISA ADLARI (KOD-89).** V2'de `## kanit` yoktu (V3–V8'de var; Kim yaptı? ekranı tam metne düşüyordu). 15 kısa ad yazıldı; doğrulayıcı PASS, kapı V2 hikâye GEÇTİ, sızıntı V2 40 temiz, 8 test. Oğuz Bey resimsiz hâli oyunda deniyor; Bülent'in eski resmi yeni resim gelene dek oyunda.
 
