@@ -41,3 +41,13 @@ Sahibinin "kalsın" dediği bulgular (`- K<n> | <satırın başı>`). Bir daha s
 - K2 | Defne pencereye dönüyor
 - K2 | Peri masanın arkasına çömeliyor
 - G10 | benzerlik | Sarkis gözle Tahsin, Yusuf, Nevzat'tan ayrı: simsiyah geriye taranmış saç, askı, mezura (Oğuz Bey, 3 Aralık 2026)
+- G41 | tarz | Cengo alaycı; iki üretimde ŞÜPHELİ (+0,009 / +0,005; sınır +0,025); gözle doğru — Oğuz Bey "kalsın" (3 Aralık 2026)
+- G36 | tarz | Peri örtülü kremalı (örtülü hâlin temeli); 2. deneme KALDI −0,001, 3. deneme ŞÜPHELİ +0,006 (sınır +0,011); içerik doğru — Oğuz Bey "kalsın" (3 Aralık 2026)
+- G38 | tarz | Peri örtülü şaşkın; üç üretimde tarz +0,001 / −0,011 / −0,027 (sınır +0,011); içerik doğru — Oğuz Bey "3. deneme kalsın" (3 Aralık 2026)
+- G45 | benzerlik | Müjgan kaş kalkık; Peri 1,89 (temel G3 kalsın'ının devamı; platin saç, bronz ten, krem saten — gözle ayrı). Oğuz Bey "ikisi de kalsın", 3 Aralık 2026
+- G46 | benzerlik | Müjgan öfkeli; Peri 1,51 (temel G3 kalsın'ının devamı). Oğuz Bey "ikisi de kalsın", 3 Aralık 2026
+- G40 | tarz | Peri örtülü mahcup; üç üretimde tarz +0,005 / +0,021 (yüz 0,696) / +0,000 (sınır +0,011); son deneme yüz 0,737, içerik doğru — Oğuz Bey "kalsın" (3 Aralık 2026)
+- G51 | tarz | Lâl kaş kalkık; iki üretimde KALDI (−0,011 / −0,004; konuk sınırı +0,040); gözle doğru — Oğuz Bey "hepsi kalsın" (3 Aralık 2026)
+- G52 | tarz | Lâl sinirli; iki üretimde ŞÜPHELİ (+0,005 / +0,010); gözle doğru — Oğuz Bey "hepsi kalsın" (3 Aralık 2026)
+- G53 | tarz | Lâl elbise kılıfıyla; iki üretimde KALDI (−0,001 / −0,008); gözle doğru — Oğuz Bey "hepsi kalsın" (3 Aralık 2026)
+- G32 | tarz | Peri tayyör şaşkın; üç üretimde tarz −0,002 / +0,013 / +0,015; gözle doğru — Oğuz Bey "kalsın" (3 Aralık 2026)

@@ -13,6 +13,8 @@
 > 19 Kasım'daki "V1–V3'te yalnız uymayan resim yenilenir, eskisinden farklı görünmesin" kuralı **V2 için kalktı**. Eski tablo
 > `arsiv/sablon/vakalar/vaka2_gorsel_eski.md`. Parti 1 istemleri hazır (G1–G19, `uretim/v2/LISTE.md`). Benzerlik DURDU → Lâl, Tolga, Gülsüm,
 > Sarkis'in görünüşü değişti (form, `adaylar.tsv`, diyalogda 2 anlatı satırı). V2 resimleri bitene kadar oyunda eski resimler durur.
+> - **3 Aralık 22:45:** Parti 1–3 bitti, **G1–G76 hepsi onaylı**, el onayları Oğuz Bey'den. Yeni konuk **Nedime** (pembe saten; havuzda).
+>   Kalsın'lar `vaka2_kapi.md ## kalsın`'da. Sırada gömme ve `arac_kapi.js V2 resim`. Durum `uretim/v2/DURUM.md`.
 
 > ## 🔎 ORTAKTAN NOT — VAKA 2 RESİMLERİ ÖNCESİ DENETİM (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
 > - **3 Aralık:** Oğuz Bey'in 44 satırlık düzeltme listesi `vaka2_diyalog.md`'ye işlendi (29 Müjgan girişi, 46/47 yer değişti, Saadet/börek, Bülent, Sarkis, kovalamaca esprileri; Cengo Peri'ye 55/64/66'da "sen" diyor). Kapı, sızıntı turu, 8 test temiz; `vaka2_okuma.md` yenilendi.

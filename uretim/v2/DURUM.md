@@ -2,6 +2,12 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**3 Aralık 2026 22:45 — PARTİ 3 BİTTİ (48/48 ONAYLI, G30–G76).** El onayı Oğuz Bey'den (G58'de insan yok). Kalsın (Oğuz Bey):
+G32, G36, G38, G40 (Peri, tarz), G41 (Cengo, tarz), G45, G46 (Müjgan, benzerlik — G3'ün devamı), G51–G53 (Lâl, tarz). Oğuz Bey'in
+düzeltmeleri: G36 ve G72'de yeşil tayyörde de krema, örtü temiz; G49 Defne ve G65 Cengo'da fazla el/kol giderildi. Nedime temeli açık bej
+G55 (görünüş düzeltildi: yuvarlak yüz, çil, buket; G55z seçilmedi). G74'te nedime elbisesi öbür karelerle eşitlendi.
+Bütün resimler (G1–G76) onaylı; sırada gömme ve `arac_kapi.js V2 resim`.
+
 **3 Aralık 2026 gece — PARTİ 3 İSTEMLERİ HAZIR (G30–G76, 48 istem).** 26 figür (Peri tayyör 5 ifade, kremalı 1, örtülü 5; Cengo takım 4; Müjgan 2, Defne 4, Lâl 3, Tolga 1; nedime temel + zemin denemesi + kart), detay D6–D7, kareler K19–K35, kart afişi. `istem_kontrol.sh` çıkış 0. Nedime yeni konuk (benzerlik GEÇTİ). Oğuz Bey onaylarsa döngü. Ayrıntı `LISTE.md`.
 
 **3 Aralık 2026 19:25 — PARTİ 2 BİTTİ (10/10 ONAYLI).** G20 Peri tayyör, G21 Cengo takım (temeller, açık bej), G22–G29 sekiz konuğun
