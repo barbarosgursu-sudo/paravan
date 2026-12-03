@@ -24,29 +24,29 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `25` **CENGO:** Arkadaşın nikâhından geldim. Şahittim.  
 `26` **PERİ:** Şahit mi? Neye şahitlik ettin?  
 `27` **CENGO:** "Evet" dediklerine.  
-`28` *Kapı çalınıyor. Eşikte uzun boylu, platin saçlı bir kadın; güneş gözlüğü başında, ipek elbisesi dar.*  
-`29` **MÜJGAN:** Paravan Dedektiflik? Müjgan Ersoy.  
+`28` *Kapı çalınıyor. Eşikte uzun boylu, platin saçlı bir kadın; güneş gözlüğü başında, ipek elbisesi dar. Beğenmeyerek etrafına bakıyor.*  
+`29` **MÜJGAN:** Paravan Dedektiflik mi…! Ben Müjgan Ersoy.  
 `30` **MÜJGAN:** Siz şey değil misiniz… şampuan reklamındaki?  
 `31` **PERİ:** Şampuan değil, kozmetik. Kendi markamdı.  
 `32` **MÜJGAN:** Şampuan işte.  
 `33` *Peri masanın kenarına oturup bacak bacak üstüne atıyor. Müjgan Hanım tayyörü baştan aşağı süzüyor; Cengo kravatına bakıyor.* 🖼 K19  
-`34` **MÜJGAN:** Bu tayyör Lâl işi. Dikişinden tanırım.  
+`34` **MÜJGAN:** Bu tayyör Lâl işi. Dikişinden tanıdım.  
 `35` **PERİ:** On yıllık bir tayyör. Hâlâ giyiyorum.  
 `36` **MÜJGAN:** Tayyör de, siz de iyi muhafaza edilmişsiniz.  
 
 > **Mekân değişir (A7):** büro, pencere tarafı (ortak büro)
 
-`37` **MÜJGAN:** Kızımın gelinliği kayboldu. Düğüne üç gün var. Cumartesi, beş yüz davetli.  
+`37` **MÜJGAN:** Nasıl başlasam bilemiyorum… Kızımın gelinliği kayboldu. Düğüne üç gün var. Cumartesi, beş yüz davetli.  
 `38` **MÜJGAN:** Lâl'in atölyesinde, mankendeydi. Dün akşam son prova. Bu sabah ustası Gülsüm bakmış: yok.  
-`39` **CENGO:** Atölyenin kapısı kırılmış mı?  
+`39` **CENGO:** Endişelenmenize gerek yok, her şeyi adım adım anlatın. Atölyenin kapısı kırılmış mı?  
 `40` **MÜJGAN:** Kapı kırılmamış. Atölyenin anahtarı yalnız Lâl'de.  
 `41` **MÜJGAN:** Lâl batıyor, herkes biliyor. Gelinliğe İtalyan dantel koydum.  
 `42` **MÜJGAN:** Kızım Defne perişan. Organizatörüm Tolga Bey bugün otelde nedime provası yapıyor.  
-`43` **MÜJGAN:** Gelinlik yok diye düğün iptal olmaz.  
-`44` **PERİ:** Ücretimiz elli bin lira.  
+`43` **MÜJGAN:** Gelinlik yok diye bu saatten sonra düğün iptal olamaz.  
+`44` **PERİ:** Olmaz tabii. Buluruz gelinliğinizi. Ücretimiz elli bin lira.  
 `45` **MÜJGAN:** Gelinlik üç yüz bin, siz elli bin. Makul. Gelinlik bulununca öderim. Basına duyulmasın.  
-`46` **CENGO:** Makul dedi. Az istemişiz.  
-`47` **PERİ:** Anlaştık. İşe gelinliğin kaybolduğu yerden, Lâl'in atölyesinden başlarız.  
+`46` **PERİ:** Anlaştık. İşe gelinliğin kaybolduğu yerden, Lâl'in atölyesinden başlarız.  
+`47` **CENGO:** Makul dedi. Az istemişiz.  
 
 ## 2. Konuşma (büroda plan)
 
@@ -55,19 +55,19 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 > **Açıklama:** Müjgan çıkar. Ev sahibi Saadet Hanım ilk kez gelir; Peri masanın altına saklanır. Saadet üç aylık kirayı sorar, "borçluya ikram edilir, utansın diye" diyerek börek bırakır. Peri ile Cengo plan yapar: Peri atölyeye müşteri gibi girer, Cengo gelinin "kuzeni" olup nedime provasına sızar; vale Bülent Cengo'ya borçlu; usta Gülsüm ve gelinle de konuşulacak.
 
 `53` *Müjgan Hanım merdivenden iniyor. Kapı yine çalınıyor: üç kere.*  
-`54` **PERİ:** Üç vuruş. Bu ev sahibi.  
-`55` **CENGO:** Nereden bildiniz?  
-`56` **PERİ:** Borçlu, kapıyı sesinden tanır.  
+`54` **PERİ:** Üç vuruş. Bu kesin ev sahibi.  
+`55` **CENGO:** Nereden bildin?  
+`56` **PERİ:** Postacı iki kez çalar, alacaklı üç. Borçlu, hisseder.  
 `57` *Peri masanın altına giriyor. Cengo kapıyı açıyor: minyon, kızıl saçlı, kırmızı rujlu bir hanım; elinde örtülü bir tepsi.* 🖼 K20  
 `58` **SAADET:** Peri Hanım yok mu?  
 `59` **CENGO:** Yok. Ben buranın… çalışanıyım.  
-`60` **SAADET:** Kira üç aydır yok. Börek getirdim.  
+`60` **SAADET:** Kira üç aydır ödenmiyor. Size unutmamanız için börek getirdim. Patronunuza selamlarımı iletin.  
 `61` **CENGO:** Kira yok, börek var?  
-`62` **SAADET:** Borçluya ikram edilir, oğlum. Utansın diye. Ben Saadet. Yine gelirim.  
+`62` **SAADET:** Borçluya ikram edilir, oğlum. Utansın diye. Ben Saadet. Umarım yine gelmek zorunda kalmam.  
 `63` *Saadet Hanım tepsiyi Cengo'nun eline bırakıp merdivenden iniyor.* 🖼 K20  
-`64` **CENGO:** Börek ıspanaklı. Çıkabilirsiniz.  
+`64` **CENGO:** Börek ıspanaklı. Çıkabilirsin.  
 `65` **PERİ:** Ben utanmadım, Cengo.  
-`66` **CENGO:** Börekten yemediniz ki daha.  
+`66` **CENGO:** Börekten yemedin ki daha.  
 
 > **Mekân değişir (A7):** büro, pencere tarafı (ortak büro)
 
@@ -77,10 +77,10 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `70` **CENGO:** Ben de kuzen olurum. Takım hazır. Nedime provasına sızarım.  
 `71` **PERİ:** Kimin kuzeni olacaksın?  
 `72` **CENGO:** Kim sorarsa onun.  
-`73` **CENGO:** Bir de Teşvikiye'nin valesi Bülent bana borçlu. O sokakta yaprak kıpırdasa görür.  
+`73` **CENGO:** Bir de Teşvikiye'nin valesi Bülent var. O sokakta yaprak kıpırdasa görür.  
 `74` **PERİ:** Gelinliğin kaybolduğunu fark eden usta Gülsüm'le de konuşmak lazım. Bir de gelinle.  
 `75` **CENGO:** Müjgan Hanım gelin perişan dedi.  
-`76` **PERİ:** Perişan gelini ben teselli ederim. Siz börek yiyin.  
+`76` **PERİ:** Perişan gelini ben teselli ederim. Siz böreğinizi bitirin.  
 
 ## 3a. İpucu — Atölye (Lâl)
 
@@ -93,19 +93,19 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `86` **LÂL:** Siz… Pervin?  
 `87` **PERİ:** Peri. Adım Peri.  
 `88` **LÂL:** Tabii. Pervin. Buyrun canım. Gelinlik mi?  
-`89` **PERİ:** Gelinlik için geldim. Ben evlenmiyorum… Müjgan Hanım'ın kayıp gelinliği için.  
+`89` **PERİ:** Evet, gelinlik. Benim için değil… Müjgan Hanım'ın kayıp gelinliği.  
 `90` **LÂL:** Müjgan beni hırsız yaptı, sizi de dedektif.  
-`91` **LÂL:** Kapıdaki adamı gördünüz. Kumaşçının adamı. Borcumu öderim; gelinlik çalarak değil.  
+`91` **LÂL:** Kapıdaki adamı gördünüz. Kumaşçının adamı. Borcumu şimdilik gelinlik çalarak ödemiyorum.  
 `92` **PERİ:** Dün akşam provadan sonra atölyede ne oldu?  
 `93` **LÂL:** Prova sekizde bitti. Defne "biraz yalnız kalayım" dedi, prova odasında kaldı. Ben yukarı, ofisime çıktım.  
-`94` **LÂL:** Gelin yalnız kalmak ister. Ne zaman çıktı, görmedim.  
+`94` **LÂL:** Çoğu gelin gelinlikle yalnız kalmak ister. Ne zaman çıktı, görmedim.  
 
 > **Mekân değişir (A16):** prova odası: çıplak manken, örtü sandalyede
 
 `95` *Prova odası. Ortada çıplak bir manken; örtüsü bir sandalyenin üstünde.*  
 `96` **LÂL:** Dokuzda indim. Manken örtülüydü, kaldırmadım. Ön kapıyı da arka kapıyı da kilitledim.  
 `97` **CENGO:** Örtüyü neden kaldırmadınız?  
-`98` **LÂL:** Gelinliğe bakılmaz, canım. Uğursuzluk. Siz kimsiniz?  
+`98` **LÂL:** Gelinliğe tekrar tekrar bakılmaz, canım. Uğursuzluk. Siz kimsiniz?  
 `99` **CENGO:** Gelinin kuzeniyim.  
 `100` **PERİ:** Arka kapı nereye açılıyor?  
 `101` **LÂL:** Arka avluya. Avludan da sokağa çıkılıyor.  
@@ -119,9 +119,9 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `107` *Atölyenin arka avlusu. Usta Gülsüm, önlüğünde toplu iğneler, çay molasında.*  
 `108` **CENGO:** Çayınız soğumuş. Tazeleyeyim mi?  
 `109` **GÜLSÜM:** Sen kimsin?  
-`110` **CENGO:** Kuzen. Gelin tarafından.  
+`110` **CENGO:** Kuzen. Gelinin kuzeni.  
 `111` **GÜLSÜM:** Kuzen mi? O ailenin her kuzeninin bel ölçüsünü bilirim.  
-`112` **GÜLSÜM:** Seninkini bilmiyorum. Çayı koy.  
+`112` **GÜLSÜM:** Seninkini bilmiyorum. Çayı koy, sahte kuzen.  
 `113` **PERİ:** Dün akşam çıkarken gelinlik neredeydi?  
 `114` **GÜLSÜM:** Mankendeydi, açık. Sekizde ben çıktım.  
 `115` **PERİ:** Açık mı? Üstünde örtü yok muydu?  
@@ -141,16 +141,16 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 
 `128` *Teşvikiye. Atölyenin sokağı. Kasketli, hardal ceketli, iri yarı genç bir vale, anahtar panosunun başında.*  
 `129` **BÜLENT:** Cengo abi! Arabayı çizdiğimi kimseye söylemedin, sağ ol.  
-`130` **CENGO:** Ben görmem. Ama sen görmüşsündür. Salı akşamı ne gördün?  
+`130` **CENGO:** *(göz kırpar)* Ne arabası, ben görmem. Ama sen görmüşsündür. Salı akşamı neler gördün?  
 `131` **BÜLENT:** Gördüm abi. Organizatör var ya, kulaklıklı. Sekizi çeyrek geçe ön kapıdan çıktı, eli boş.  
 `132` **BÜLENT:** Sekiz buçukta da arka kapıdan bir kadın çıktı. Elinde uzun, siyah bir elbise kılıfı. Taksiye bindi.  
 `133` **PERİ:** O kadın Lâl Hanım mıydı?  
-`134` **BÜLENT:** Yok abla, Lâl Hanım'ı tanırım. Genç bir kadındı. Başında şal vardı, yüzünü görmedim.  
+`134` **BÜLENT:** Yok abla, Lâl Hanım'ı tanırım. Genç bir kadındı bu. Başında şal vardı, yüzünü görmedim.  
 `135` **CENGO:** Taksiciye ne dedi?  
-`136` **BÜLENT:** "Kurtuluş'a, terziye." Kapı açıktı, duydum.  
+`136` **BÜLENT:** "Kurtuluş'a, terziye" dedi.  
 `137` **CENGO:** Genç bir kadın. O akşam atölyede genç kadın kim vardı?  
 `138` **PERİ:** Gelin vardı. Defne.  
-`139` **CENGO:** Bülent, arabadaki çiziği ben de unuttum.  
+`139` **CENGO:** Bülent, gözlerine kulaklarına iyi bak.  
 `140` **BÜLENT:** Sağ ol abi.  
 
 ## 3d. İpucu — Gelin Defne
@@ -161,20 +161,20 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 
 `146` *Nişantaşı. Ersoy'ların salonu. Defne pencerenin önünde; ipek gömleği belde düğümlü, saçları omzunda. Sakin.*  
 `147` **PERİ:** Defne Hanım. Gelinliğiniz için çok üzgünüm.  
-`148` **DEFNE:** Bulunur. Böyle şeyler bulunur.  
+`148` **DEFNE:** Bulunur. Böyle şeyler yaşanır özel günlerde.  
 `149` **PERİ:** Gelinliğiniz kayıp ama çok sakinsiniz.  
 `150` **DEFNE:** Annem yeterince telaşlı. İkimize yeter.  
 `151` **CENGO:** Düğüne üç gün var. Beş yüz kişi.  
 `152` **DEFNE:** *(bardağı sıkarak)* Biliyorum kaç kişi.  
 `153` **PERİ:** Kimden şüpheleniyorsunuz?  
 `154` **DEFNE:** Tolga Bey. Annemle kavgalı. Düğünü ertelemek istiyordu, annem izin vermedi.  
-`155` **DEFNE:** Lâl Hanım değil. O gelinliği çok sevdi.  
+`155` **DEFNE:** Lâl Hanım değil. O gelinliği çok özenle, severek yaptı.  
 `156` **CENGO:** Peki siz? Siz gelinliği sevdiniz mi?  
 `157` **DEFNE:** Ben de çok sevdim.  
 `158` *Defne pencereye dönüyor. Peri ile Cengo kapıya yürüyor.*  
 `159` **PERİ:** Gelinliği soruyorum, rahat. Düğünü soruyorum, bardağı sıkıyor.  
 `160` **CENGO:** Gelinler gergin olur.  
-`161` **PERİ:** Gelinliği kaybeden kadın böyle bakmaz.  
+`161` **PERİ:** Gelinliği kaybolan kadın böyle sakin duramaz.  
 
 ## 3e. İpucu — Nedime provası (Tolga)
 
@@ -215,9 +215,9 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `195` **SARKİS:** Salı gece, genç bir hanım. Adını sormadım; parası peşin.  
 `196` **SARKİS:** Kuyruğu kesilecek, kısa olacak. Cuma sabah sekizde alacak.  
 `197` **PERİ:** Kısa mı? Beş yüz kişilik düğüne kısa gelinlik?  
-`198` **SARKİS:** Ben dikerim, düğünü sormam. Fişi olana veririm. Size vermem.  
-`199` **CENGO:** Zaten bana yakışmazdı.  
-`200` **PERİ:** Kısası da yakışmazdı.  
+`198` **SARKİS:** Ben dikerim, düğünü sormam. Fişi olana veririm. Size veremem.  
+`199` **CENGO:** Zaten bana yakışmaz.  
+`200` **PERİ:** *(gülerek)* Güzele ne yakışmaz!  
 
 ## 4a. Yüzleşme — doğru suçlama (Defne, doğru kanıtla)
 
@@ -241,7 +241,7 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 
 `219` *Ertesi gün. Otelin balo salonunda son prova. Defne sıranın başında, yanında annesi.* 🖼 K33  
 `220` **PERİ:** Gelinliği siz aldınız.  
-`221` **DEFNE:** Ben mi? Kendi gelinliğimi mi? Ne kanıtınız var?  
+`221` **DEFNE:** Ben mi? Kendi gelinliğimi mi? Ne kanıtla?  
 `222` **PERİ:** …Bir his.  
 `223` **MÜJGAN:** His mi? Kızım, gel buraya.  
 `224` **DEFNE:** *(annesi bir adım yaklaşınca)* Gelme anne! 🖼 K34  
@@ -269,7 +269,7 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 
 `242` *Ertesi gün. Otelin balo salonunda son prova. Tolga tabletiyle sırayı diziyor. Defne sıranın başında.* 🖼 K33  
 `243` **PERİ:** Tolga Bey. Gelinliği siz aldınız.  
-`244` **TOLGA:** Ben mi canım? Ben gördüğümde gelinlik yerindeydi!  
+`244` **TOLGA:** Ben mi canım? Ben ayrılırken gelinlik yerindeydi!  
 `245` **TOLGA:** Gelin hanım da yanındaydı. Bana öyle bir baktı ki çıktım!  
 `246` *Herkes Defne'ye dönüyor.* 🖼 K34  
 `247` **DEFNE:** Ne bakıyorsunuz?  
@@ -281,23 +281,23 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 
 > **Açıklama:** Her yolda aynı. Defne yalınayak kaçar; Cengo balon kemerine dolanır. Peri pasta mutfağında beş katlı pastanın içine oturur, kremalı stilettolarıyla pistte kayar. Defne pirince basıp örtü yığınına düşer; Cengo buketle yetişir. Defne itiraf eder: Kerem'le cuma sabahı iki şahitle evlenecek, gelinlik Kurtuluş'ta terzide. Peri masa örtüsüne sarınır (fıstıklı / bademli şakası).
 
-`254` *Defne yalınayak nedimelerin arasından fırlıyor. Cengo, kolunda nedimesi, balon kemerine dolanıyor; balonlar patlıyor.* 🖼 K22  
+`254` *Defne yalınayak nedimelerin arasından fırlıyor, koşarak pasta mutfağına dalıyor. Cengo, kolunda nedimesi, balon kemerine dolanıyor; balonlar patlıyor.* 🖼 K22  
 `255` **CENGO:** Bırakın beni, ben kuzenim! 🖼 K22  
 `256` **NEDİME:** Sıranı bozma! 🖼 K22  
 
 > **Mekân değişir (A21):** otelin pasta mutfağı
 
 `257` *Peri, Defne'nin peşinden pasta mutfağına dalıyor. Islak zeminde kayıyor ve tadımlık beş katlı pastanın içine oturuyor.* 🖼 K23  
-`258` **PERİ:** *(kremanın içinden)* Bu… planın parçasıydı. 🖼 K23  
+`258` **PERİ:** *(kremanın içinden)* Pasta… pasta bulamayan kek yesin. 🖼 K23  
 
 > **Mekân değişir (A20):** Boğaz'da otel, balo salonu, balon kemeri
 
 `259` *Peri kremalı stilettolarıyla salona dönüyor; dans pistinde buz pateni gibi kayıyor, bir bacağı havada.* 🖼 K24  
-`260` **GARSON:** Pist cilalı, hanımefendi! 🖼 K24  
+`260` **GARSON:** Pist cilalı, hanımefendi! Siz de kremalısınız! 🖼 K24  
 `261` *Defne kapıya koşarken nedimelerin elinden dökülen pirince basıyor, kayıyor, sandalye örtüsü yığınına düşüyor. Cengo, elinde gelin buketiyle yetişiyor.* 🖼 K25  
-`262` **NEDİME:** Buketi tutan evlenir! 🖼 K25  
-`263` **CENGO:** Ben tutmadım, o düştü.  
-`264` **DEFNE:** Tamam. Ben aldım.  
+`262` **NEDİME:** Buketi yakalayan evlenir! 🖼 K25  
+`263` **CENGO:** Bu buketler de hep beni bulur!  
+`264` **DEFNE:** Tamam! Durun artık! Gelinliği ben aldım.  
 `265` **DEFNE:** Kerem'le evleniyoruz. Cuma sabahı, iki şahitle. Beş yüz kişi değil.  
 `266` **DEFNE:** Annemle konuşmaya çalıştım. "Beş yüz kişiye davetiye gitti, ayıp olur" dedi. Konu kapandı.  
 `267` **DEFNE:** Gelinlik olmazsa düğünü erteler, dedim. Ben de o arada cuma sabahı sessizce evlenirim.  
@@ -306,7 +306,7 @@ karardan birini seçer (12a–12d) → büroda Cengo'nun kanıt satırı (7, ger
 `270` *Garson Peri'ye bir masa örtüsü uzatıyor; Peri örtüye sarınıyor. Cengo parmağındaki kremayı tadıyor.* 🖼 K26  
 `271` **CENGO:** Fıstıklı.  
 `272` **PERİ:** Bademli.  
-`273` **CENGO:** Ben fıstıklı yedim.  
+`273` **CENGO:** Benimkisi fıstıklı.  
 
 ## 6. Kararı soran
 

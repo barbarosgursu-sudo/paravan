@@ -9,6 +9,7 @@
 ---
 
 > ## 🔎 ORTAKTAN NOT — VAKA 2 RESİMLERİ ÖNCESİ DENETİM (29 Kasım 2026, Oğuz Bey'in bilgisayarı)
+> - **3 Aralık:** Oğuz Bey'in 44 satırlık düzeltme listesi `vaka2_diyalog.md`'ye işlendi (29 Müjgan girişi, 46/47 yer değişti, Saadet/börek, Bülent, Sarkis, kovalamaca esprileri; Cengo Peri'ye 55/64/66'da "sen" diyor). Kapı, sızıntı turu, 8 test temiz; `vaka2_okuma.md` yenilendi.
 > V2 V3'teki gibi denetlendi: doğrulayıcı PASS, kapı V2 hikâye GEÇTİ, 8 test, sigara yok. **V2'nin kalan metin işleri kapandı** (Oğuz Bey):
 > kısa replik taraması yol (a) — 37 replik açıldı (ortalama 41; K21 uyarısı bilerek kalır); "Defne'nin parası" sonucu önizlemeye uydu;
 > hatırlatma listesi adım 3–5 (`vaka2_hatirlatma.md`, 138 madde, sorun yok). **SATIR-23:** giriş "Kızımın gelinliği kayboldu…" satırında A7'ye.
