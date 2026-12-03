@@ -40,3 +40,4 @@ Sahibinin "kalsın" dediği bulgular (`- K<n> | <satırın başı>`). Bir daha s
 - K4 | Lâl Hanım kapıda dönüyor
 - K2 | Defne pencereye dönüyor
 - K2 | Peri masanın arkasına çömeliyor
+- G10 | benzerlik | Sarkis gözle Tahsin, Yusuf, Nevzat'tan ayrı: simsiyah geriye taranmış saç, askı, mezura (Oğuz Bey, 3 Aralık 2026)
