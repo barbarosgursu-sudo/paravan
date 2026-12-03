@@ -40,3 +40,23 @@ tepsisi, Bülent anahtar demeti, Tolga tablet.
 | G19 | arka plan | Sarkis Usta'nın dükkânı: dikiş makinesi, kuyruğu sökülmüş gelinlik | `A22` | — |
 
 **Satır dökümü:** `satir_resim.md` (kapının dört yolu, 3 Aralık 16:22: 0 ortu dogru, 1 vale zayif, 2 terzi lal, 3 defne tolga; OTO 11 · İŞ 0 · SOR 0).
+
+## Parti 2 (3 Aralık 2026 akşam; Parti 1 19/19 onaylı)
+
+İstemler `uret_istem_parti2.py` ile (`python -I uret_istem_parti2.py satir_resim.md`), `istem_kontrol.sh` çıkış 0. Zeminler `arac_zemin.py`
+ile `zemin.tsv`'de: Peri `tayyor`/`kremali`/`ortulu` ve Cengo `takim` açık bej. **Müjgan'da araç iki zemine de riskli dedi**
+(bej %6,0, gri-mavi %5,6; sınır %5) — onaylı G3 yapay zekâ kesimiyle temiz kesildi; karar Oğuz Bey'de (Parti 3'ten önce).
+
+| # | tür | ne | anahtar | bekler |
+|---|---|---|---|---|
+| G20 | figür | Peri, zümrüt yeşili tayyör, normal (temel), açık bej | `peri.tayyor.normal` | G1 |
+| G21 | figür | Cengo, ödünç lacivert takım, normal (temel), açık bej | `cengo.takim.normal` | G2 |
+| G22 | kıyafet kartı | Müjgan: krem ipek elbise dizin üstünde, altın topuklu ayakkabı | — | G3 |
+| G23 | kıyafet kartı | Defne: bej yüksek bel dar pantolon, ten rengi ince topuklu sandalet | — | G4 |
+| G24 | kıyafet kartı | Lâl: mor kalem elbise dizin altında, siyah stiletto | — | G5 |
+| G25 | kıyafet kartı | Gülsüm: önlük dize, koyu gri pantolon, siyah düz ayakkabı | — | G6 |
+| G26 | kıyafet kartı | Saadet: bordo kadife elbise baldır ortası, ten çorap, siyah alçak topuk | — | G7 |
+| G27 | kıyafet kartı | Tolga: lacivert dar pantolon, kahverengi bağcıksız ayakkabı | — | G8 |
+| G28 | kıyafet kartı | Bülent: siyah pantolon, siyah bağcıklı ayakkabı | — | G9 |
+| G29 | kıyafet kartı | Sarkis: koyu gri pileli pantolon, eski kahverengi ayakkabı | — | G10 |
+

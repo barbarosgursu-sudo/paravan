@@ -2,6 +2,9 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**3 Aralık 2026 19:15 — PARTİ 2 İSTEMLERİ HAZIR (G20–G29).** Peri tayyör ve Cengo takım temelleri karttan, 8 konuğun kıyafet kartı.
+`istem_kontrol.sh` çıkış 0; zeminler `zemin.tsv`'de. Müjgan'ın zemini sahibine soruldu (araç iki zemine de %5'i az aşıyor). Ayrıntı `LISTE.md`.
+
 **3 Aralık 2026 18:55 — PARTİ 1 BİTTİ (19/19 ONAYLI).** G1–G19 onaylı; figürlerin el onayı Oğuz Bey'den (G1–G10). Kalsın
 (Oğuz Bey): G3 Müjgan, G6 Gülsüm, G7 Saadet, G10 Sarkis — `vaka2_kapi.md ## kalsın`. Havuza taşındı: Tolga, Sarkis dahil 8 konuk.
 G18 (pasta mutfağı) dört katlı çıkınca bir kez reddedildi, Düzeltme 1 ile beş katlı onaylandı. Sırada Parti 2.

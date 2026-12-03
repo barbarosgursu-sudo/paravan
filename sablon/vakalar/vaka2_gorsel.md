@@ -29,3 +29,13 @@ Büro ortak A6/A7/A8 (ve kapanış koridoru A5b) kalır — yeni büro yok (V4 g
 | G17 | arka plan | Balo salonu, ters açı: istifli sandalyeler, örtü yığını, çift kanatlı kapı | `A20b` | (istemde) | Parti 1 |
 | G18 | arka plan | Otelin pasta mutfağı: çelik tezgâh, beş katlı pasta, ıslak zemin | `A21` | (istemde) | Parti 1 |
 | G19 | arka plan | Sarkis Usta'nın dükkânı: dikiş makinesi, kuyruğu sökülmüş gelinlik | `A22` | (istemde) | Parti 1 |
+| G20 | figür | Peri, zümrüt yeşili tayyör, normal (temel) | `peri.tayyor.normal` | G1 | Parti 2 |
+| G21 | figür | Cengo, ödünç lacivert takım, normal (temel) | `cengo.takim.normal` | G2 | Parti 2 |
+| G22 | kıyafet kartı | Müjgan Hanım, tam boy | — | G3 | Parti 2 |
+| G23 | kıyafet kartı | Defne, tam boy | — | G4 | Parti 2 |
+| G24 | kıyafet kartı | Lâl Hanım, tam boy | — | G5 | Parti 2 |
+| G25 | kıyafet kartı | Gülsüm, tam boy | — | G6 | Parti 2 |
+| G26 | kıyafet kartı | Saadet Hanım, tam boy | — | G7 | Parti 2 |
+| G27 | kıyafet kartı | Tolga, tam boy | — | G8 | Parti 2 |
+| G28 | kıyafet kartı | Bülent (vale), tam boy | — | G9 | Parti 2 |
+| G29 | kıyafet kartı | Sarkis Usta, tam boy | — | G10 | Parti 2 |
