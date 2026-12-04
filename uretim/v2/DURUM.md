@@ -2,6 +2,8 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (29 Kasım 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**4 Aralık 2026, 02:30 — VAKA 2 GÖMÜLDÜ.** `arac_paket.js --yaz` (`PARAVAN_IPLIK=4`, `--genis G36–G40`): 64 görsel. G35 dar kesimde taşmıyor → `genis` listesinden çıktı. Boy (`arac_yanyana.js --oran`): mujgan 0,65 · defne 0,62 · lal 0,62 · gulsum 0,61 · saadet 0,60 · tolga 0,66 · bulent 0,66 · sarkis 0,61 · nedime 0,63 (Nedime 0,97, Oğuz Bey; GOMME-13'e yazıldı). `kart_v2.webp` (G76), `masa_v2.webp` (900×500, y=250), 8 portre yenilendi. Nedime figür kanonunda, künyesiz (adsız). Poz kaydı `vaka2_kapi.md → ## poz` (36 figür). Kalsın (Oğuz Bey): K11 kol binmesi (20 satır), K12 Cengo buketli (5 satır), K2 balo salonu girişi. Satır 269'da Defne'nin yüzü `defne.gergin` (söz farkı 0). Doğrulayıcı PASS, 8 test geçti, `arac_kapi.js V2 resim` GEÇTİ, görselli tur (ortu · dogru) temiz.
+
 **3 Aralık 2026 22:45 — PARTİ 3 BİTTİ (48/48 ONAYLI, G30–G76).** El onayı Oğuz Bey'den (G58'de insan yok). Kalsın (Oğuz Bey):
 G32, G36, G38, G40 (Peri, tarz), G41 (Cengo, tarz), G45, G46 (Müjgan, benzerlik — G3'ün devamı), G51–G53 (Lâl, tarz). Oğuz Bey'in
 düzeltmeleri: G36 ve G72'de yeşil tayyörde de krema, örtü temiz; G49 Defne ve G65 Cengo'da fazla el/kol giderildi. Nedime temeli açık bej

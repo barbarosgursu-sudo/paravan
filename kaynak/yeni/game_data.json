@@ -117,6 +117,7 @@
         "bulent": {"ad": "Bülent", "ifadeler": ["normal"]},
         "sarkis": {"ad": "Sarkis Usta", "ifadeler": ["normal"]},
         "saadet": {"ad": "Saadet Hanım", "ifadeler": ["normal"]},
+        "nedime": {"ad": "Nedime", "ifadeler": ["normal"]},
         "nadide": {"ad": "Nadide Hanım", "ifadeler": ["normal", "kirgin"]},
         "ferruh": {"ad": "Ferruh", "ifadeler": ["normal", "terli", "itiraf", "alingan", "bembeyaz"]},
         "kenan": {"ad": "Kenan", "ifadeler": ["normal", "kizgin", "esniyor", "onluksuz"]},
@@ -2716,7 +2717,7 @@
               "i": "yumusak",
               "m": "Gösteriyi kimse sevmez.",
               "ekran": "cengo+defne",
-              "yuz": "defne.itiraf"
+              "yuz": "defne.gergin"
             },
             {
               "k": "not",

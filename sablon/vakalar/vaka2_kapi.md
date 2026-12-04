@@ -23,10 +23,46 @@ Anlatıda kişiyi adı yerine anan sözler (adın kendisi kanondan otomatik). Ya
 ## poz
 
 Her figür pozu için: **hedef**, **bakış** (`karşı` / `yan` / `aşağı`), **konuşur**, **görünüş** (biçim `vaka6_kapi.md`).
-Vaka 2'nin figürleri VAR; tablo gömme kapısından önce figürlere bakılarak yazılır.
+4 Aralık 2026'da figürlere tek tek bakılarak yazıldı (Claude, Oğuz Bey'in bilgisayarı); sahibi düzeltebilir.
 
 | anahtar | hedef | bakış | konuşur | görünüş |
 |---|---|---|---|---|
+| bulent.normal | — | karşı | hayır | kasket, anahtar demeti |
+| cengo.takim.buket | — | karşı | evet | dar lacivert takım, gelin buketi |
+| cengo.takim.gulen | — | karşı | hayır | dar lacivert takım |
+| cengo.takim.kas | — | karşı | hayır | dar lacivert takım |
+| cengo.takim.normal | — | karşı | hayır | dar lacivert takım |
+| cengo.takim.yumusak | — | karşı | hayır | dar lacivert takım |
+| defne.bardak | — | karşı | hayır | su bardağı |
+| defne.gergin | — | karşı | hayır | kollar kavuşmuş |
+| defne.itiraf | — | karşı | evet | — |
+| defne.normal | — | karşı | hayır | kollar kavuşmuş |
+| defne.panik | — | karşı | hayır | saçı dağınık, gömleği kaymış |
+| gulsum.normal | — | karşı | hayır | önlük, mezura, çay bardağı |
+| lal.kas | — | karşı | hayır | — |
+| lal.kilif | — | karşı | hayır | elbise kılıfı |
+| lal.normal | — | karşı | hayır | — |
+| lal.sinirli | — | karşı | hayır | — |
+| mujgan.kas | — | karşı | hayır | — |
+| mujgan.normal | — | karşı | hayır | — |
+| mujgan.ofkeli | — | karşı | hayır | — |
+| nedime.normal | — | karşı | hayır | pembe saten, buket |
+| peri.kremali.sinirli | — | karşı | hayır | kremalı |
+| peri.ortulu.kas | — | karşı | hayır | örtülü, kremalı |
+| peri.ortulu.normal | — | karşı | hayır | örtülü, kremalı |
+| peri.ortulu.sasirmis | — | karşı | hayır | örtülü, kremalı |
+| peri.ortulu.sinirli | — | karşı | hayır | örtülü, kremalı |
+| peri.ortulu.utanmis | — | aşağı | hayır | örtülü, kremalı |
+| peri.tayyor.aci | — | karşı | hayır | — |
+| peri.tayyor.kas | — | karşı | hayır | — |
+| peri.tayyor.merakli | — | karşı | hayır | — |
+| peri.tayyor.normal | — | karşı | hayır | — |
+| peri.tayyor.sasirmis | — | karşı | hayır | — |
+| peri.tayyor.utanmis | — | aşağı | hayır | — |
+| saadet.normal | — | karşı | hayır | örtülü börek tepsisi |
+| sarkis.normal | — | karşı | hayır | askı, mezura |
+| tolga.normal | — | karşı | hayır | tablet, kulaklık |
+| tolga.sinirli | — | karşı | evet | tablet, kulaklık |
 
 ## kalsın
 
@@ -51,3 +87,30 @@ Sahibinin "kalsın" dediği bulgular (`- K<n> | <satırın başı>`). Bir daha s
 - G52 | tarz | Lâl sinirli; iki üretimde ŞÜPHELİ (+0,005 / +0,010); gözle doğru — Oğuz Bey "hepsi kalsın" (3 Aralık 2026)
 - G53 | tarz | Lâl elbise kılıfıyla; iki üretimde KALDI (−0,001 / −0,008); gözle doğru — Oğuz Bey "hepsi kalsın" (3 Aralık 2026)
 - G32 | tarz | Peri tayyör şaşkın; üç üretimde tarz −0,002 / +0,013 / +0,015; gözle doğru — Oğuz Bey "kalsın" (3 Aralık 2026)
+- K2 | Boğaz'da bir otelin balo salonu. Pembe saten
+Resim kapısı, 4 Aralık 2026: K11 (yan yana kol binmesi, temas yok) ve K12 (Cengo buketli, Defne itiraf ederken) — Oğuz Bey "hepsi kalsın"; K2 (balo salonu girişi, nedimeler sonraki karede) — Oğuz Bey "kalsın".
+- K11 | Paravan Dedektiflik mi…! Ben Müjgan Erso
+- K11 | Siz şey değil misiniz… şampuan reklamınd
+- K11 | Şampuan değil, kozmetik. Kendi markamdı.
+- K11 | Şampuan işte.
+- K11 | Bu tayyör Lâl işi. Dikişinden tanıdım.
+- K11 | On yıllık bir tayyör. Hâlâ giyiyorum.
+- K11 | Tayyör de, siz de iyi muhafaza edilmişsi
+- K11 | Kapı kırılmamış. Atölyenin anahtarı yaln
+- K11 | Kızım Defne perişan. Organizatörüm Tolga
+- K11 | Gelinlik yok diye bu saatten sonra düğün
+- K11 | Olmaz tabii. Buluruz gelinliğinizi. Ücre
+- K11 | Gelinlik üç yüz bin, siz elli bin. Makul
+- K11 | Anlaştık. İşe gelinliğin kaybolduğu yerd
+- K11 | Bu buketler de hep beni bulur!
+- K11 | (masanın arkasından doğrularak) Lâl Hanı
+- K11 | Canım, cumartesi salon boşalırsa sizin d
+- K11 | Hiçbiri canım! Lafın gelişi.
+- K11 | Tolga Bey. Gelinliği siz aldınız.
+- K11 | Ben mi canım? Ben ayrılırken gelinlik ye
+- K11 | Gelin hanım da yanındaydı. Bana öyle bir
+- K12 | Tamam! Durun artık! Gelinliği ben aldım.
+- K12 | Kerem'le evleniyoruz. Cuma sabahı, iki ş
+- K12 | Annemle konuşmaya çalıştım. "Beş yüz kiş
+- K12 | Gelinlik olmazsa düğünü erteler, dedim.
+- K12 | Gelinlik Kurtuluş'ta, bir terzide. Kuyru

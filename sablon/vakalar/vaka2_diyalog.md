@@ -266,7 +266,7 @@ metnin andığı nesne görünüyor mu?* Kurallar: `arsiv/sablon/5_gorsel_sistem
 **DEFNE [itiraf]:** Annemle konuşmaya çalıştım. "Beş yüz kişiye davetiye gitti, ayıp olur" dedi. Konu kapandı. {ekran: defne+cengo, yuz: cengo.buket}
 **DEFNE [itiraf]:** Gelinlik olmazsa düğünü erteler, dedim. Ben de o arada cuma sabahı sessizce evlenirim. {ekran: defne+cengo, yuz: cengo.buket}
 **DEFNE [itiraf]:** Gelinlik Kurtuluş'ta, bir terzide. Kuyruğunu kestiriyorum. Gelinliği seviyorum; gösteriyi sevmiyorum. {ekran: defne+cengo, yuz: cengo.buket}
-**CENGO [yumusak]:** Gösteriyi kimse sevmez. {ekran: cengo+defne, yuz: defne.itiraf}
+**CENGO [yumusak]:** Gösteriyi kimse sevmez. {ekran: cengo+defne, yuz: defne.gergin}
 *Garson Peri'ye bir masa örtüsü uzatıyor; Peri örtüye sarınıyor. Cengo parmağındaki kremayı tadıyor.* {kare: K26, set: ortulu}
 **CENGO [gulen]:** Fıstıklı. {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
 **PERİ [kas]:** Bademli. {ekran: peri+cengo, yuz: cengo.gulen}

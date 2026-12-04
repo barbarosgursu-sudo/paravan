@@ -13,6 +13,7 @@
 > 19 Kasım'daki "V1–V3'te yalnız uymayan resim yenilenir, eskisinden farklı görünmesin" kuralı **V2 için kalktı**. Eski tablo
 > `arsiv/sablon/vakalar/vaka2_gorsel_eski.md`. Parti 1 istemleri hazır (G1–G19, `uretim/v2/LISTE.md`). Benzerlik DURDU → Lâl, Tolga, Gülsüm,
 > Sarkis'in görünüşü değişti (form, `adaylar.tsv`, diyalogda 2 anlatı satırı). V2 resimleri bitene kadar oyunda eski resimler durur.
+> - **4 Aralık 02:30:** **Vaka 2 gömüldü**, `arac_kapi.js V2 resim` GEÇTİ, görselli tur temiz. Boylar, kart_v2, masa_v2, 8 portre, poz kaydı; Nedime boyu 0,97 (Oğuz Bey). Ayrıntı `uretim/v2/DURUM.md` en üst.
 > - **3 Aralık 22:45:** Parti 1–3 bitti, **G1–G76 hepsi onaylı**, el onayları Oğuz Bey'den. Yeni konuk **Nedime** (pembe saten; havuzda).
 >   Kalsın'lar `vaka2_kapi.md ## kalsın`'da. Sırada gömme ve `arac_kapi.js V2 resim`. Durum `uretim/v2/DURUM.md`.
 
