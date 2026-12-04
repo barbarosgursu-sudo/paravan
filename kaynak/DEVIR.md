@@ -15,7 +15,7 @@
 > - **4 Aralık sabah — V1 yeniden yapım başladı** (Oğuz Bey: hikâye korunur, senaryo ve yapı V6–V8 kurallarıyla). Adım 1 bitti:
 >   yeni form `sablon/vakalar/vaka1_form.md` (eskisi `arsiv/sablon/vakalar/vaka1_form_eski.md`), süre `vaka1_baslangic.md`, hatırlatma
 >   `vaka1_hatirlatma.md`. Benzerlik DURDU → Serkan, Kemal, Çaycı yeni görünüş (`adaylar.tsv`; set asistanı eklendi) → GEÇTİ.
->   **Onay 1 bekliyor** (formun sonundaki 6 soru). Eski `vaka1_etiket.patch` / `vaka1_kapi_*` yeni diyalogla geçersizleşir.
+>   **Onay 1 VERİLDİ (09.01, hepsi ✅; hayvan yok; resim kararı hikâye donunca).** Sırada adım 3: diyalog. Eski `vaka1_etiket.patch` / `vaka1_kapi_*` yeni diyalogla geçersizleşir.
 
 > ## 🖼️ ORTAKTAN NOT — VAKA 2 RESİMLERİ BAŞTAN ÜRETİLİYOR (3 Aralık 2026 akşam, Oğuz Bey'in bilgisayarı)
 > **Barbaros için — karar değişti:** Oğuz Bey'in kararıyla V2'nin **bütün resimleri V6–V8 kurallarıyla sıfırdan** üretilir (V4/V5 gibi);

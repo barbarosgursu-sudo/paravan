@@ -60,7 +60,7 @@
 - [u] **SEZON-4** Gerçekçi + garip harmanı
 - [u] **SEZON-5** Semt ve çevre sınırı
 - [u] **SEZON-6** Dönen figürler aynı espriyi tekrarlamaz
-- [?] **SEZON-7** Büroya gelen hayvan · NOT: Bu vakada büroya gelen hayvan görünsün mü? Formda sorulmadı; öneri: hayır (ilk vaka, büro yeni açılıyor).
+- [u] **SEZON-7** Büroya gelen hayvan · NOT: Oğuz Bey: hayır, gelmesin (4 Aralık 2026).
 - [u] **SEZON-16** Sezon tablosuyla düşünülür
 - [u] **SEZON-17** Tahmin edilebilir tekrar olmaz
 - [u] **SEZON-19** Konuklar birbirine benzemez

@@ -1,6 +1,6 @@
 # VAKA 1 FORMU — KAYIP TEKNE (yeniden yapım)
 
-Şablon 6'ya göre (19 Kasım 2026 güncel hâli), V6–V8 kurallarıyla. Durum: **TASLAK — Onay 1 bekliyor** (Oğuz Bey).
+Şablon 6'ya göre (19 Kasım 2026 güncel hâli), V6–V8 kurallarıyla. Durum: **ONAY 1 VERİLDİ (4 Aralık 2026, Oğuz Bey)** — sıradaki: adım 3 diyalog. Büroya hayvan gelmez (SEZON-7).
 Eski form (Onay 1, 8 Ekim 2026): `arsiv/sablon/vakalar/vaka1_form_eski.md`.
 
 **Kapsam (Oğuz Bey, 4 Aralık 2026):**
@@ -362,11 +362,11 @@ Hangi resmin yeniden üretileceği Oğuz Bey'in kararı (❓ 1). Yeniden üretil
 - [ ] Replikler anlaşılır ve kutuya sığıyor, ortalama ≥45 harf (TON-9; diyalog adımında ölçülür — eski V1'de 36'ydı, replikler açılacak)
 - [x] `sablon/kurallar/KURALLAR.md` ile çelişen bir şey yok (temel set istisnası bilerek; YAPI-5'in V1 5/4'ü)
 
-## Ortağa sorular *(Onay 1 — Oğuz Bey)*
+## Ortağa sorular *(Onay 1 — Oğuz Bey, 4 Aralık 2026: hepsi ✅)*
 
-1. ❓ **Resimler:** Serkan, Kemal ve Çaycı'nın görünüşü değişti (benzerlik kuralı). Bu üçünün resimleri zaten yeniden üretilecek. V2'deki gibi **bütün V1 resimleri** sıfırdan mı üretilsin, yoksa yalnız uymayanlar mı (kovalamaca kareleri, değişen konuklar)?
-2. **Yüzleşmenin tetikleyicisi:** her yolda Peri "Rıza Reis'i arıyorum, oğlunu kendisi dinlesin" der, Serkan "Arama!" deyip kaçar. Uygun mu?
-3. **Kararı Serkan soruyor:** "Babama söyleyecek misiniz?" Dört seçenek cümlesi (§12) uygun mu?
-4. **Konuk görünüşleri** (§16: Serkan, Kemal, Çaycı, set asistanı) uygun mu?
-5. **Tekrar eden şaka 1'in doruğu:** kovalamacada teyze çarşaftaki Peri'ye "Sen o yarışmadaki değil misin?" der, Peri "Hangisi?" diye cevap verir. Uygun mu?
-6. **Büroya gelen hayvan (SEZON-7):** bu vakada görünsün mü? Öneri: hayır (ilk vaka, büro yeni açılıyor).
+1. ✅ *(Oğuz Bey, 4 Aralık 2026: "Senaryo bittikten sonra V1 resimlerine bakarız." → resim kararı hikâye donunca, adım 8'de.)* **Resimler:** Serkan, Kemal ve Çaycı'nın görünüşü değişti (benzerlik kuralı). Bu üçünün resimleri zaten yeniden üretilecek. V2'deki gibi **bütün V1 resimleri** sıfırdan mı üretilsin, yoksa yalnız uymayanlar mı (kovalamaca kareleri, değişen konuklar)?
+2. ✅ *(Oğuz Bey: "Uygun.")* **Yüzleşmenin tetikleyicisi:** her yolda Peri "Rıza Reis'i arıyorum, oğlunu kendisi dinlesin" der, Serkan "Arama!" deyip kaçar. Uygun mu?
+3. ✅ *(Oğuz Bey: "Uygun.")* **Kararı Serkan soruyor:** "Babama söyleyecek misiniz?" Dört seçenek cümlesi (§12) uygun mu?
+4. ✅ *(Oğuz Bey: "Uygun.")* **Konuk görünüşleri** (§16: Serkan, Kemal, Çaycı, set asistanı) uygun mu?
+5. ✅ *(Oğuz Bey: "Uygun.")* **Tekrar eden şaka 1'in doruğu:** kovalamacada teyze çarşaftaki Peri'ye "Sen o yarışmadaki değil misin?" der, Peri "Hangisi?" diye cevap verir. Uygun mu?
+6. ✅ *(Oğuz Bey: "Hayır, gelmesin.")* **Büroya gelen hayvan (SEZON-7):** bu vakada görünsün mü? Öneri: hayır (ilk vaka, büro yeni açılıyor).
