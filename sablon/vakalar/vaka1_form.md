@@ -1,9 +1,29 @@
-# VAKA 1 FORMU — KAYIP TEKNE
+# VAKA 1 FORMU — KAYIP TEKNE (yeniden yapım)
 
-Şablon 6'ya göre. Durum: **ONAYLANDI (Onay 1, 8 Ekim 2026). Hikâye dondu (Onay 2, 9 Ekim 2026); görseller `vaka1_gorsel.md`. Form ve şablon dondu;** değişiklik yalnız 7. parçadaki "değişiklik kuralı"na göre.
-Açılış (haciz, büro, Cengo) bu formun dışında; o bölüm hazır.
+Şablon 6'ya göre (19 Kasım 2026 güncel hâli), V6–V8 kurallarıyla. Durum: **TASLAK — Onay 1 bekliyor** (Oğuz Bey).
+Eski form (Onay 1, 8 Ekim 2026): `arsiv/sablon/vakalar/vaka1_form_eski.md`.
+
+**Kapsam (Oğuz Bey, 4 Aralık 2026):**
+- **Hikâye korunur.** Değişen, oyun yapısı ve metnin yeni kurallara uyması.
+- **Giriş kısmına (tanıtım/açılış: haciz, büro, Cengo) dokunulmaz.** Senaryosu ve resimleri şimdilik olduğu gibi kalır. Vaka 1 = Kayıp tekne.
+- V1'in bütün kararları Oğuz Bey'de (Barbaros, 24 Kasım 2026).
+
+🟡 = kanona ekleme (onay ister). 🟢 = görünüş/kıyafet (onay ister). ❓ = Onay 1'de sorulacak.
 
 ---
+
+## 0. Önceki vakalardan ayrışma
+
+V1 sezonun ilk vakasıdır: sonraki vakalar ondan ayrışmak üzere yazıldı. Bu yüzden ayrışma burada ters yönde okunur:
+**V1, sonraki vakaların yeni kurallarla eklediği öğeleri ödünç almaz.**
+
+- **Olay:** kayıp tekne. Suçlu müşterinin oğlu, sebebi borç. Bu sezonun "içeriden suçlu, para" kalıbının ilk örneği. Hikâye korunduğu için **bilerek kalıyor**.
+- **Yanlış izler:** müşterinin suçladığı rakip (Kemal) ve tekneyi elinde tutan yabancı (Tuba). "Müşterinin suçladığı masum çıkar" kalıbı da (SEZON-17) burada başlıyor; bilerek kalıyor.
+- **Sonraki vakalarla çakışan yerler ve önlemi:**
+  - **Çaycı:** V5'te vapur çaycısı Kadir var. V1'in çaycısı görünüşte ondan ve öbür bütün konuklardan ayrıldı (§16; benzerlik aracı GEÇTİ).
+  - **Karaköy iskelesi:** V5'in kovalamacası da Karaköy iskelesinde bitiyor. V1'in iskelesi balıkçı bağlaması; V5'inki vapur iskelesi. Yeni resim üretilirse kamera V5'inkinden farklı açıda durur (SEZON-21).
+  - **Tekne, iskele, hortum:** V8'in finali (Yeniköy iskelesi, tekne, bahçe hortumu) V1'e bilerek selam veriyor. Bu yüzden V1'de **çaycının hortumu ve kırmızı manto kalır**, değişmez.
+- **Kaçınılanlar:** yeni metinde tohum yok (YAPI-44), kesinti yok (YAPI-32), kasa yok (YAPI-31), Gizem yok (V8 kapanışı: "Gizem ilk vakada yoktu").
 
 ## 1. Kimlik
 
@@ -11,245 +31,342 @@ Açılış (haciz, büro, Cengo) bu formun dışında; o bölüm hazır.
 |---|---|
 | Vaka | 1 — Kayıp Tekne |
 | Tip | Bilmece |
-| İpucu / hak | 5 / 4 |
-| Vaka ücreti | 35.000 ₺ |
-| Süre hedefi | 15–20 dakika |
+| İpucu / hak | 5 / 4 (YAPI-5: Vaka 1'e özel; ilk vaka, oyuncu öğreniyor). 3 hakla da doğru yol var (İskele + Serkan). |
+| Vaka ücreti | 35.000 ₺ (Rıza Reis öder; **kesinti yok** — YAPI-32) |
 
 ## 2. Gerçek *(oyuncuya gösterilmez)*
 
-- **Ne oldu:** Rıza Reis'in kırk yıllık teknesi Nazlı, salı gece yarısı iskeleden kayboldu.
-- **Kim, neden:** Oğlu **Serkan**. Batan balık-ekmek dükkânının ~100.000 ₺ borcu var (kira, veresiye; alacaklılardan biri Kemal Reis), ödeme günü cuma. Tekneyi babasından habersiz, 3 günlüğüne bir dizi setine kiraladı (günü 35.000 ₺, nakit).
-- **Nasıl:** Yıllar önce babasının verip unuttuğu yedek anahtarla zinciri açtı, sonra yeniden kilitledi. Tekneyi Bebek'e götürdü. Set ekibi tekneyi beyaza boyadı, dizide "lüks yat" yaptı.
+- **Ne oldu:** Rıza Reis'in kırk yıllık teknesi Nazlı (adı rahmetli karısının), salı gece yarısı Karaköy'deki balıkçı bağlamasından kayboldu.
+- **Kim, neden:** Oğlu **Serkan**. Batan balık-ekmek dükkânının yüz bine yakın borcu var (kira ve veresiye; alacaklılardan biri Kemal Reis). Ev sahibinin son günü cuma: "Ya para ya anahtar." Serkan tekneyi babasından habersiz, üç günlüğüne bir dizi setine kiraladı (günü 35.000 ₺, nakit, peşin).
+- **Nasıl:** Babasının yıllar önce verip unuttuğu yedek anahtarla zinciri açtı, tekneyi çalıştırdı, zinciri yeniden kilitledi. Tekneyi denizden Bebek'e götürdü. Set ekibi çarşamba sabahı tekneyi beyaza boyadı; dizide "lüks yat" oldu. Serkan cuma borcunu ödeyip cumartesi sabahı tekneyi sessizce geri getirecekti.
+
+**Kişi tablosu** (YAPI-11, kontrol A ve C)
+
+| kişi | işi | olaydaki rolü | işi rolüne uyuyor mu? | oturduğu yer | olay günü nereden nereye, nasıl gitti |
+|---|---|---|---|---|---|
+| Rıza Reis (70) | balıkçı, kırk yıl | müşteri | evet | Tophane, Serkan'la aynı evde | salı akşamı tekneyi kilitleyip yürüyerek eve; çarşamba sabah iskele → karakol → öğlen büro (Karaköy, yürüme) |
+| Serkan (32) | balık-ekmek dükkânı (batmış, kapalı) | suçlu | evet: teknede büyüdü, kullanmayı bilir; anahtar ailede | Tophane, babasıyla | salı 23.40 evden yürüyerek iskeleye; gece denizden Bebek'e; çarşamba sabah Bebek'ten otobüsle Karaköy'e; öğlen dükkânın önünde |
+| Kemal Reis (50) | balıkçı, yan bağlama | yanlış iz 1 (rakip, boyalı eller) | evet: tekne boyamak onun işi; Serkan'ın alacaklısı | Kasımpaşa | salı öğleden sonra kendi teknesini boyar; gece çay ocağında okey; 23.40 brandaya gider, 00.10 döner; çarşamba ikinci kat boya |
+| Tuba (42) | dizinin set sorumlusu (mekân) | yanlış iz 2 (tekne onda) | evet: mekân ve sahne eşyası bulmak onun işi | Beşiktaş | pazartesi Serkan'la telefonda anlaşır; salı gece Bebek'te teslim alır; çarşamba sette |
+| Çaycı (63) | iskelenin çay ocağı | tanık | evet: ocak gece açık, balıkçılar okey oynar | Galata | salı gece ocakta; çarşamba ocakta |
+| Set asistanı (24) | dizide figüran sorumlusu | yan kişi (Peri'yi figüran sanar) | evet | — | sette |
+| Boyacı | set boyacısı | tanık, figürsüz ses | evet | — | sette |
+| Bebek'teki balıkçı | çaycının arkadaşı | telefonda; ekranda yok | evet | Bebek | çarşamba sabah sette beyaz tekneyi görür, çaycıyı arar |
+| Yapımcı | dizinin yapımcısı | yalnız "susmayı sat" kararında, figürsüz | evet | — | sette |
+| Peri, Cengo | büro | araştıran | — | Karaköy | yürüyerek iskele ve dükkân; Bebek'e taksi |
+
+- **Rol kontrolü (A):** iki rol tek kişide yok. Kemal'in boyası kendi işi, alacağı kendi derdi; Tuba tekneyi sahibinden kiraladığını sanıyor.
+- **Harita kontrolü (C):** Tophane – Karaköy yürüme (~10 dk). Karaköy'den Bebek'e küçük bir tekne denizden ~30 dk; Bebek'ten Karaköy'e sahil otobüsü ~40 dk. Kasımpaşa – Karaköy yürüme.
 
 **Zaman çizelgesi**
 
-| zaman | Serkan | Kemal Reis | Tuba (set) | çaycı |
+| zaman | Serkan | Kemal Reis | Tuba (set) | Çaycı |
 |---|---|---|---|---|
-| Pazartesi | Tuba'yla anlaşır | — | kiralamayı yapar | — |
+| Pazartesi | Tuba'yla telefonda anlaşır | — | kiralamayı yapar; adını sormaz | — |
 | Salı öğleden sonra | — | kendi teknesinin küpeştesini beyaza boyar | — | — |
-| Salı 23.00 | evde | ocakta okey oynuyor | setin hazırlığı | ocakta |
-| Salı 23.40 | iskeleye gelir | "tekneye bakayım" der, kalkar: yağmur bekleniyor, taze boyanın üstüne branda örtmeye gider | — | ocakta |
-| Salı 00.00 | anahtarla zinciri açıp kilitler, Nazlı'yı çalıştırır, çaycıya el sallar | yan teknede branda örtüyor; **Serkan'ı görür, susar** (Rıza'yla kavgalı) | — | motoru duyar, teknenin Boğaz'a gittiğini görür, el sallayanın yüzünü seçemez |
-| Salı 00.10 | Bebek'e gider | okeye döner | — | — |
-| Çarşamba sabah | karadan Karaköy'e döner | teknesinde, elleri boyalı | ekip Nazlı'yı beyaza boyar | Bebek'teki balıkçı arkadaşı arar: "Nazlı'ya benzer bir tekne var, ama beyaz." |
-| Çarşamba öğlen | dükkânın önünde, boynunda set kartı | iskelede | çekim başlar | — |
-| Cuma | borcunu ödeyecek | | çekim biter | |
-| Cumartesi sabah | tekneyi geri getirecek | | | |
+| Salı 23.00 | evde; babası yatmış | ocakta okey | Bebek'te setin hazırlığı | ocakta |
+| Salı 23.40 | evden çıkar, iskeleye gelir | "tekneye bakıp geleyim" der: yağmur bekleniyor, taze boyanın üstüne branda örtmeye gider | — | ocakta |
+| Salı 00.00 | anahtarla zinciri açıp kilitler, Nazlı'yı çalıştırır, çaycıya el sallar | yan teknede branda örtüyor; **Serkan'ı görür, susar** (Rıza'yla kavgalı) | — | motoru duyar, teknenin kuzeye, Boğaz'a gittiğini görür; el sallayanın yüzünü seçemez |
+| Salı 00.10 | Bebek'e gider | okeye döner (yarım saat yoktu) | — | — |
+| Salı 00.40 | Bebek'te tekneyi Tuba'ya teslim eder, nakdi alır | — | teslim alır | — |
+| Çarşamba sabah | otobüsle Karaköy'e döner | teknesinde, ikinci kat; elleri beyaz | ekip Nazlı'yı beyaza boyar | Bebek'teki arkadaşı arar: "Nazlı'ya benzer bir tekne var, ama beyaz." |
+| **Çarşamba öğlen** (Rıza büroya gelir — giriş) | dükkânın önünde | iskelede | çekim başlar | ocakta |
+| Çarşamba öğleden sonra | dükkânın önünde | iskelede | sette | ocakta — **araştırma** |
+| **Çarşamba akşamüstü** | dükkânın önü: **yüzleşme** → kaçar → kovalamaca → rıhtımda yakalanır, itiraf eder | (Kemal yolunda: alacağını istemeye dükkâna gelir) | (Tuba yolunda: telefonda) | hortum |
+| Cuma | borcunu ödeyecekti | | çekim biter | |
+| Cumartesi sabah | tekneyi geri getirecekti | | | |
 
-Rıza Reis çarşamba sabah fark eder, karakola gider, öğlen büroya gelir.
+Rıza Reis çarşamba sabahı teknesinin yerini boş bulur, karakola gider, öğlen büroya gelir.
 
-## 3. Giriş
+## 3. Giriş *(TON-10, YAPI-6, BILGI-3)*
 
-- **Müşteri:** Rıza Reis, 70'lerinde, Karaköy'de balıkçı.
+**Yer, saat:** Büro, çarşamba öğlen. Açılışın son sahnesi "Kapı çalar"dan hemen sonra: Peri kapıyı açar (açılış değişmez).
+Peri temel sette, kırmızı mantoda; Cengo temel sette.
+
+- **Müşteri:** Rıza Reis, 70; Karaköy'de kırk yıllık balıkçı. Sert, gururlu, az konuşur; gözü hep pencereden iskeleye kayar.
 - **Ne istiyor:** Teknesini. Bir hafta denize çıkamazsa batar.
-- **Girişte anlattıkları** (ipucu değil):
-  - Nazlı salı gece kayboldu; karakol tutanak tuttu.
-  - Zinciri her akşam kendisi kilitler; zincirin de teknenin de anahtarı boynunda. Yedekleri evde dururdu; yıllar önce kayboldu. *(Anahtar ailedeydi: Kemal'i eleyen bilgi.)*
-  - **Kemal'den şüpheleniyor:** yan bağlamadaki balıkçı, yirmi yıldır yerine göz diker, geçen hafta yakasına yapıştı.
-  - Giderken: "Oğlum Serkan'a söylemeyin. Üzülür."
-- **Ne saklıyor:** Hiçbir şey. Yedek anahtarı oğluna verdiğini unutmuş.
-- **Adı anılan şüpheli:** Kemal.
-- **Ücret konuşması:** Ücret **sonda** ödenir (Kim yaptı? sonucuna göre). Peri: "Otuz beş bin." Rıza yutkunur: "…Tekne dönünce." Cengo (Rıza'ya, alçak sesle): "Merak etme reis, ben bedavaya çalışıyorum."
-- **Çekicilik anı:** Peri mantoyu çıkarıp askıya asar; Rıza gözünü kaçırır, "Kızım, sen o yarışmadaki değil misin?" der.
-- **Espri:** Cengo: "Yarışmayı hatırlayan son seyirci de bulundu." / "Merak etme reis, ben bedavaya çalışıyorum."
-- **Nasıl bitiyor:** İş kabul; ilk gidilecek yer Karaköy iskelesi.
+- **Ne saklıyor:** Hiçbir şey. Yedek anahtarı yıllar önce oğluna verdiğini unutmuş.
+- **Girişte anlattıkları** (ipucu değil; TON-10: olay adım adım, açık cümlelerle):
+  - Teknesi Nazlı salı gece kayboldu. Akşam her zamanki gibi zinciri kilitleyip eve gitti; sabah iskeleye indi, yeri boştu.
+  - Karakola gitti; tutanak tuttular, "bakarız" dediler. Beklerse balık mevsimi geçer.
+  - Zinciri her akşam kendisi kilitler; zincirin de teknenin de anahtarı boynunda, ipte. Yedekleri evde, çekmecede dururdu; yıllar önce kayboldu.
+  - **Kemal'den şüpheleniyor, sebebiyle:** yan bağlamadaki balıkçı; yirmi yıldır Rıza'nın bağlama yerine göz diker. Geçen hafta iskelede yer yüzünden kavga ettiler, Kemal yakasına yapıştı. "Tekne yoksa yer boşalır; yer boşalırsa Kemal'e kalır."
+  - Bir oğlu var, Serkan; dükkânı batmış. Giderken: "Oğlum Serkan'a söylemeyin. Zaten derdi başından aşkın, üzülür." *(Serkan'ın adı burada duyulur; şüpheli olarak değil.)*
+- **Adı anılan şüpheli:** Kemal Reis.
+- **Ücret konuşması:** Peri: "Otuz beş bin." Rıza yutkunur: "Tekne dönünce öderim." Cengo (Rıza'ya, alçak sesle): "Merak etme reis, ben bedavaya çalışıyorum." *(Açılışın "alacağım" şakasına bağlanır.)* Ücret sonda, kesintisiz ödenir.
+- **Çekicilik anı:** Peri mantoyu çıkarıp askıya asar; krem saten bluz ve kalem etek. Rıza gözünü kaçırır: "Kızım, sen o yarışmadaki değil misin?" Peri: "Güzellik yarışması. Kraliçeydim." Rıza: "Ben yemek yarışması sandım." *(tekrar eden şaka 1'in ilk basamağı)*
+- **Peri–Cengo atışması (TON-11):** Cengo: "Yarışmayı hatırlayan son seyirci de bulundu." + camdaki "Dedektif" yazısı ("Üç aydır geliyorum, hiç bakmadım").
+- **Nasıl bitiyor:** İş kabul. Konuşma sahnesinde plan: Peri kayıt ve dilekçe ister, Cengo çaycıyı önerir ("Bana üç bardak çay borcu var"). İlk gidilecek yer Karaköy iskelesi.
 
 ## 4. Şüpheliler
 
 | | **Serkan** (suçlu) | **Kemal Reis** | **Tuba** (dizi seti) |
 |---|---|---|---|
-| Kim | Rıza'nın oğlu, 30'larında, dükkânı batmış | rakip balıkçı, 50'lerinde, iri, ters; Serkan'ın dükkânına veresiye balık vermiş, alacaklı | setin mekân sorumlusu, elinde üç telefon |
-| Şüpheli gösteren iz | borcu var; iskeleden biri; yedek anahtar evdeydi | Rıza suçluyor; tam o saatte yarım saat kayıp; elleri beyaz boyalı | tekne onların setinde, "lüks yat" diye tanıtılıyor; Tuba "tekne bizim" deyip Peri'yi kovuyor (3. ipucu) |
-| Aklayan kanıt | — | set ekibi boyadı (3. ipucu, boyacı); zincir anahtarla açılmış, Kemal'in anahtarı yok | "Karaköy'den bir balıkçı kiraladı, sahibiyim dedi" (4. ipucu) |
-| O gece gerçekte | tekneyi götürdü | öğleden sonra kendi teknesini boyadı; gece branda örterken Serkan'ı gördü, sustu | sette, tekneyi teslim aldı |
-| Görünüşü | mevcut figür | **yeni figür:** 50'lerinde, iri, bıyıksız, kara-kır sakal, lastik önlük, elleri beyaz boyalı | mevcut figür |
+| Kim | Rıza'nın oğlu, 32; balık-ekmek dükkânı batmış; sakin, kibar, gözünü kaçırır | rakip balıkçı, 50; iri, ters, kaba; Serkan'ın dükkânına veresiye balık vermiş, alacaklı | setin mekân sorumlusu, 42; elinde üç telefon, hep koşturur |
+| Şüpheli gösteren iz | yedek anahtar evdeydi; cuma borcu | Rıza suçluyor; o saatte yarım saat kayıp; elleri ve teknesi taze beyaz boyalı | tekne onların setinde, beyaza boyanmış, "lüks yat" diye tanıtılıyor; Tuba "tekne bizim" deyip Peri'yi kovuyor |
+| Aklayan kanıt | — | set ekibi boyadı (Bebek: `set_boyadi`); zincir anahtarla açılmış, Kemal'in anahtarı yok | "Karaköy'den bir balıkçı kiraladı, 'sahibiyim' dedi" (`kiralayan_balikci`) |
+| O gece gerçekte | tekneyi götürdü | kendi teknesine branda örterken Serkan'ı gördü, sustu | Bebek'te tekneyi teslim aldı |
+| Görünüşü 🟢 | §16 | §16 | §16 |
+| Eski konuklardan ayıran (SEZON-19) | §16 | §16 | §16 |
 
 ## 5. Olgular
 
-| kod | cümle | ipucu |
-|---|---|---|
-| bebek_yonu | Salı gece yarısı Nazlı Boğaz'a, kuzeye gitti; dümendekinin yüzü seçilmedi. Sabah Bebek'te Nazlı'ya benzer, ama beyaz bir tekne görülmüş. | Çaycı |
-| kemal_kayboldu | Kemal Reis gece yarısına doğru okey masasından kalkıp yarım saat kayboldu. | Çaycı |
-| kilit_saglam | Zincirin kilidi kırılmamış; anahtarla açılıp yeniden kilitlenmiş. | İskele |
-| kemal_boya | Kemal Reis'in elleri ve teknesi taze beyaz boyalı. | İskele |
-| kemal_inkar | Kemal "Hırsız arıyorsanız uzağa bakmayın" diyor. | İskele |
-| set_teknesi | Bebek'teki dizi setinde beyaza boyanmış bir balıkçı teknesi var. | Bebek |
-| nazli_izi | Boyanın altından teknenin adı seçiliyor: Nazlı. | Bebek |
-| yat_tanitimi | Dizi tekneyi "gerçek bir lüks yat" diye tanıtıyor. | Bebek |
-| kiralayan_balikci | Tekneyi sete Karaköy'den bir balıkçı kiralamış; "sahibiyim" demiş, adını vermemiş. | Tuba |
-| tuba_ters | Set sorumlusu Tuba tekne için "bizim, belgesi tamam" diyor, soruları kesip atıyor. | Bebek |
-| set_boyadi | Nazlı'yı set ekibi boyamış ("Dün gece geldi, sabah biz boyadık"). | Bebek |
-| serkan_anahtar_inkar | Serkan yedek anahtarın "yıllar önce babamda kaldığını" söylüyor. | Serkan'ın dükkânı |
-| serkan_borc | Serkan'ın cuma ödemesi gereken ~100.000 ₺ borcu var. | Serkan'ın dükkânı |
+| kod | kısa ad (KOD-89) | cümle | ipucu |
+|---|---|---|---|
+| bebek_yonu | Tekne kuzeye gitti | Salı gece yarısı Nazlı Boğaz'a, kuzeye gitti; dümendekinin yüzü seçilmedi. Sabah Bebek'te Nazlı'ya benzer, ama beyaz bir tekne görülmüş. | Çaycı |
+| kemal_kayboldu | Kemal yarım saat yoktu | Kemal Reis gece yarısına doğru okey masasından kalkıp yarım saat kayboldu. | Çaycı |
+| kilit_saglam | Zincir anahtarla açılmış | Zincirin kilidi kırılmamış; anahtarla açılıp yeniden kilitlenmiş. | İskele |
+| kemal_boya | Kemal'in elleri boyalı | Kemal Reis'in elleri ve teknesi taze beyaz boyalı. | İskele |
+| kemal_inkar | Kemal'in sözü | Kemal "Hırsız arıyorsanız uzağa bakmayın" diyor. | İskele |
+| set_teknesi | Setteki beyaz tekne | Bebek'teki dizi setinde beyaza boyanmış bir balıkçı teknesi var. | Bebek |
+| nazli_izi | Boyanın altındaki ad | Boyanın altından teknenin adı seçiliyor: Nazlı. | Bebek |
+| yat_tanitimi | "Lüks yat" | Dizi tekneyi "gerçek bir lüks yat" diye tanıtıyor. | Bebek |
+| set_boyadi | Boyayı set yaptı | Nazlı'yı set ekibi boyamış: "Dün gece geldi, sabah biz boyadık." | Bebek |
+| tuba_ters | Tuba'nın tavrı | Set sorumlusu Tuba tekne için "bizim, belgesi tamam" diyor, soruları kesip atıyor. | Bebek |
+| kiralayan_balikci | Kiralayan Karaköylü balıkçı | Tekneyi sete Karaköy'den bir balıkçı kiralamış; "sahibiyim" demiş, adını vermemiş. | Set sorumlusu |
+| serkan_anahtar_inkar | Serkan'ın yedek anahtar sözü | Serkan yedek anahtarın "yıllar önce babamda kaldığını" söylüyor. | Serkan |
+| serkan_borc | Serkan'ın cuma borcu | Serkan'ın cuma günü ödemesi gereken, yüz bine yakın borcu var. | Serkan |
 
 ## 6. İpuçları (5 ipucu, 4 hak)
 
 | # | ad | yer / kişi | açılma koşulu | olgular | yol |
 |---|---|---|---|---|---|
-| 1 | Çaycıyla konuşmak | çay ocağı | koşulsuz | bebek_yonu, kemal_kayboldu | Cengo (çaycı ona borçlu) |
-| 2 | İskele ve Kemal Reis | iskele | koşulsuz | kilit_saglam, kemal_boya, kemal_inkar | Peri (gözlem, sorgu) |
-| 3 | Bebek'teki beyaz tekne | Bebek | bebek_yonu | set_teknesi, nazli_izi, yat_tanitimi, set_boyadi, tuba_ters | Peri ("Beni tanırlar") |
-| 4 | Setin sorumlusuyla konuşmak | set arkası | set_teknesi | kiralayan_balikci | Cengo (yemek masasından sızar) |
-| 5 | Serkan'ı bulmak | Karaköy, kapalı dükkân | koşulsuz (Rıza adını verdi) | serkan_borc, serkan_anahtar_inkar | Peri + Cengo |
+| 1 | Çaycıyla konuşmak | iskelenin çay ocağı | koşulsuz | bebek_yonu, kemal_kayboldu | Cengo (çaycı ona borçlu) |
+| 2 | İskele ve Kemal Reis | bağlama | koşulsuz (girişte anılır) | kilit_saglam, kemal_boya, kemal_inkar | Peri (gözlem, sorgu); kilide Cengo bakar |
+| 3 | Bebek'teki beyaz tekne | Bebek, dizi seti | bebek_yonu | set_teknesi, nazli_izi, yat_tanitimi, set_boyadi, tuba_ters | Peri ("Beni tanırlar") |
+| 4 | Setin sorumlusuyla konuşmak | set arkası, yemek masası | set_teknesi | kiralayan_balikci | Cengo (yemek masasından sızar) |
+| 5 | Serkan'ı bulmak | Karaköy, kapalı dükkân | koşulsuz (girişte anılır) | serkan_borc, serkan_anahtar_inkar | Peri + Cengo |
+
+Peri 2 (İskele, Bebek), Cengo 2 (Çaycı, Set sorumlusu), ortak 1 (Serkan). *İpucu adlarında yeni ad yok (K18): Kemal ve Serkan girişte anılıyor; "çaycı", "set sorumlusu" iş adı.*
+
+**Tekrar eden şakalar** (TON-16: her dönüşte bir basamak; en çok dört replik):
+1. **Peri'yi kimse doğru yerden tanımaz:** Rıza "yemek yarışması" sanır (giriş) → Peri sette "Beni tanırlar" der, asistan onu figüran sanar (3) → Tuba "Figüranlar arkadan" diye yine kovar (3) → kovalamacada çarşafın içinden çıkan Peri'ye teyze: "Sen o yarışmadaki değil misin?" (doruk; Peri: "Hangisi?").
+2. **Cengo'nun alacak–borç defteri:** "Bana üç bardak çay borcu var" (konuşma) → çaycı borcunu öder, "Bitti mi?" (1) → Tuba'nın pilavını yer, "Pilavın da güzeldi" (4) → kapanışta "Maaş?" "Alacağına yazılır." *(Açılışın "alacağım" şakasının ilk vakadaki büyümesi.)*
 
 **Sahne özetleri**
-1. Çaycı Cengo'ya üç bardak çay borcunu ödeyip anlatır: tekne Boğaz'a gitti; sabah Bebek'teki balıkçı arkadaşı aradı, "Nazlı'ya benzer, ama beyaz bir tekne var." Cengo: "Kemal o gece neredeydi?"
-2. Zincir yerinde, kilit sağlam. Yan bağlamada Kemal, elleri beyaz. Kaba ve savunmada: "Hırsız arıyorsanız uzağa bakmayın." Cengo: "İtiraf mıydı, tavsiye mi?" Peri: "Belki ikisi."
-3. Peri sete "eski ünlü" diye girmeye çalışır, figüran sanılır. Tekne sette, beyaz, adı boyanın altında. Yanında set boyacısı (figürsüz ses): "Dün gece geldi, sabah biz boyadık." Set sorumlusu Tuba gelir, Peri'yi uzaklaştırır: "Tekne bizim, belgesi tamam. Çekimdeyiz, gidin." Peri: "Hırsızı bulduk." Cengo: "Hırsız kamera kurmaz."
-4. Cengo yemek masasından Tuba'ya sızar. Tuba bu kez açılır: "Karaköy'den bir balıkçı kiraladı, nakit. 'Sahibiyim' dedi. Adını sormadım."
-5. Serkan kapalı dükkânın önünde, sakin. Anahtar sorulunca: "Yedek mi? Yıllar önce babamda kaldı." Kapıda borç notu: "Cuma ya para ya anahtar." *(Tek başına ele vermez; kural 21c.)*
-   *(Kovalamaca artık burada değil; Kim yaptı?'dan sonra.)*
+1. **Çaycı.** Çay ocağı. Çaycı Cengo'yu görünce cebini yoklar, üç bardağın parasını öder: "Bitti mi?" Cengo: "Bitti. Şimdi bir de konuş." Salı gece yarısı Nazlı'nın motoru çalıştı, tekne kuzeye, Boğaz'a gitti; dümendeki el salladı, yüzü seçilmedi. Kemal o saatte okeydeydi; "tekneye bakıp geleyim" deyip yarım saat yok oldu. Sabah Bebek'teki balıkçı arkadaşı aradı: "Sizin Nazlı'ya benzer bir tekne var burada. Ama beyaz."
+2. **İskele.** Nazlı'nın yeri boş, zincir yerinde. Cengo kilide eğilir: kırılmamış, anahtarla açılıp yeniden kilitlenmiş. Peri: "Rıza Reis yedeklerin evde durduğunu söyledi." Cengo: "Evde kim var?" Peri: "Bir oğlu var, Serkan." Yan bağlamada Kemal, elleri ve küpeştesi taze beyaz. Kaba, savunmada: "Hırsız arıyorsanız uzağa bakmayın." Cengo: "Bu bir itiraf mıydı, tavsiye mi?" Peri: "Belki ikisi."
+3. **Bebek.** Sahil yolunda dizi seti. Peri "Beni tanırlar" der; asistan onu figüran sanar (şaka 1). Setin ortasında "lüks yat": beyaza boyanmış, yaşlı bir balıkçı teknesi; pruvada boyanın altından eski ad seçiliyor: Nazlı. Boyacı (ses): "Dokunmayın, kurumadı. Dün gece geldi, sabah biz boyadık." Peri: "Hırsızı bulduk." Cengo: "Hırsız kamera kurmaz." Tuba koşarak gelir: "Tekne bizim, belgesi tamam. Çekimdeyiz, gidin."
+4. **Set sorumlusu.** Set arkasındaki yemek masası. Cengo bir tabak pilavla Tuba'nın yanına oturur. Tuba bu kez açılır: "Karaköy'den bir balıkçı geldi, 'sahibiyim' dedi. Kiraladık, nakit, üç günlüğüne. Adını sormadım; nakit veren adama ad sorulmaz." Ruhsatı? "Göstermedi, ben de sormadım." *(Tuba adı VERMEZ — BILGI-4: "Karaköylü bir balıkçı" Kemal'e de Serkan'a da uyar.)*
+5. **Serkan.** Karaköy'de kepengi inik bir balık-ekmek dükkânı. Peri utanır: "Rıza Reis 'oğluma söylemeyin' dedi." Cengo: "Söylemiyoruz, soruyoruz." Serkan sakin: "Duydum. Babamla Kemal kavgalı, biliyorsunuz." Yedek anahtar? "Yıllar önce babamda kaldı. Evde bir yerdedir." Kepengin üstünde el yazısı not: "Cuma günü ya para ya anahtar. — Ev sahibi." Borcu? "Yüz bine yakın. Ne alakası var?" *(Tek başına ele vermez — BILGI-4.)*
 
 ## 7. Kanıt yolları
 
-**Suçluyu tam kanıtlayan yollar (her 4'lü seçimde en az biri çıkıyor):**
-*(Sahibinin görselsiz testi, 8 Ekim: Tuba Serkan'ın adını verince vaka tek ipucuyla çözülüyordu. Kural 21c: hiçbir ipucu suçluyu tek başına göstermez.)*
-- A: Çaycı → Bebek → Tuba + İskele (kiralayan iskeleden bir balıkçı + zincir anahtarla açılmış → anahtar ailede → oğul)
-- B: Çaycı → Bebek → Tuba + Serkan (kiralayan iskeleden bir balıkçı + Serkan'ın cuma borcu)
-- C: İskele + Serkan (zincir anahtarla açılmış → aile + Serkan'ın cuma borcu)
+**Mantık:** Zincir anahtarla açıldı → anahtar ailede (yedekler evdeydi; evde Serkan var). Kiralayan "Karaköylü bir balıkçı, sahibiyim dedi" → Nazlı'yı sahibi gibi kullanabilen biri. Cuma borcu → sebep.
 
-**Kim yaptı?'da doğru kanıt çiftleri (Serkan için):**
-- kiralayan_balikci + kilit_saglam
-- kiralayan_balikci + serkan_borc
-- kilit_saglam + serkan_borc
+**Suçluyu tam kanıtlayan yollar (her 4'lü seçimde en az biri; 3 hakla da var):**
+- **A:** Çaycı → Bebek → Set sorumlusu + İskele (kiralayan Karaköylü balıkçı + zincir anahtarla açılmış → anahtar ailede).
+- **B:** Çaycı → Bebek → Set sorumlusu + Serkan (kiralayan Karaköylü balıkçı + cuma borcu).
+- **C:** İskele + Serkan (zincir anahtarla açılmış + cuma borcu). *3 hakla doğru yol (YAPI-5).*
 
-**Zayıf kanıtlar:** serkan_anahtar_inkar, bebek_yonu, set_teknesi, yedek_kayip; çiftin yalnız biri.
+**4'lü seçimler (5'ten biri dışarıda):** Çaycı yoksa C · İskele yoksa B · Bebek yoksa C · Set sorumlusu yoksa C · Serkan yoksa A. Hepsi çözer.
 
-## 8. Defter cümleleri *(suçluyu söylemez)*
+**Kim yaptı?'da doğru kanıt çiftleri (Serkan için):** kiralayan_balikci + kilit_saglam · kiralayan_balikci + serkan_borc · kilit_saglam + serkan_borc.
+
+**Zayıf kanıtlar:** her çiftin tek yarısı; ayrıca serkan_anahtar_inkar, bebek_yonu, set_teknesi.
+
+**Kim yaptı?'da ekranda:** Kemal her zaman (girişte anılır); Serkan her zaman (girişte adı duyulur); Tuba 3. ipucundan sonra.
+
+## 8. Defter cümleleri *(suçluyu söylemez — BILGI-6)*
 
 | gerekir | cümle |
 |---|---|
-| bebek_yonu + kilit_saglam | Zinciri kıran olmamış; anahtarı olan biri çözüp Bebek'e götürmüş. |
+| bebek_yonu + kilit_saglam | Zinciri kıran olmamış; anahtarı olan biri çözüp tekneyi kuzeye götürmüş. |
 | set_teknesi + nazli_izi | Nazlı kayıp değil: Bebek'te, bir dizi setinde. |
 | kemal_boya + set_teknesi | Kemal Reis'in teknesi de, sette Nazlı da taze beyaz. |
-| (yukarıdaki) + set_boyadi | Nazlı'yı set ekibi boyamış; Kemal'in beyazı başka bir fırçadan. |
-
-*(Eski "Nazlı'yı sete Serkan götürmüş" ve "Serkan borcu için kiralamış" cümleleri kalkıyor.)*
+| kemal_boya + set_teknesi + set_boyadi | Nazlı'yı set ekibi boyamış; Kemal'in beyazı başka bir fırçadan. |
 
 ## 9. "Aha!" anı
 
-- **Yanıltan iz:** Kemal'in beyaz boyalı elleri + sette beyaza boyanmış tekne → "Kemal boyadı!"
-- **Çözen kanıt:** 3. ipucunda set boyacısı: "Sabah biz boyadık." Kemal'in boyası kendi teknesine. (1 → 3 zinciriyle, tek hakla ulaşılır.)
+- **Yanıltan iz:** Kemal'in beyaz boyalı elleri + sette beyaza boyanmış tekne → "Kemal çaldı, boyadı!" Üstüne Rıza'nın suçlaması ve Kemal'in kayıp yarım saati.
+- **Çözen kanıt:** Bebek'te set boyacısı: "Sabah biz boyadık." Kemal'in boyası kendi teknesinin. (Çaycı → Bebek zinciriyle iki hakta.)
 
 ## 10. Kim yaptı? ve yüzleşme
 
-Yer: **Serkan'ın dükkânının önü** (kovalamaca buradan başlıyor).
-Ücret kesilirse karar ekranının üstünde açıklanır: zayıf → "Kanıtın zayıf kaldı; Rıza Reis 5.000 ₺ kesti.", yanlış → "Masum birini suçladın; Rıza Reis 15.000 ₺ kesti."
-Ekranda: Kemal her zaman (Rıza girişte suçluyor); Tuba 3. ipucundan sonra; Serkan, onunla konuşunca (5. ipucu) ya da zincirin anahtarla açıldığı anlaşılınca (2. ipucu: "Evde kim var?" "Bir oğlu var. Serkan."). Her 4'lü seçimde 2 ya da 5 vardır; hakkını bitiren her oyuncu Serkan'ı görür.
+**Yer:** Serkan'ın dükkânının önü, Karaköy; çarşamba akşamüstü. Kovalamaca buradan başlar (YAPI-18). Tuba sette; onun yüzleşmesi telefonla, hoparlörden.
 
-| sonuç | ücret | yüzleşme (özet) |
-|---|---|---|
-| Serkan, doğru kanıt | 35.000 ₺ | Peri iki kanıtı sayar. Serkan bir babasına bakar, bir yola… kaçar. |
-| Serkan, zayıf kanıt | 30.000 ₺ | Serkan: "Ne kanıtınız var?" Peri tutturamaz. Cengo yaklaşınca Serkan paniğe kapılıp kaçar. |
-| Kemal | 20.000 ₺ | Kemal, Serkan'dan alacağını istemeye dükkâna gelmiştir. Suçlanınca öfkelenir: "Ben mi? Dümende Rıza'nın oğlu vardı, gözümle gördüm!" Serkan kaçar. |
-| Tuba | 20.000 ₺ | Peri Tuba'yı telefonda suçlar. Tuba hoparlörden: "Kiraladık! Karaköylü bir balıkçı, sahibiyim dedi!" Serkan duyar, kaçar. |
+**Panik tetikleyici (her yolda somut, YAPI-17):** **babası duyacak.** Serkan'ın bütün planı tekneyi cumartesi sessizce geri getirmek; babası bilmeyecekti. Her yüzleşmenin sonunda Peri telefonu çıkarır: "Rıza Reis'i arıyorum. Gelsin, oğlunu kendisi dinlesin." Serkan telefonu görünce bembeyaz olur: "Arama!" Kaçar. *(Oyuncu kovalamacada "babası duymasın diye kaçtı" der. Rıza aranmaz; telefon çalmadan Serkan kaçmıştır.)*
 
-## 11. Kovalamaca *(mevcut 5 kare)*
+| sonuç | yüzleşme (özet, 5–7 replik) |
+|---|---|
+| Serkan, doğru kanıt | Peri iki kanıtı sırayla sayar (kanıtı adıyla anmaz: hangi doğru çift seçildiyse aynı sahne). Serkan önce güler: "Babamın teknesini ben mi çalacağım?" Peri: "Çalmadınız. Kiraladınız." Serkan susar. Cengo: "Cumaya kadar idare edecektin." Peri telefonu çıkarır; Serkan: "Arama!" Kaçar. |
+| Serkan, zayıf kanıt | Peri suçlar. Serkan: "Ne kanıtınız var?" Peri tutturamaz; Serkan sertleşir: "Babamın derdi yetmiyor, bir de siz mi?" Peri: "O zaman babanız karar versin." Telefonu çıkarır; Serkan: "Arama!" Kaçar. |
+| Kemal | Kemal, Serkan'dan alacağını istemeye dükkâna gelmiştir. Peri onu suçlar. Kemal öfkelenir: "Ben mi? Ben buraya alacağımı almaya geldim!" Sonra patlar: "Dümende Rıza'nın oğlu vardı. Gözümle gördüm!" Cengo: "Gördün de sustun mu?" Kemal: "Rıza'ya mı söyleyecektim? Yakama yapışan adama?" Herkes Serkan'a döner. Peri telefonu çıkarır; Serkan: "Arama!" Kaçar. |
+| Tuba | Peri, Serkan'ın gözü önünde Tuba'yı arar, hoparlörü açar: "Tekneyi siz çaldınız." Tuba: "Çaldık mı? Kiraladık! Karaköylü bir balıkçı geldi, 'sahibiyim' dedi. Cumartesi sabah gelip teslim alacak." Cengo, Serkan'a bakar: "Karaköylü bir balıkçı." Peri: "Rıza Reis'i de arayayım, o da dinlesin." Serkan: "Arama!" Kaçar. |
 
-| vuruş | ne olur | Peri'nin pozu | kare |
+- **Dosya kapandı kartı** (YAPI-26; yalnız yüzleşme ve itirafın söylediği):
+  - **Yollar** (sade dille): "Zincir anahtarla açılmıştı; kiralayan Karaköylü bir balıkçıydı." · "Kiralayan Karaköylü bir balıkçıydı; Serkan'ın cumaya borcu vardı." · "Zincir anahtarla açılmıştı; Serkan'ın cumaya borcu vardı."
+  - **MASUM kemal:** "Kemal Reis masumdu: Nazlı'yı Rıza Reis'in oğlu götürmüştü. Kemal o gece görmüş, Rıza'yla kavgalı olduğu için susmuştu."
+  - **MASUM tuba:** "Tuba masumdu: tekneyi 'sahibiyim' diyen birinden kiralamıştı. Hırsız değil, kandırılmıştı."
+- **Ücret:** her sonuçta 35.000 ₺; `## ucret` bölümü silinir, kademeler eşit (YAPI-32).
+
+**Cengo'nun söylenmeyen kanıt satırları** (büroda; `## cengo_kanit` — YAPI-25; her satır yalnız kendi kanıtını anar):
+
+| doğru kanıt (olgu) | Cengo satırı |
+|---|---|
+| kiralayan_balikci | **[sakin]** "Tekneyi kiralayan Karaköylü bir balıkçıydı, Peri; 'sahibiyim' demiş. Nazlı'nın sahibi gibi davranabilecek kaç kişi var?" {yuz: peri.dusunceli} |
+| kilit_saglam | **[kas]** "Zinciri kıran yoktu, Peri; anahtarla açılmıştı. Yedekler de Rıza Reis'in evindeydi. O evde kim oturuyor?" {yuz: peri.dusunceli} |
+| serkan_borc | **[sakin]** "Kepengin üstünde ev sahibinin notu vardı: cuma ya para ya anahtar. Yüz bin borcu olan adam, babasının teknesine başka gözle bakar." {yuz: peri.utanmis} |
+
+*(Peri'nin `dusunceli` ifadesi V1 temel setinde yoksa diyalog adımında var olan bir ifadeyle yazılır — SATIR-35.)*
+
+## 11. Kovalamaca *(dükkânın önü → ara sokak → rıhtım; eski 4 vuruş korunur)*
+
+| vuruş | ne olur | Peri'nin pozu (erotik + gülünç) | ara kare |
 |---|---|---|---|
-| 1 | Serkan simit tablasını devirir; Cengo havada simit yakalar | — | K10 (mevcut) |
-| 2 | Peri çamaşır ipine dalar, çarşafa sarılır | çarşafın içinden bacaklar, kırmızı stiletto | K11 (mevcut) |
-| 3 | Peri ıslak rıhtımda kayıp balık kasasına oturur | kasada, ıslak, saçında pul | K8 (mevcut) |
-| 4 | Serkan levreklere basıp düşer; Cengo yakasına yapışır | — | K12 (mevcut) |
+| 1 | Serkan dükkânın önünden fırlar, yan dükkânın simit tablasını devirir; simitler havada. Cengo havada bir simit yakalar, ısırır: "Ben kestirmeden!" Peri: "Kestirme nereye çıkıyor?" Cengo (uzaktan): "Bilmiyorum!" | topuklularıyla koşuyor, eteği dar, bir eli mantoyu tutuyor | K10 (mevcut) |
+| 2 | Peri ara sokakta bir çamaşır ipine dalar, beyaz çarşafa sarılıp hayalet gibi koşar. Pencereden teyze: "O çarşaf yeni yıkandı!" Peri (içinden): "Getireceğim!" Teyze: "Sen o yarışmadaki değil misin?" Peri: "Hangisi?" (şaka 1'in doruğu) | çarşafın içinden bacaklar ve kırmızı stiletto | K11 (mevcut) |
+| 3 | Serkan rıhtıma kaçar; balıkçıların sabah avıyla dolu kasalara takılır, kasa devrilir, levrekler saçılır. Arkadan gelen Peri levreklerin üstünde kayar, kasanın içine oturur. | kasada, ıslak, saçında pul | K8 (mevcut) |
+| 4 | Serkan levreklere basıp sırt üstü düşer; Cengo kestirmeden çıkıp yakasına yapışır: "Sen düştün, o kaydı. Ekip işi." | — | K12 (mevcut) |
 
-- **Felaket:** balık kasası; göğsünden istavrit çıkar. Cengo: "Akşam yemeği çıktı."
-- **Cengo'nun anı:** havada simit.
-- **Şans:** Serkan levreklere basıp kayar.
-- **Temizlenme:** çaycı hortumla yıkar (K9, mevcut).
-- Yakalanınca Serkan itiraf eder: borç, cuma, set.
-- *Not:* mevcut karelerin erotik seviyesine görselli testte bakılır.
+- **Peri'nin felaketi:** balık kasası; göğsünün arasından küçük bir istavrit çıkar. Peri: "Bunu kime veriyorum?" Cengo: "Akşam yemeği çıktı."
+- **Cengo'nun komik anı:** havada simit; kestirme hiçbir yere çıkmaz ama tam yerinde çıkar.
+- **Kaçanı yakalayan şans:** Serkan levreklere basıp kayar.
+- **Temizlenme:** çaycı hortumu uzatır (K9, mevcut) — **değişmez: V8'in finali buna selam veriyor.**
+- **İtiraf** (rıhtımda, her yolda aynı): Serkan: "Tamam! Ben aldım. Yedek anahtar bendeydi; babam yıllar önce vermişti, unuttu. Cuma borcum var. Tekneyi sete kiraladım; cumartesi sabah geri getirecektim. Babam hiç bilmeyecekti."
+- *Not:* kareler eski; yeni resim kararı Oğuz Bey'de (❓ 1).
 
-## 12. Kararlar *(gerçek artık biliniyor; dördü de açık)*
+## 12. Kararlar *(gerçek artık biliniyor; rıhtım, akşamüstü)*
 
-| karar | eylem → sonuç → bedel | karar parası | bağ | Cengo satırı | anı defteri | ara kare |
-|---|---|---|---|---|---|---|
-| Rıza'yı sete götür | Rıza çekimi basar, oğlunun yaptığını kırk kişinin içinde öğrenir; tekne o akşam döner | +0 | +1 | Bütün çekimi bir figüranın yanında izledi: "Bu dizinin en iyi bölümüydü." | Rıza Reis teknesine sette kavuştu; oğlunun yaptığını herkesin önünde öğrendi. | K3 |
-| Rıza'ya her şeyi anlat | Baba oğul bir hafta küs; Rıza borcun yarısını öder; bir kasa levrek gelir | +0 | 0 | Levrek kasası buzdolabına sığmaz: "Bir hafta balık yiyoruz. Maaşımdan düşmeyin." | Rıza Reis her şeyi benden duydu. Büro bir hafta balık koktu. | K4 |
-| Serkan'la anlaş, sessizce geri getir | Rıza'ya yalan; üç gün daha denize çıkamaz, ücretten 3.000 ₺ kırdırır | −3.000 | +1 | Serkan'ın omzuna vurur: "Cumartesi sabah. Bir dakika geç kalırsan baban da duyar, ben de." | Rıza Reis'e yalan söyledim. Tekne cumartesi döndü. | K5 |
-| Yapımcıya susmayı sat | Yapımcı 10.000 ₺ öder; Rıza üç gün denize çıkamaz | +10.000 | −1 | Yapımcıyı taklit edip güler, sonra boş iskeleye bakar, gülmeyi bırakır. | Yapımcı on bin ödedi. Rıza Reis üç gün iskelede bekledi. | K6 |
+**Kim neyi biliyor** (YAPI-12; kovalamaca ve itiraftan sonra):
 
-- **Eski metinden kalkanlar:** "Ücretin tamamı geldi" (ücret Kim yaptı?'ya bağlı); "Serkan sana bir iyilik borçlu" ve "yapımcının defterine not" (tohum yok); koşullu varyantlar (her karara tek metin).
-- **Kısa sonuçlar (karar ekranı, kural 22a):** sete götür → "Tekne bugün döner. Rıza, oğlunun yaptığını herkesin önünde öğrenir." · her şeyi anlat → "Tekne yarın döner. Baba oğul küser." · Serkan'la anlaş → "Rıza'ya yalan söylersin. Tekne üç gün sonra döner; Rıza ücretten 3.000 ₺ kırar." · susmayı sat → "Yapımcı sana 10.000 ₺ öder. Tekne üç gün sette kalır."
-- Cengo satırları yan yana: üçü espri, yalnız bağı düşüren kararda Cengo susar; "doğru cevap" çıkmaz.
+| kişi | son sahneden sonra ne biliyor | nereden |
+|---|---|---|
+| Peri, Cengo | her şeyi: Serkan aldı, yedek anahtarla; cuma borcu; sete kiraladı; cumartesi geri getirecekti; babası bilmiyor | itiraf |
+| Serkan | Peri ile Cengo'nun her şeyi bildiğini; babasının henüz bilmediğini | itiraf |
+| Rıza Reis | hiçbir şey: teknesinin kayıp olduğunu, Kemal'den şüphelendiğini | giriş |
+| Çaycı | Peri'nin balığa düştüğünü; Serkan'ı yerde gördü, ne konuşulduğunu duymadı (ocağın başında) | kovalamaca |
+| Kemal | (Kemal yolunda) Serkan'ı gördüğünü kendi söyledi; Rıza'ya söylemedi | yüzleşme |
+| Tuba, yapımcı | tekneyi Karaköylü bir balıkçıdan kiraladıklarını; çalıntı olduğunu bilmiyorlar | — |
 
-- **Anı özeti** (17 Ekim 2026'da eklendi, kural 21d; diyalogda `## ani`): Rıza Reis'in kırk yıllık teknesi Nazlı, Karaköy iskelesinden kayboldu. Oğlu Serkan almıştı: yedek anahtar ondaydı, cuma borcu vardı. Tekneyi bir dizi setine kiralamış, cumartesi geri getirecekti.
+**Kararı kim soruyor** (YAPI-23): **Serkan**, rıhtımda, ıslak, levreklerin arasından kalkarken; hortumdan sonra. "Babama söyleyecek misiniz?" Ekranda: Peri (balıklı, ıslak), Serkan, Cengo. Seçim karesi: rıhtım (K12 ya da yeni kare — adım 8).
+
+| karar | Peri'nin seçenek cümlesi | sonuç sahnesi: eylem → sonuç → bedel | para sahnede | bağ | Cengo satırı (büroda) | anı defteri | ara kare |
+|---|---|---|---|---|---|---|---|
+| **sete_gotur** | "Babanı sete götüreceğim. Teknesini kendi gözüyle görsün." | Peri Rıza Reis'i Bebek'e, sete götürdü. Rıza çekimin ortasında tekneye çıktı, boyaya tırnağını geçirdi; çekim durdu. Tuba kiralayanı herkesin önünde tarif etti; Rıza oğlunun yaptığını kırk kişinin içinde öğrendi. Yapım Serkan'dan kira parasını geri istedi. Tekne o akşam iskeleye döndü, beyaz. Rıza ücreti iskelede, tek söz etmeden saydı. | Rıza ücreti öder; yapım kirayı Serkan'dan geri ister | +1 | **[gulen]** "Bütün çekimi bir figüranın yanında ayakta izledim, Peri. Dizinin en iyi bölümüydü." {yuz: peri.normal} | Rıza Reis teknesine sette kavuştu; oğlunun yaptığını herkesin önünde öğrendi. | K3 |
+| **her_seyi_anlat** | "Babana her şeyi ben anlatacağım. Bu akşam." | Peri Rıza Reis'e her şeyi anlattı: tekneyi, seti, oğlunu, cuma borcunu. Rıza kasketini çıkardı, taktı, yine çıkardı. Ertesi sabah Nazlı iskeledeydi. Baba oğul bir hafta konuşmadı; sonra Rıza borcun yarısını ödedi. Ücreti büroya getirdi, yanında bir kasa levrek. | Rıza ücreti öder; borcun yarısını Serkan'a verir | 0 | **[gulen]** "Levrek kasası buzdolabına sığmadı, Peri. Bir hafta balık yiyoruz. Maaşımdan düşme." {yuz: peri.normal} | Rıza Reis her şeyi benden duydu. Büro bir hafta balık koktu. | K4 |
+| **serkanla_anlas** | "Cumartesi sabah tekneyi getir. Babana bir şey söylemeyeceğim." | Peri Serkan'la anlaştı: çekim cuma biter, tekne cumartesi sabahı iskelede olur, boyasını yapım söker. Rıza Reis'e "gençler almış, Bebek'te bırakmışlar; cumartesi getiriyorlar" dedi. Rıza inanmadı, sormadı. Üç gün daha denize çıkamadı. Cumartesi teknesini iskelede buldu; ücreti ödedi, Peri'nin yüzüne bakmadı. | Rıza ücreti öder | +1 | **[kas]** "Serkan'a söyledim, Peri: cumartesi sabah. Bir dakika geç kalırsa babası da duyar, ben de." {yuz: peri.utanmis} | Rıza Reis'e yalan söyledim. Tekne cumartesi döndü. | K5 |
+| **susmayi_sat** | "Yapımcıyla konuşacağım. Susmamın bir bedeli var." | Peri sete döndü, yapımcıyla bir "danışmanlık sözleşmesi" imzaladı. Konusu: dizinin "lüks yatının" boyanmış bir balıkçı teknesi olduğunu kimseye söylememek. Yapımcı on bin ödedi, hem de hızlı. Nazlı çekim bitene kadar sette kaldı; Rıza Reis üç gün daha denize çıkamadı. Cumartesi teknesini iskelede, beyaz buldu; ücreti ödedi. | yapımcı Peri'ye 10.000 ₺ öder; Rıza ücreti öder | −1 | **[kas]** "Yapımcının yüzünü gördün mü, Peri? On dakika güldüm. Sonra iskeleye baktım. Boş." {yuz: peri.utanmis} | Yapımcı on bin ödedi. Rıza Reis üç gün iskelede bekledi. | K6 |
+
+- **Dürüst kararlar:** sete_gotur, her_seyi_anlat (YAPI-29). **Kirli:** susmayi_sat — Peri'nin parasızlığına çare (açılıştaki "dört bin iki yüz elli lira, bütün servetim"; YAPI-30).
+- **Eski metinden kalkanlar:** "ücretten 3.000 ₺ kırdırdı" (YAPI-32) ve bütün ÖNİZLEME satırları (YAPI-23: seçeneğin altında hiçbir şey yazmaz).
+- **Cengo satırları yan yana** (YAPI-40): iki espri, bir uyarı, bir buruk gülme; "doğru cevap" çıkmaz. Satırlar büroda, kendi ağzından (SATIR-36).
+- **Sızıntı notu:** karar metinleri yalnız itirafın söylediğini anar (Serkan, yedek anahtar, borç, set, cumartesi). Kiralayanın tarifi yalnız Tuba'nın ağzından ve yalnız "sete götür"de, sahnenin içinde.
+- **Anı özeti** (BILGI-7; `## ani`): Rıza Reis'in kırk yıllık teknesi Nazlı, Karaköy iskelesinden kayboldu. Oğlu Serkan almıştı: yedek anahtar ondaydı, cuma borcu vardı. Tekneyi bir dizi setine kiralamış, cumartesi geri getirecekti.
+- **Dosyanın tamamı** (RAF-65; `## hikaye`): eski metin korunur (6 paragraf); Kemal'in branda örtmesi ve Tuba'nın bilmediği zaten içinde.
 
 ## 13. Kapanış
 
-- **Sahne:** Büro, akşam. Kapı kilitlenmez; Cengo telle kilitler, teli Peri'ye verir. "Yarın gelin." "Maaş?" "Alacağınıza yazılır."
-- **Bağ düşükse (0 ve altı):** Cengo teli kilitte bırakır, Peri'ye uzatmaz. "Lazım olursa." Peri almaz; Cengo dönünce kilitten çekip alır. *(Sahne koridorda; masa yok.)*
-- **Bağ yüksekse (+1):** Cengo teli Peri'nin avucuna koyar, eli bir an kalır. Peri: "Ben kilit açmam." Cengo: "Biliyorum. Cebinizde dursun."
+**Sahne (her yolda):** Büro, aynı akşam; iskelenin ışıkları yanmış. Koridor: Peri anahtarı kilide sokar, olmaz. "Bu kapı beni hiç sevmedi." Cengo: "Kapı kimseyi sevmez. Kilit sever." Cengo teliyle kilitler (D1).
+
+- **Bağ düşükse (0 ve altı):** Cengo teli kilitte bırakır, Peri'ye uzatmaz: "Lazım olursa." Peri almaz; Cengo dönünce kilitten çekip kendi cebine koyar.
+- **Bağ yüksekse (+1 ve üstü):** Cengo teli Peri'nin avucuna koyar, eli bir an kalır. Peri: "Ben hırsız değilim. Kilit kurcalamam." Cengo: "Biliyorum. Cebinde dursun." Peri teli mantosunun cebine koyar.
+- **Son (her yolda):** Peri: "Yarın kaçta geliyorsunuz?" Cengo: "Ben pazartesileri geliyordum." Peri: "Yarın gelin." Cengo: "Maaş?" Peri: "Alacağınıza yazılır." Cengo: "Yazılsın." (şaka 2'nin sonu)
+
+*(Peri Cengo'ya "siz" der; Cengo Peri'ye hep "sen" der.)*
 
 ## 14. Kıyafet
 
-- **Peri:** temel set: kırmızı manto, krem saten bluz, siyah kalem etek, ince siyah kemer, kırmızı stiletto. (İlk vaka: oyuncu temel hâli tanır.)
-- **Cengo:** temel set.
-- **Felaket kıyafeti:** balıklı set (ıslak manto, saçında pul).
+- **Peri (temel set, istisna — KAR-22'ye karşı bilerek):** kırmızı manto (kruvaze, kuşaklı, geniş açık yaka), V yakalı krem saten bluz, siyah kalem etek, ince siyah kemer, kırmızı stiletto. İlk vaka: oyuncu temel hâli tanır. **V8 bu mantoyu birebir kullanıyor; manto değişmez.**
+- **Cengo (temel set):** kendi ceketi; tel göğüs cebinde, boncuklu bileklik. **V8'in finali bu cekete döner; değişmez.**
+- **Peri'nin felaket kıyafeti:** balıklı set (ıslak manto, saçında pul); hortumdan sonra ıslak manto.
 
-## 15. Mekânlar *(hepsi mevcut)*
+## 15. Mekânlar
 
-Büro (gündüz, pencere, akşam), koridor (akşam), iskele, çay ocağı, Bebek seti, set arkası, ara sokak, dükkânın önü/içi.
+| arka plan | yeni mi, tekrar mı |
+|---|---|
+| Büro gündüz (A6), mantosuz (A6b), akşam (A8) | mevcut |
+| Koridor, akşam (A5b) | mevcut |
+| Karaköy bağlaması / rıhtım (A9) | mevcut |
+| Çay ocağı (A10) | mevcut |
+| Bebek, dizi seti (A11) | mevcut |
+| Set arkası, yemek masası (A12) | mevcut |
+| Serkan'ın dükkânının önü (A13) | mevcut |
+| Ara sokak, çamaşır ipi | mevcut (K11) |
 
-## 16. Görsel listesi
+Hangi resmin yeniden üretileceği Oğuz Bey'in kararı (❓ 1). Yeniden üretilirse rıhtım V5'in vapur iskelesinden farklı açıda (SEZON-21).
 
-**Mevcut ve kalan:** 14 arka plan, 3 detay, 12+ ara kare, Rıza (3), Serkan, Tuba, çaycı, Peri manto (8 ifade), Peri balıklı (2), Cengo (5).
+## 16. Görsel listesi *(özet; tam liste adım 8'de)*
 
-**Yeni gerekenler:**
-| tür | ad | ne |
-|---|---|---|
-| figür | Kemal Reis | ters, elleri beyaz boyalı |
-| figür | Kemal Reis, öfkeli | yüzleşmede "gözümle gördüm!" |
-| Peri, manto | acı | sözlük eksiği |
-| Cengo | sinirli | sözlük eksiği |
-| Serkan | kaçamak / panik | yüzleşmede kaçmadan önce |
+| tür | ne |
+|---|---|
+| Peri, manto / mantosuz / balıklı | yalnız satırların istediği ifadeler (SATIR-35) |
+| Cengo, temel set | satırların istediği ifadeler |
+| Konuklar | Rıza (görünüş aynı), Serkan, Kemal, Tuba (aynı), Çaycı, set asistanı — üçünün görünüşü değişti (aşağıda) |
+| Ara kareler | kovalamaca 4 (K10, K11, K8, K12), hortum (K9), karar 4 (K3–K6), kapanış (K17, D1, K18, K7) |
+| Detaylar | D2 kilit, D3 boyanın altındaki ad, D4 kepengin üstündeki not |
+
+**Konukların görünüşü 🟢** (SEZON-19, SEZON-26). **Benzerlik aracı (`node kaynak/arac_benzerlik.js 1`) ilk denemede DURDU:** Kemal Rıza'ya (puan 9), Çaycı V7'deki Şükrü'ye (7), Serkan Cengo'ya (6) benziyordu. Kural gereği görünüş değiştirildi; **şimdi GEÇTİ** (6 aday, havuzdaki 50 karakter).
+
+- **Rıza Reis (70):** değişmez. İri, kare yüz, kır kısa saç, kır bıyık ve sakal, kasket, lacivert yelek; ellerinde ağ izleri.
+- **Serkan (32) — yeni 🟢:** ince, **uzun yüz**, **omuza dökülen dağınık siyah saç**, **ince bıyık** (sakal yok); hardal rengi, yıkanmaktan solmuş dükkân tişörtü, üstünde açık ceket. *Eski konuklardan ayıran:* uzun saç + ince bıyık (Cengo kısa kıvırcık kahve, sakallı; Ercan siyah ama geriye taranmış, bıyıksız).
+- **Kemal Reis (50) — yeni 🟢:** iri, **kemikli yüz**, **kızıl kısa kıvırcık saç, kızıl gür sakal**; **sarı balıkçı muşambası**, altında lastik önlük; elleri bileklerine kadar beyaz boya. *Ayıran:* kızıl saç-sakal + sarı muşamba (Rıza kır, kasketli, lacivert; Fikret siyah at kuyruğu; simitçi V5 kızıl ama genç ve ince).
+- **Tuba (42):** değişmez. Orta boy, oval yüz, koyu kahve topuz, lacivert ceket; elinde üç telefon.
+- **Çaycı (63) — yeni 🟢:** **ufak, kısa boylu**, yuvarlak yüz; **omuza inen dalgalı kır saç**, üstünde **lacivert örgü bere**; mavi gömlek, kolları sıvalı; elinde çay tepsisi. *Ayıran:* uzun dalgalı kır saç + bere (Şükrü kel, papyonlu; Kadir V5 tombul, siyah saçlı, bıyıklı; Yusuf kasketli, gözlüklü, kambur).
+- **Set asistanı (24) — benzerlik listesine eklendi 🟢:** ufak tefek, yuvarlak yüz, **kızıl küt saç**, iri siyah çerçeveli gözlük, boynunda kulaklık; siyah tişört. *Ayıran:* kızıl küt + gözlük + kulaklık (Pınar mor at kuyruğu; Dilek siyah kâküllü).
+
+**Kişiler (künye — ARAYUZ-31, BILGI-8):** bugünkü kartlar korunur (`yeni/kisiler.json`: riza, cayci, kemal, tuba, serkan). Görünüş değişince yalnız portre değişir, kart metni aynı. Denetim veri adımında: `node arac_kunye_denetim.js yeni`.
+
+| kişi | ne zaman çıkar | kart metni | bilgi artınca |
+|---|---|---|---|
+| Rıza Reis | giriş | Karaköylü yaşlı balıkçı. Kırk yıllık teknesi Nazlı (adı rahmetli karısının) iskeleden kayboldu. Oğlu Serkan'ın duymasını istemiyor. | `set_teknesi` → (bugünkü katman) |
+| Çaycı | bebek_yonu | İskelenin çay ocağını işletir; gece de oradadır. Salı gecesi Nazlı'nın kuzeye gittiğini gördü. | — |
+| Kemal Reis | kemal_boya | Rıza Reis'in yan bağlamadaki komşusu; aralarında kavga var. Elleri ve teknesi taze beyaz boyalı. | `set_boyadi` → Kendi teknesini boyamış; Nazlı'nın beyazı başka fırçadan. |
+| Tuba | tuba_ters | Dizinin set sorumlusu. Elinde üç telefon; hep çekimde, soru sevmez. | `kiralayan_balikci` → Tekneyi Karaköylü bir balıkçıdan nakit kiralamış; adını sormamış. |
+| Serkan | serkan_borc | Rıza Reis'in oğlu. Karaköy'de kapalı bir balık-ekmek dükkânı var; cumaya yüz bine yakın borcu. | — |
 
 ## 17. Fiyat tablosu
 
 | tutar | ne | dayanak |
 |---|---|---|
-| 35.000 ₺ | vaka ücreti | İstanbul'da 2 kişilik haftalık takip ≈ 75.000 ₺ (Milliyet, 2026); net asgari ücret 28.075 ₺ |
-| 35.000 ₺/gün, 3 gün = 105.000 ₺ | sete tekne kirası | **tahmin** (kaynak bulunamadı); yat kiralama bunun birkaç katı |
-| ~100.000 ₺ | Serkan'ın borcu | **tahmin:** birkaç aylık dükkân kirası + veresiye; kira geliriyle (105.000 ₺) kapanır |
-| 10.000 ₺ | yapımcının sus payı | hikâye içi; bir yapım için küçük; kural 26 (ücretin altında) |
-| 3.000 ₺ | Rıza'nın indirimi | hikâye içi |
-| 5.000 / 15.000 ₺ | Kim yaptı? kesintisi (zayıf / yanlış) | ücretin içinden |
-| ~5.000 ₺ | bir kasa levrek (10 kg) | markette 530–700 ₺/kg (Ağustos 2026), halde daha ucuz |
-| ~50.000 ₺ | Rıza'nın ödediği borcun yarısı | Serkan'ın borcunun yarısı; tutar metinde söylenmez, "yarısı" denir |
+| 35.000 ₺ | vaka ücreti (Rıza öder; kesinti yok) | İstanbul'da 2 kişilik haftalık takip ≈ 75.000 ₺ (Milliyet, 2026); net asgari ücret 28.075 ₺ |
+| 35.000 ₺/gün, 3 gün | sete tekne kirası (metinde "günü otuz beş bin") | tahmin; yat kiralama bunun birkaç katı |
+| ~100.000 ₺ | Serkan'ın borcu ("yüz bine yakın") | tahmin: birkaç aylık dükkân kirası + veresiye; üç günlük kira (105.000 ₺) kapatır |
+| 10.000 ₺ | yapımcının ödediği sus payı | hikâye içi; bir yapım için küçük, ücretin altında |
+| — | bir kasa levrek | metinde tutar yok |
+| — | borcun yarısı | metinde tutar yok, "yarısı" denir |
+| 4.250 ₺ | Peri'nin serveti (açılış) | açılışta; V1'de anılmaz |
 
-*Fiyatlar 8 Ekim 2026'da internetten kontrol edildi.*
+**Kalkan:** 3.000 ₺ indirim; 5.000 / 15.000 ₺ kesinti (YAPI-32). *Fiyatlar 8 Ekim 2026'da kontrol edildi.*
 
 ## 18. Kanon
 
 - **Sezon kanonuna ekleme:** yok.
-- **Vaka kanonu:** Kemal Reis (öğleden sonra boyadı, gece branda örterken Serkan'ı gördü, sustu), Tuba, dizi seti, Serkan'ın borcu.
-- **Kalkanlar:** 5 tohum; ay sonu gideri; birikmiş kira (90.000 ₺).
+- **Vaka kanonu:** değişmez (Kemal öğleden sonra boyadı, gece branda örterken Serkan'ı gördü, sustu; Tuba; dizi seti; Serkan'ın borcu).
+- **Yeni ve küçük 🟡:** Rıza ile Serkan aynı evde, Tophane'de oturuyor (harita kontrolü için; "Evde kim var? Serkan." sözünü sağlamlaştırır). Serkan tekneyi teslim edip sabah otobüsle döndü.
+- **Değişmeyecekler (sonraki vakalar bağlı):** kırmızı manto ve Cengo'nun ceketi (V8), çaycının hortumu (V8), Cengo'nun teli kapanışta (açılışın "Peri'nin anahtarı, Cengo'nun teli" ekseni).
 
-## 19. Kontrol *(8 Ekim 2026, ikinci geçiş: 11 sorun bulundu, hepsi düzeltildi)*
+## 19. Kontrol
 
-- [x] Giriş kurallarına uyuyor (Kemal anılıyor; suçlu ele verilmiyor; ücret sonda)
-- [x] 3 şüpheli; Kemal ve Tuba'nın izi ve aklanması var (Tuba 3. ipucunda şüpheli, 4.'de aklanır)
-- [x] Suçluyu kanıtlayan en az 2 yol var (3 yol; her dörtlü seçimde en az biri)
-- [x] Defter cümleleri suçluyu söylemiyor
-- [x] "Aha!" anı var; yanılgıya düşen tek hakla çözer (1 → 3)
-- [x] Zaman çizelgesi tutarlı (çaycı Bebek'i arkadaşından duyar; Kemal gece branda örter)
-- [x] İpucu adları sızdırmıyor
-- [x] Her tutar fiyat tablosunda
-- [x] En az bir dürüst karar var; kirli karar farkı küçük (10.000 ₺)
-- [x] Kararlarda tohum ve "ücretin tamamı" yok
-- [x] Vaka kanonu eklemeleri onaylandı (balıkçı arkadaş, Kemal alacaklı, branda, Tuba'nın tavrı)
-- [x] Kural kitabıyla çelişen bir şey yok
+- [x] Giriş kurallarına uyuyor: büro, Kemal sebebiyle anılıyor, suçlu ele verilmiyor, ücret hikâyede (YAPI-6, TON-10; uzunluk diyalogda ölçülür, en az 15 satır)
+- [x] 3 şüpheli; Kemal ve Tuba'nın izi ve aklanması var (YAPI-4, YAPI-7)
+- [x] Suçluyu kanıtlayan en az 2 yol var (3; her 4'lü seçimde biri; 3 hakla C) (YAPI-5, YAPI-8)
+- [x] Hiçbir ipucu suçluyu tek başına göstermiyor: Tuba adı vermez, Serkan sakin; İskele "evde kim var"a götürür ama borç ya da kiralayan olmadan yetmez (BILGI-4)
+- [x] Defter cümleleri suçluyu söylemiyor (BILGI-6)
+- [x] "Aha!" anı var (boyayı set yaptı) (YAPI-9)
+- [x] Zaman çizelgesinde çelişki yok (YAPI-10)
+- [x] Kişi tablosu dolu, A ve C geçti (YAPI-11)
+- [x] "Kim neyi biliyor" listesi yazıldı; kararlar, Cengo satırları ve kapanış ona uyuyor (YAPI-12)
+- [x] Her tutar fiyat tablosunda (YAPI-34)
+- [x] En az bir dürüst karar var (iki) (YAPI-29)
+- [x] Kararı sahnedeki biri soruyor (Serkan); her kararın seçenek cümlesi ve sahne sonucu var (YAPI-23, YAPI-24)
+- [x] Her doğru kanıt için Cengo satırı var (3), yalnız kendi bilgisini söylüyor (YAPI-25)
+- [x] Yüzleşmelerin her biri 4–9 replik, kaçış somut sebebe bağlı (babası duyacak) (YAPI-16, YAPI-17)
+- [x] Ücret kesintisi yok, `## ucret` kalkıyor (YAPI-32)
+- [x] Sigara yok (SINIR-13)
+- [x] Anı özeti yazıldı (BILGI-7)
+- [x] Yeni kanon yok (yalnız küçük 🟡: aynı ev)
+- [x] Künye kartları yazıldı (denetim veri adımında) (BILGI-8)
+- [x] Konuklar eski bütün konuklardan ayrışıyor — benzerlik aracı GEÇTİ (SEZON-19, SEZON-26); görünüşler 🟢 onay bekliyor
+- [x] Önceki vakalardan ayrışma yazıldı (§0)
+- [ ] Replikler anlaşılır ve kutuya sığıyor, ortalama ≥45 harf (TON-9; diyalog adımında ölçülür — eski V1'de 36'ydı, replikler açılacak)
+- [x] `sablon/kurallar/KURALLAR.md` ile çelişen bir şey yok (temel set istisnası bilerek; YAPI-5'in V1 5/4'ü)
 
----
+## Ortağa sorular *(Onay 1 — Oğuz Bey)*
 
-## Formu doldururken şablonda çıkan eksikler
-
-Bunlar şablonu değiştirir; onayın gerekiyor.
-
-1. ✓ *Şablona işlendi.* **Yanlış kişi sahnesi iki tane.** Şablon "3 yüzleşme sahnesi" diyor ama iki yanlış şüpheli var: doğru, zayıf, yanlış-1, yanlış-2 = **4 sahne.**
-2. ✓ *Şablona işlendi.* **Yüzleşme yeri.** Yüzleşme, kovalamacanın başladığı yerde olmalı (yoksa kovalamaca görselleri tutmaz). Şablona kural olarak girsin.
-3. ✓ *Şablona işlendi.* **Karar kapıları gereksiz.** Yüzleşmeden sonra gerçek hep ortada; dört karar her zaman açık. Şablona: "kararlarda kapı yok".
-4. ✓ *Şablona işlendi.* **Ücret ile karar parası ayrı.** Ücret Kim yaptı?'nın sonucuna göre (35 / 30 / 20 bin), kararlar üstüne ekler ya da düşer. Şablona yazılsın.
-5. ✓ *Şablona işlendi.* **Bağ eşiği.** Kapanıştaki iki hâl için sınır: bağ **+1 ve üstü yüksek**, altı düşük.
-6. ✓ *Şablona işlendi.* **Açılış.** Şablon yalnız vakaları anlatıyor; sezon başındaki açılış (haciz) için bir satır gerekiyor: "Açılış vaka değildir, formun dışındadır."
-7. ✓ *Şablona işlendi.* **İlk vakanın kıyafeti.** "Her vakada yeni kıyafet" kuralına istisna: Vaka 1 temel seti tanıtır.
+1. ❓ **Resimler:** Serkan, Kemal ve Çaycı'nın görünüşü değişti (benzerlik kuralı). Bu üçünün resimleri zaten yeniden üretilecek. V2'deki gibi **bütün V1 resimleri** sıfırdan mı üretilsin, yoksa yalnız uymayanlar mı (kovalamaca kareleri, değişen konuklar)?
+2. **Yüzleşmenin tetikleyicisi:** her yolda Peri "Rıza Reis'i arıyorum, oğlunu kendisi dinlesin" der, Serkan "Arama!" deyip kaçar. Uygun mu?
+3. **Kararı Serkan soruyor:** "Babama söyleyecek misiniz?" Dört seçenek cümlesi (§12) uygun mu?
+4. **Konuk görünüşleri** (§16: Serkan, Kemal, Çaycı, set asistanı) uygun mu?
+5. **Tekrar eden şaka 1'in doruğu:** kovalamacada teyze çarşaftaki Peri'ye "Sen o yarışmadaki değil misin?" der, Peri "Hangisi?" diye cevap verir. Uygun mu?
+6. **Büroya gelen hayvan (SEZON-7):** bu vakada görünsün mü? Öneri: hayır (ilk vaka, büro yeni açılıyor).
