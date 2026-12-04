@@ -8,6 +8,11 @@
 
 ---
 
+> ## 🚤 ORTAKTAN NOT — VAKA 1'İN KAPSAMI (4 Aralık 2026, Oğuz Bey'in kararı)
+> **Barbaros için:** Yeni oyunda Vaka 1'in önünde bir **giriş (tanıtım / açılış)** kısmı var, sonra normal oyun gelir.
+> - **Giriş:** senaryosu ve resimleri **şimdilik olduğu gibi kalır**, elden geçirilmez.
+> - **Vaka 1** denince yalnız **"Kayıp tekne"** bölümü anlaşılır; Vaka 1 işleri (kapı, diyalog, resim, yeni kurallara geçiş) yalnız onu kapsar.
+
 > ## 🖼️ ORTAKTAN NOT — VAKA 2 RESİMLERİ BAŞTAN ÜRETİLİYOR (3 Aralık 2026 akşam, Oğuz Bey'in bilgisayarı)
 > **Barbaros için — karar değişti:** Oğuz Bey'in kararıyla V2'nin **bütün resimleri V6–V8 kurallarıyla sıfırdan** üretilir (V4/V5 gibi);
 > 19 Kasım'daki "V1–V3'te yalnız uymayan resim yenilenir, eskisinden farklı görünmesin" kuralı **V2 için kalktı**. Eski tablo
