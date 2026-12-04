@@ -15,7 +15,8 @@
 > - **4 Aralık sabah — V1 yeniden yapım başladı** (Oğuz Bey: hikâye korunur, senaryo ve yapı V6–V8 kurallarıyla). Adım 1 bitti:
 >   yeni form `sablon/vakalar/vaka1_form.md` (eskisi `arsiv/sablon/vakalar/vaka1_form_eski.md`), süre `vaka1_baslangic.md`, hatırlatma
 >   `vaka1_hatirlatma.md`. Benzerlik DURDU → Serkan, Kemal, Çaycı yeni görünüş (`adaylar.tsv`; set asistanı eklendi) → GEÇTİ.
->   **Onay 1 VERİLDİ (09.01, hepsi ✅; hayvan yok; resim kararı hikâye donunca).** Sırada adım 3: diyalog. Eski `vaka1_etiket.patch` / `vaka1_kapi_*` yeni diyalogla geçersizleşir.
+>   **Onay 1 VERİLDİ (09.01, hepsi ✅; hayvan yok; resim kararı hikâye donunca).** **Adım 3–4 BİTTİ (09.11):** `vaka1_diyalog.md` yeniden yazıldı, veriye yazıldı (9 sahne, 5 ipucu, 4 karar, 195 satır; ücret eşit 35.000, kesinti yok); doğrulayıcı PASS, 8/8 test. Söz değişti → commit için Oğuz Bey'in `[söz onaylı]` izni gerekir. Sırada adım 5: görselsiz tur + taramalar, sonra Onay 2.
+>   **Ücret bütün vakalarda 50.000 ₺ (09.20, Oğuz Bey'in kararı; YAPI-32'ye yazıldı):** V1 (35.000) ve V3–V6 (40.000) diyalog, form §17 ve veri (`kim_yapti.ucret`, `giris` özeti) 50.000'e çekildi. Doğrulayıcı PASS (K22 temiz), derleme tamam, 8/8 test. V3–V6'da söz değişti (yalnız ücret sözü) → commit `[söz onaylı]` ister. Eski `vaka1_etiket.patch` / `vaka1_kapi_*` yeni diyalogla geçersizleşir.
 
 > ## 🖼️ ORTAKTAN NOT — VAKA 2 RESİMLERİ BAŞTAN ÜRETİLİYOR (3 Aralık 2026 akşam, Oğuz Bey'in bilgisayarı)
 > **Barbaros için — karar değişti:** Oğuz Bey'in kararıyla V2'nin **bütün resimleri V6–V8 kurallarıyla sıfırdan** üretilir (V4/V5 gibi);

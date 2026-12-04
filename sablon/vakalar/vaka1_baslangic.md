@@ -20,4 +20,4 @@ Saat yalnız Oğuz Bey'in sözüyle durur/başlar. Saat kabukta düz `date` ile 
 |---|---|---|---|---|---|
 | 1 Form | 4 Ara ~08.30 | 4 Ara 08.58 | — | ~28 dk | hikâye korunur (Oğuz Bey); benzerlik aracı DURDU → Serkan, Kemal, Çaycı yeni görünüş → GEÇTİ |
 | 2 Onay 1 | 4 Ara 08.58 | 4 Ara 09.01 | ~3 dk | — | 6 soru, hepsi ✅; resim kararı hikâye donunca (adım 8) |
-| 3 Diyalog | | | | | |
+| 3 Diyalog + 4 Veri | 4 Ara 09.01 | 4 Ara 09.11 | — | ~10 dk | 195 satır; doğrulayıcı PASS, 8/8 test; ücret eşit, kesinti yok |

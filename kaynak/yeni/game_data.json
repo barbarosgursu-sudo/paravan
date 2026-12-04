@@ -598,234 +598,800 @@
       "giris": [
         {
           "kosul": "varsayilan",
-          "metin": "Kapıda yetmişlerinde bir balıkçı: Rıza Reis. Kırk yıllık teknesi Nazlı dün gece iskeleden kaybolmuş; yan bağlamadaki Kemal'den şüpheleniyor. Zinciri kendisi kilitler, anahtarı boynunda; yedekleri evde dururmuş, yıllar önce kaybolmuş. Ücret otuz beş bin, tekne dönünce. Giderken bir şey rica ediyor: oğlu Serkan'a söylenmesin, üzülür.",
+          "metin": "Kapıda yetmişlerinde bir balıkçı: Rıza Reis. Kırk yıllık teknesi Nazlı dün gece iskeleden kaybolmuş; yan bağlamadaki Kemal'den şüpheleniyor. Zinciri kendisi kilitler, anahtarı boynunda; yedekleri evde dururmuş, yıllar önce kaybolmuş. Ücret elli bin, tekne dönünce. Giderken bir şey rica ediyor: oğlu Serkan'a söylenmesin, üzülür.",
           "acilan": ["tekne_kayip", "zincir_kilitli", "yedek_kayip"]
         }
       ],
       "sahneler": {
         "giris": {
           "arka": "A6",
-          "figurler": ["peri", "cengo", "riza"],
+          "set": "manto",
+          "figurler": ["peri", "cengo"],
           "satirlar": [
             {
               "k": "not",
-              "m": "Kapıda yetmişlerinde bir adam. Kasket, lacivert yelek, ellerinde ağ izleri. Bugün çarşamba."
+              "m": "Kapıda yetmişlerinde bir adam: kasketli, lacivert yelekli, kır bıyıklı; ellerinde ağ izleri. Bugün çarşamba, öğlen.",
+              "gir": "riza",
+              "gi": "normal",
+              "ekran": "riza"
             },
-            {"k": "peri", "i": "normal", "m": "Ev sahibi değilsiniz."},
-            {"k": "riza", "i": "normal", "m": "Değilim. Dedektif burası mı? Camda öyle yazıyor."},
-            {"k": "cengo", "i": "kas", "m": "Camda yazıyor muymuş? Üç aydır geliyorum, hiç bakmadım."},
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Ev sahibi değilsiniz. Ev sahibi olsaydınız kapıyı çalmaz, tekmelerdiniz.",
+              "kime": "riza",
+              "ekran": "peri+riza",
+              "yuz": "riza.normal"
+            },
+            {
+              "k": "riza",
+              "i": "normal",
+              "m": "Ev sahibi değilim, kızım. Dedektif burası mı? Kapının camında öyle yazıyor.",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Camda bir şey mi yazıyor? Yedi yıldır bu şirketin bordrosundayım, camı ilk kez görüyorum.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
+            },
             {
               "k": "not",
-              "m": "Peri mantosunu çıkarıp askıya asıyor. Rıza Reis gözünü kaçırıyor.",
+              "m": "Peri mantosunu çıkarıp askıya asıyor; altında krem saten bir bluz, dar siyah bir etek. Rıza Reis gözünü pencereye kaçırıyor.",
               "set": "mantosuz",
               "kare": "K15",
               "arka": "A6b"
             },
-            {"k": "riza", "i": "normal", "m": "Kızım, sen o yarışmadaki değil misin?", "kime": "peri"},
-            {"k": "cengo", "i": "gulen", "m": "Yarışmayı hatırlayan son seyirci de bulundu.", "kime": "peri"},
-            {"k": "peri", "i": "kas", "m": "Buyurun, oturun. Ne oldu?", "gir": "riza"},
-            {"k": "riza", "i": "dertli", "m": "Teknemi aldılar. Kırk yıllık teknemi. Nazlı'yı."},
-            {"k": "cengo", "i": "kas", "m": "Nazlı kim?"},
-            {"k": "riza", "m": "Tekne. Rahmetli hanımın adı."},
-            {"k": "peri", "i": "normal", "m": "Ne zaman?"},
             {
               "k": "riza",
-              "m": "Dün gece. Sabah iskeleye indim, yok. Karakola gittim, tutanak tuttular, \"bakarız\" dediler."
+              "i": "normal",
+              "m": "Kızım, sen o yarışmadaki değil misin? Seni televizyonda görmüştüm.",
+              "gir": "riza",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.kas"
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Güzellik yarışmasındaki. Kraliçe seçilmiştim, Türkiye'nin en güzeli.",
+              "kime": "riza",
+              "ekran": "peri+riza",
+              "yuz": "riza.normal"
+            },
+            {
+              "k": "riza",
+              "i": "normal",
+              "m": "Ben yemek yarışması sandım. Neyse, ikisi de güzel yarışma.",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.kas"
+            },
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "Yarışmayı hatırlayan son seyirci de bulundu, Peri. Yanlış yarışma olsa da.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.sinirli"
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Buyurun, oturun. Adınız ne, derdiniz ne? Baştan anlatın.",
+              "kime": "riza",
+              "ekran": "peri+riza",
+              "yuz": "riza.normal"
+            },
+            {
+              "k": "riza",
+              "i": "normal",
+              "m": "Adım Rıza. Karaköy iskelesinde balıkçıyım; herkes Rıza Reis der.",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.kas"
+            },
+            {
+              "k": "riza",
+              "i": "dertli",
+              "m": "Teknemi aldılar. Kırk yıllık teknemi. Nazlı'yı.",
+              "ekran": "peri+riza",
+              "yuz": "peri.kas"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Nazlı kim, reis? Kızın mı?",
+              "kime": "riza",
+              "ekran": "cengo+riza",
+              "yuz": "riza.dertli"
+            },
+            {
+              "k": "riza",
+              "i": "dertli",
+              "m": "Tekne. Adını rahmetli hanımın adından koydum. Kırk yıldır onunla denize çıkarım.",
+              "kime": "cengo",
+              "ekran": "cengo+riza",
+              "yuz": "cengo.kas"
+            },
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Ne zaman kayboldu, Rıza Reis? Nasıl fark ettiniz?",
+              "kime": "riza",
+              "ekran": "peri+riza",
+              "yuz": "riza.dertli"
+            },
+            {
+              "k": "riza",
+              "i": "normal",
+              "m": "Dün akşam her zamanki gibi zinciri kilitledim, eve gittim. Bu sabah iskeleye indim; yeri boş.",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "riza",
+              "i": "dertli",
+              "m": "Karakola gittim. Tutanak tuttular, \"bakarız\" dediler. Onlar bakana kadar balık mevsimi geçer.",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Teknenin ve zincirin anahtarları kimde duruyor?",
+              "kime": "riza",
+              "ekran": "peri+riza",
+              "yuz": "riza.dertli"
+            },
+            {
+              "k": "riza",
+              "i": "normal",
+              "m": "İkisi de burada, boynumda, bir ipte. Kırk yıldır çıkarmadım.",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "riza",
+              "i": "normal",
+              "m": "Yedekleri evde, bir çekmecede dururdu. Yıllar önce kayboldular, bir daha da aramadım.",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Kimden şüpheleniyorsun, reis? Aklında bir ad var, yüzünden belli.",
+              "kime": "riza",
+              "ekran": "cengo+riza",
+              "yuz": "riza.normal"
             },
             {
               "k": "riza",
               "i": "ofkeli",
-              "m": "Kemal'dir. Yanımda bağlar. Yirmi yıldır yerime göz diker; geçen hafta yakama yapıştı."
+              "m": "Kemal'den. Teknesi yan bağlamada durur. Yirmi yıldır benim bağlama yerime göz diker.",
+              "kime": "cengo",
+              "ekran": "cengo+riza",
+              "yuz": "cengo.kas"
             },
-            {"k": "cengo", "i": "kas", "m": "Kemal'in teknesi yerinde mi?"},
-            {"k": "riza", "m": "Yerinde. Akıllı adam."},
+            {
+              "k": "riza",
+              "i": "ofkeli",
+              "m": "Geçen hafta iskelede yer yüzünden kavga ettik. Herkesin önünde yakama yapıştı.",
+              "ekran": "cengo+riza",
+              "yuz": "cengo.kas"
+            },
+            {
+              "k": "riza",
+              "i": "ofkeli",
+              "m": "Tekne yoksa yer boşalır. Yer boşalırsa Kemal'e kalır. Hesap bu kadar basit.",
+              "ekran": "cengo+riza",
+              "yuz": "cengo.kas"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Kemal'in teknesi yerinde mi peki?",
+              "kime": "riza",
+              "ekran": "cengo+riza",
+              "yuz": "riza.ofkeli"
+            },
             {
               "k": "riza",
               "i": "normal",
-              "m": "Zinciri her akşam kendim kilitlerim. Anahtarı boynumda. Yedekleri evde dururdu; yıllar önce kayboldu."
+              "m": "Yerinde. Kemal akıllı adamdır; kendi teknesine dokunmaz, başkasınınkine dokunur.",
+              "kime": "cengo",
+              "ekran": "cengo+riza",
+              "yuz": "cengo.kas"
             },
-            {"k": "riza", "i": "dertli", "m": "Bir hafta denize çıkmazsam batarım."},
-            {"k": "peri", "i": "normal", "m": "Otuz beş bin."},
-            {"k": "riza", "i": "dertli", "m": "(yutkunarak) …Tekne dönünce."},
-            {"k": "cengo", "i": "gulen", "m": "(Rıza Reis'e, alçak sesle) Merak etme reis, ben bedavaya çalışıyorum."},
-            {"k": "peri", "i": "kas", "m": "Anlaştık. Önce iskele."},
-            {"k": "not", "m": "Rıza Reis kapıdan çıkarken duruyor."},
-            {"k": "riza", "i": "normal", "m": "Bir de… oğlum Serkan'a söylemeyin. Üzülür.", "cik": true}
+            {
+              "k": "riza",
+              "i": "dertli",
+              "m": "Bir hafta denize çıkamazsam batarım, kızım. Teknem yoksa ekmeğim de yok.",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Ücretimiz elli bin lira, Rıza Reis. İş bitince ödersiniz.",
+              "kime": "riza",
+              "ekran": "peri+riza",
+              "yuz": "riza.dertli"
+            },
+            {
+              "k": "riza",
+              "i": "dertli",
+              "m": "Elli bin mi? … Tekne dönünce öderim, kızım.",
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "Merak etme, reis. Ben burada bedavaya çalışıyorum; bir sen değilsin.",
+              "kime": "riza",
+              "ekran": "cengo+riza",
+              "yuz": "riza.dertli"
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Anlaştık. İşe teknenin bağlı olduğu yerden, iskeleden başlarız.",
+              "kime": "riza",
+              "ekran": "peri+riza",
+              "yuz": "riza.dertli"
+            },
+            {
+              "k": "not",
+              "m": "Rıza Reis kapıdan çıkarken duruyor, kasketini elinde çeviriyor.",
+              "gir": "riza",
+              "gi": "dertli",
+              "ekran": "riza"
+            },
+            {
+              "k": "riza",
+              "i": "dertli",
+              "m": "Bir de… oğlum Serkan'a söylemeyin. Dükkânı batmak üzere, derdi başından aşkın. Üzülür.",
+              "cik": true,
+              "kime": "peri",
+              "ekran": "peri+riza",
+              "yuz": "peri.normal"
+            }
           ]
         },
         "konusma": {
           "arka": "A6b",
+          "set": "mantosuz",
           "figurler": ["peri", "cengo"],
           "satirlar": [
-            {"k": "cengo", "i": "gulen", "m": "İlk müşteri."},
-            {"k": "peri", "i": "kas", "m": "Parası tekne dönünce."},
-            {"k": "cengo", "i": "gulen", "m": "Tekne dönerse para döner. Basit iş."},
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "İlk müşterimiz, Peri. Parası da tekne dönünce gelecek.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Tekne dönmezse para da dönmez. Bu işi hemen çözmemiz lazım.",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.gulen"
+            },
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "Tekne dönerse para döner. Basit iş. Ben basit işleri severim.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.kas"
+            },
             {
               "k": "peri",
               "i": "normal",
-              "m": "Plan şu. İskeleye gideriz, kayıt tutarız, liman başkanlığına yazılı başvuru yaparız.",
-              "arka": "A7"
+              "m": "Plan şu: iskeleye gideriz, tutanağı okuruz, liman başkanlığına yazılı başvuru yaparız.",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.gulen"
             },
             {
               "k": "cengo",
               "i": "normal",
-              "m": "Başvurunun cevabı gelene kadar Reis batar. İskeledeki çaycıya sorarız. Çaycı gece de oradadır."
+              "m": "Başvurunun cevabı gelene kadar reis batar. İskelenin çaycısına soralım; çay ocağı gece de açıktır.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
             },
-            {"k": "peri", "i": "kas", "m": "Çaycıyı tanıyor musunuz?"},
-            {"k": "cengo", "i": "normal", "m": "Bana üç bardak borcu var."},
-            {"k": "peri", "m": "Siz herkese mi borçlusunuz, herkes size mi?"},
-            {"k": "cengo", "i": "gulen", "m": "Bana borçlu olanlar konuşur. Benim borçlu olduklarımdan ben saklanırım."},
-            {"k": "peri", "i": "normal", "m": "İskele. Çaycınız. Bir de şu Kemal."},
-            {"k": "cengo", "i": "kas", "m": "Benim değil o çaycı. Bana borçlu, o kadar."}
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Siz o çaycıyı tanıyor musunuz?",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.normal"
+            },
+            {
+              "k": "cengo",
+              "i": "normal",
+              "m": "Tanırım. Bana üç bardak çay borcu var, bir türlü ödemedi.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.kas"
+            },
+            {
+              "k": "peri",
+              "i": "sinirli",
+              "m": "Siz herkese mi borçlusunuz, yoksa herkes size mi borçlu?",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.normal"
+            },
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "Bana borçlu olanlar konuşur. Benim borçlu olduklarımdan ben saklanırım.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.sinirli"
+            },
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "O zaman sırayla: sizin çaycınız, iskele, bir de şu Kemal Reis.",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.gulen"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "\"Benim\" çaycım değil, Peri. Bana borçlu, o kadar. Aradaki fark önemli.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
+            }
           ]
         },
         "yuzlesme_dogru": {
           "arka": "A13",
-          "figurler": ["peri", "cengo", "serkan"],
-          "satirlar": [
-            {"k": "not", "m": "Serkan'ın dükkânının önü. Serkan kepengin önünde.", "gir": "serkan"},
-            {"k": "peri", "i": "normal", "m": "Nazlı'yı siz aldınız, Serkan Bey. Nasıl aldığınızı da biliyorum."},
-            {"k": "serkan", "i": "normal", "m": "Ne diyorsunuz siz?"},
-            {"k": "peri", "i": "kas", "m": "İki şey diyorum. İkisini de biliyorsunuz."},
-            {"k": "cengo", "i": "kas", "m": "Baban da bilecek."},
-            {"k": "serkan", "i": "panik", "m": "Babam mı?"},
-            {"k": "not", "m": "Serkan bir babasının iskelesine bakıyor, bir yola. Sonra koşuyor.", "cik": true}
-          ]
-        },
-        "yuzlesme_zayif": {
-          "arka": "A13",
-          "figurler": ["peri", "cengo", "serkan"],
-          "satirlar": [
-            {"k": "not", "m": "Serkan'ın dükkânının önü. Serkan kepengin önünde.", "gir": "serkan"},
-            {"k": "peri", "i": "normal", "m": "Tekneyi siz aldınız."},
-            {"k": "serkan", "i": "normal", "m": "Ne kanıtınız var?"},
-            {"k": "peri", "i": "utanmis", "m": "…Bir his."},
-            {"k": "serkan", "i": "normal", "m": "His mi? Gidin işinize.", "peri": "aci"},
-            {"k": "serkan", "i": "panik", "m": "(Cengo bir adım yaklaşınca) Yaklaşmayın!"},
-            {"k": "not", "m": "Serkan paniğe kapılıp koşuyor.", "cik": true}
-          ]
-        },
-        "yuzlesme_kemal": {
-          "arka": "A13",
-          "figurler": ["peri", "cengo", "serkan"],
-          "satirlar": [
-            {
-              "k": "not",
-              "m": "Serkan'ın dükkânının önü. Kemal Reis, Serkan'dan alacağını istemeye gelmiş.",
-              "mekan": true
-            },
-            {"k": "peri", "i": "kas", "m": "Kemal Reis. Nazlı'yı siz aldınız.", "gir": "kemal", "gi": "sokak"},
-            {"k": "kemal", "i": "sokak", "m": "Ben mi? Ben buraya alacağımı almaya geldim!"},
-            {"k": "kemal", "m": "Dümende Rıza'nın oğlu vardı. Gözümle gördüm!"},
-            {"k": "cengo", "i": "kas", "m": "Gördün de sustun mu?"},
-            {"k": "kemal", "m": "Rıza'ya mı söyleyecektim? Yakama yapışan adama?"},
-            {"k": "not", "m": "Herkes kepengin önündeki Serkan'a dönüyor.", "gir": "serkan"},
-            {"k": "serkan", "i": "panik", "m": "Ben… bir şey yapmadım!"},
-            {"k": "not", "m": "Serkan koşuyor.", "cik": true}
-          ]
-        },
-        "yuzlesme_tuba": {
-          "arka": "A13",
-          "figurler": ["peri", "cengo", "serkan"],
-          "satirlar": [
-            {
-              "k": "not",
-              "m": "Serkan'ın dükkânının önü. Peri, Serkan'ın gözü önünde Tuba'yı arıyor; hoparlörü açıyor. Serkan kepengin önünde, ensesini kaşıyarak dinliyor.",
-              "gir": "serkan",
-              "peri": "telefon"
-            },
-            {"k": "peri", "i": "telefon", "m": "Tuba Hanım, tekneyi siz çaldınız."},
-            {"k": "tuba_tel", "m": "Çaldık mı? Kiraladık! Karaköylü bir balıkçı geldi, \"sahibiyim\" dedi!"},
-            {"k": "cengo", "i": "kas", "m": "Karaköylü bir balıkçı."},
-            {"k": "not", "m": "Herkes Serkan'a dönüyor. Serkan koşuyor.", "cik": true}
-          ]
-        },
-        "kovalamaca": {
-          "arka": "A13",
+          "set": "manto",
           "figurler": ["peri", "cengo"],
           "satirlar": [
             {
               "k": "not",
-              "m": "Serkan dükkânın önünden fırlıyor, yan dükkânın simitçisinin tablasına çarpıyor. Simitler havada uçuşuyor.",
+              "m": "Akşamüstü. Serkan'ın dükkânının önü. Serkan kepengin önünde, elleri cebinde.",
+              "gir": "serkan",
+              "gi": "normal",
+              "ekran": "serkan"
+            },
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Nazlı'yı siz götürdünüz, Serkan Bey. Nasıl götürdüğünüzü de biliyorum.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "serkan",
+              "i": "normal",
+              "m": "Babamın teknesini ben mi alacağım? Siz ne diyorsunuz?",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Elimde iki şey var, ikisi de sizi gösteriyor. İkisini de siz benden iyi biliyorsunuz.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Baban \"oğluma söylemeyin, üzülür\" dedi, Serkan. Seni korudu; sen de onu böyle korudun.",
+              "kime": "serkan",
+              "ekran": "cengo+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "peri",
+              "i": "telefon",
+              "m": "Rıza Reis'i arıyorum. Gelsin, oğlunu kendisi dinlesin.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "serkan",
+              "i": "panik",
+              "m": "Arama! Babam duymasın!",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.telefon"
+            },
+            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+          ]
+        },
+        "yuzlesme_zayif": {
+          "arka": "A13",
+          "set": "manto",
+          "figurler": ["peri", "cengo"],
+          "satirlar": [
+            {
+              "k": "not",
+              "m": "Akşamüstü. Serkan'ın dükkânının önü. Serkan kepengin önünde, elleri cebinde.",
+              "gir": "serkan",
+              "gi": "normal",
+              "ekran": "serkan"
+            },
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Nazlı'yı siz götürdünüz, Serkan Bey.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "serkan",
+              "i": "normal",
+              "m": "Ne kanıtınız var? Gösterin, bakalım.",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "peri",
+              "i": "utanmis",
+              "m": "Elimde bir şey var, ama sizi köşeye sıkıştıracak kadar değil.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "serkan",
+              "i": "normal",
+              "m": "O zaman gidin işinize. Babamın derdi yetmiyor, bir de siz mi çıktınız?",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.aci"
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Peki. O zaman babanız karar versin.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "peri",
+              "i": "telefon",
+              "m": "Rıza Reis'i arıyorum. Gelsin, oğlunu kendisi dinlesin.",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.normal"
+            },
+            {
+              "k": "serkan",
+              "i": "panik",
+              "m": "Arama! Babamı bu işe karıştırma!",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.telefon"
+            },
+            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+          ]
+        },
+        "yuzlesme_kemal": {
+          "arka": "A13",
+          "set": "manto",
+          "figurler": ["peri", "cengo"],
+          "satirlar": [
+            {
+              "k": "not",
+              "m": "Akşamüstü. Serkan'ın dükkânının önü. Kemal Reis, Serkan'dan alacağını istemeye gelmiş; elinde veresiye defteri.",
+              "mekan": true
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Kemal Reis. Nazlı'yı siz götürdünüz.",
+              "gir": "kemal",
+              "gi": "sokak",
+              "kime": "kemal",
+              "ekran": "peri+kemal",
+              "yuz": "kemal.sokak"
+            },
+            {
+              "k": "kemal",
+              "i": "sokak",
+              "m": "Ben mi? Ben buraya alacağımı almaya geldim, hanım!",
+              "kime": "peri",
+              "ekran": "peri+kemal",
+              "yuz": "peri.kas"
+            },
+            {
+              "k": "kemal",
+              "i": "ofkeli",
+              "m": "Dümende Rıza'nın oğlu vardı. Salı gece yarısı, gözümle gördüm!",
+              "ekran": "peri+kemal",
+              "yuz": "peri.kas"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Gördün de sustun mu, Kemal Reis? Reis sabahtan beri seni suçluyor.",
+              "kime": "kemal",
+              "ekran": "cengo+kemal",
+              "yuz": "kemal.ofkeli"
+            },
+            {
+              "k": "kemal",
+              "i": "ofkeli",
+              "m": "Rıza'ya mı söyleyecektim? Herkesin önünde yakama yapışan adama mı?",
+              "kime": "cengo",
+              "ekran": "cengo+kemal",
+              "yuz": "cengo.kas"
+            },
+            {
+              "k": "not",
+              "m": "Herkes kepengin önündeki Serkan'a dönüyor.",
+              "gir": "serkan",
+              "gi": "panik",
+              "ekran": "serkan"
+            },
+            {
+              "k": "peri",
+              "i": "telefon",
+              "m": "Rıza Reis'i arıyorum. Gelsin, oğlunu kendisi dinlesin.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.panik"
+            },
+            {
+              "k": "serkan",
+              "i": "panik",
+              "m": "Arama! Babam duymasın!",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.telefon"
+            },
+            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+          ]
+        },
+        "yuzlesme_tuba": {
+          "arka": "A13",
+          "set": "manto",
+          "figurler": ["peri", "cengo"],
+          "satirlar": [
+            {
+              "k": "not",
+              "m": "Akşamüstü. Serkan'ın dükkânının önü. Peri, Serkan'ın gözü önünde Tuba'yı arıyor; hoparlörü açıyor. Serkan kepengin önünde, ensesini kaşıyarak dinliyor.",
+              "gir": "serkan",
+              "gi": "normal",
+              "ekran": "serkan"
+            },
+            {
+              "k": "peri",
+              "i": "telefon",
+              "m": "Tuba Hanım, Nazlı'yı siz çaldınız. Tekne sizin setinizde.",
+              "ekran": "peri",
+              "yuz": "peri.telefon"
+            },
+            {
+              "k": "tuba_tel",
+              "m": "Çaldık mı? Kiraladık! Karaköylü bir balıkçı geldi, \"sahibiyim\" dedi.",
+              "ekran": "peri",
+              "yuz": "peri.telefon"
+            },
+            {
+              "k": "tuba_tel",
+              "m": "Parasını peşin aldı. Cumartesi sabah gelip teknesini teslim alacak!",
+              "ekran": "peri",
+              "yuz": "peri.telefon"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Karaköylü bir balıkçı, Peri. Cumartesi sabah gelecekmiş.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.telefon"
+            },
+            {
+              "k": "not",
+              "m": "Herkes Serkan'a dönüyor. Serkan'ın yüzü bembeyaz.",
+              "gir": "serkan",
+              "gi": "panik",
+              "ekran": "serkan"
+            },
+            {
+              "k": "peri",
+              "i": "telefon",
+              "m": "Tuba Hanım'ı kapatıyorum. Şimdi Rıza Reis'i arıyorum; o da dinlesin.",
+              "kime": "serkan",
+              "ekran": "peri+serkan",
+              "yuz": "serkan.panik"
+            },
+            {
+              "k": "serkan",
+              "i": "panik",
+              "m": "Arama! Babam duymasın!",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.telefon"
+            },
+            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+          ]
+        },
+        "kovalamaca": {
+          "arka": "A13",
+          "set": "manto",
+          "figurler": ["peri", "cengo"],
+          "satirlar": [
+            {
+              "k": "not",
+              "m": "Serkan dükkânın önünden fırlıyor, yan dükkânın simit tablasına çarpıyor. Simitler havada uçuşuyor.",
               "kare": "K10b"
             },
             {
               "k": "cengo",
               "i": "gulen",
-              "m": "(havadaki bir simidi yakalayıp ısırarak) Ben kestirmeden!",
+              "m": "(havadaki bir simidi yakalayıp ısırarak) Ben kestirmeden yetişirim!",
               "kare": "K10"
             },
-            {"k": "peri", "i": "sinirli", "m": "Kestirme nereye çıkıyor?", "kare": "K10c"},
-            {"k": "cengo", "i": "gulen", "m": "(uzaktan) Bilmiyorum!", "kare": "K10c"},
+            {"k": "peri", "i": "sinirli", "m": "Kestirme nereye çıkıyor, Cengo?", "kare": "K10c"},
+            {"k": "cengo", "i": "gulen", "m": "(uzaktan) Bilmiyorum! Çıkınca söylerim!", "kare": "K10c"},
             {
               "k": "not",
               "m": "Cengo kestirmeye sapıyor. Peri, Serkan'ın peşinden ara sokakta topuklularıyla koşarken bir çamaşır ipine dalıyor; beyaz bir çarşafa sarılıp hayalet gibi koşmaya devam ediyor. Pencereden bir teyze bağırıyor.",
               "kare": "K11"
             },
-            {"k": "teyze", "m": "O çarşaf yeni yıkandı!", "kare": "K11"},
-            {"k": "peri", "i": "sinirli", "m": "(çarşafın içinden) Getireceğim!", "kare": "K11"},
+            {"k": "teyze", "m": "O çarşaf daha yeni yıkandı!", "kare": "K11"},
+            {"k": "peri", "i": "sinirli", "m": "(çarşafın içinden) Getireceğim, teyze! Söz!", "kare": "K11"},
+            {"k": "teyze", "m": "Dur bakayım… Sen o yarışmadaki değil misin?", "kare": "K11"},
+            {"k": "peri", "i": "sinirli", "m": "(çarşafın içinden) Hangisi?", "kare": "K11"},
             {"k": "not", "m": "Peri çarşafı üstünden atıyor, koşmaya devam ediyor.", "kare": "K11c", "arka": "A9"},
             {
               "k": "not",
-              "m": "Serkan iskeleye doğru kaçıyor; ıslak rıhtımda balıkçıların sabah avıyla dolu kasalara takılıyor. Kasa devriliyor, levrekler rıhtıma saçılıyor. Serkan levreklere basıyor, kayıyor, sırt üstü düşüyor. Arkadan topuklularıyla koşan Peri de levreklerin üstünde kayıyor ve kasaların içine oturuyor.",
+              "m": "Serkan rıhtıma kaçıyor; ıslak taşlarda balıkçıların sabah avıyla dolu kasalara takılıyor. Kasa devriliyor, levrekler rıhtıma saçılıyor. Arkadan topuklularıyla koşan Peri levreklerin üstünde kayıyor ve kasaların içine oturuyor.",
               "kare": "K8",
               "arka": "A9"
             },
             {
               "k": "not",
-              "m": "Cengo nefes nefese kestirmeden çıkıyor ve yerdeki Serkan'ın yakasına yapışıyor.",
+              "m": "Serkan levreklere basıyor, kayıyor, sırt üstü düşüyor. Cengo nefes nefese kestirmeden çıkıyor ve yerdeki Serkan'ın yakasına yapışıyor.",
               "kare": "K12"
             },
-            {"k": "cengo", "i": "gulen", "m": "Sen düştün, o kaydı. Ekip işi.", "set": "balikli"},
-            {"k": "peri", "i": "sinirli", "m": "(saçından pul ayıklayarak) Planlamıştım."},
+            {"k": "cengo", "i": "gulen", "m": "Sen düştün, o kaydı. Ekip işi, Peri.", "kare": "K12", "set": "balikli"},
+            {"k": "peri", "i": "sinirli", "m": "(saçından pul ayıklayarak) Planlamıştım.", "kare": "K8"},
             {
               "k": "serkan",
               "i": "normal",
-              "m": "Tamam! Ben aldım. Yedek anahtar bendeydi; babam yıllar önce vermişti, unuttu. Cuma borcum var. Sete kiraladım; cumartesi geri getirecektim.",
-              "gir": "serkan"
+              "m": "Tamam! Ben aldım. Yedek anahtar bendeydi; babam yıllar önce vermişti, unuttu.",
+              "gir": "serkan",
+              "kime": "peri",
+              "ekran": "peri+serkan",
+              "yuz": "peri.sinirli"
             },
-            {"k": "cengo", "i": "sinirli", "m": "Babana söyleyecek miydin?"},
-            {"k": "serkan", "m": "Cumartesi. Tekneyle birlikte.", "cik": true},
+            {
+              "k": "serkan",
+              "i": "normal",
+              "m": "Cuma günü borcumu ödemem lazım. Tekneyi bir dizi setine kiraladım, üç günlüğüne.",
+              "ekran": "peri+serkan",
+              "yuz": "peri.sinirli"
+            },
+            {
+              "k": "serkan",
+              "i": "normal",
+              "m": "Cumartesi sabah yerine koyacaktım. Babam hiçbir şey bilmeyecekti.",
+              "ekran": "peri+serkan",
+              "yuz": "peri.sinirli"
+            },
             {
               "k": "not",
-              "m": "Peri ayağa kalkıyor. Bir şey kıpırdıyor. Göğsünün arasına küçük bir istavrit sıkışmış. Peri kıpkırmızı, iki parmağıyla kuyruğundan çekip çıkarıyor.",
+              "m": "Peri ayağa kalkıyor. Bir şey kıpırdıyor: göğsünün arasına küçük bir istavrit sıkışmış. Peri kıpkırmızı, iki parmağıyla kuyruğundan çekip çıkarıyor.",
               "cengo": "gulen",
               "peri": "utanmis"
             },
-            {"k": "peri", "i": "istavrit", "m": "(istavriti havada tutarak) Bunu kime veriyorum?"},
-            {"k": "cengo", "i": "gulen", "m": "Akşam yemeği çıktı."},
+            {
+              "k": "peri",
+              "i": "istavrit",
+              "m": "(istavriti havada tutarak) Bunu kime veriyorum?",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.gulen"
+            },
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "Akşam yemeği çıktı. Senin felaketin hep bir şey getiriyor, Peri.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.istavrit"
+            },
             {
               "k": "not",
-              "m": "Çaycı hortumu uzatıyor. Peri gözlerini kapatıp bekliyor; su saçındaki son pulları da götürüyor.",
+              "m": "Çaycı ocaktan hortumu uzatıyor. Peri gözlerini kapatıp bekliyor; su saçındaki son pulları da götürüyor.",
               "kare": "K9"
             },
             {
               "k": "not",
-              "m": "Peri mantosunu sıkıyor. Akşama kadar üstünden hafif bir balık kokusu çıkmıyor değil.",
+              "m": "Peri mantosunu sıkıyor; eteklerinden sular süzülüyor. Saçında tek bir pul kalmış.",
               "set": "manto",
               "peri": "islak"
             }
           ]
         },
+        "karar_soru": {
+          "arka": "A9",
+          "set": "manto",
+          "secim_kare": "K12",
+          "figurler": ["peri", "cengo", "serkan"],
+          "satirlar": [
+            {
+              "k": "not",
+              "m": "Serkan ıslak rıhtımda, levreklerin arasından doğruluyor. Cengo hâlâ kolundan tutuyor.",
+              "kare": "K12"
+            },
+            {
+              "k": "serkan",
+              "i": "panik",
+              "m": "Babama söyleyecek misiniz? Söyleyin, ne yapacaksınız?",
+              "kime": "peri",
+              "kare": "K12"
+            }
+          ]
+        },
         "kapanis": {
           "arka": "A8",
+          "set": "manto",
           "figurler": ["peri", "cengo"],
           "satirlar": [
-            {"k": "not", "m": "Aynı akşam. Büro. İskelenin ışıkları yanmış. Cengo kapıya yürüyor."},
+            {"k": "not", "m": "Aynı akşam. Büro. Pencereden iskelenin ışıkları görünüyor. Cengo kapıya yürüyor."},
             {
               "k": "not",
               "m": "Koridor. Peri anahtarı kilide sokuyor. Olmuyor. Bir daha deniyor. Olmuyor.",
               "arka": "A5b",
               "kare": "K17"
             },
-            {"k": "peri", "i": "sinirli", "m": "Bu kapı beni hiç sevmedi."},
-            {"k": "cengo", "i": "gulen", "m": "Kapı kimseyi sevmez. Kilit sever."},
+            {"k": "peri", "i": "sinirli", "m": "Bu kapı beni hiç sevmedi. İlk günden beri.", "kare": "K17"},
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "Kapı kimseyi sevmez, Peri. Kilit sever.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.sinirli"
+            },
             {"k": "not", "m": "Cengo geri dönüyor. Teli kilide sokuyor; bir çıt, kapı kilitleniyor.", "kare": "D1"},
-            {"k": "not", "m": "Teli kilitte bırakıyor. Peri'ye uzatmıyor.", "bag": "dusuk"},
-            {"k": "cengo", "i": "normal", "m": "Lazım olursa.", "bag": "dusuk"},
+            {"k": "not", "m": "Teli kilitte bırakıyor. Peri'ye uzatmıyor.", "bag": "dusuk", "kare": "D1"},
+            {
+              "k": "cengo",
+              "i": "normal",
+              "m": "Lazım olursa.",
+              "bag": "dusuk",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
+            },
             {
               "k": "not",
-              "m": "Peri teli almıyor. Cengo dönünce kilitten çekip mantosunun cebine koyuyor.",
+              "m": "Peri teli almıyor. Cengo dönünce teli kilitten çekiyor ve Peri görmeden mantosunun cebine koyuyor.",
               "bag": "dusuk"
             },
             {
@@ -834,15 +1400,64 @@
               "bag": "yuksek",
               "kare": "K18"
             },
-            {"k": "peri", "i": "tel", "m": "Ben hırsız değilim. Kilit kurcalamam.", "bag": "yuksek"},
-            {"k": "cengo", "i": "yumusak", "m": "Biliyorum. Cebinde dursun.", "bag": "yuksek"},
+            {
+              "k": "peri",
+              "i": "tel",
+              "m": "Ben hırsız değilim, Cengo. Kilit kurcalamam.",
+              "bag": "yuksek",
+              "kare": "K18"
+            },
+            {
+              "k": "cengo",
+              "i": "yumusak",
+              "m": "Biliyorum. Cebinde dursun.",
+              "bag": "yuksek",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.tel"
+            },
             {"k": "not", "m": "Peri teli bir süre tutuyor. Sonra mantosunun cebine koyuyor.", "bag": "yuksek"},
-            {"k": "peri", "i": "normal", "m": "Yarın kaçta geliyorsunuz?"},
-            {"k": "cengo", "i": "kas", "m": "Ben pazartesileri geliyordum."},
-            {"k": "peri", "m": "Yarın gelin."},
-            {"k": "cengo", "i": "kas", "m": "Maaş?"},
-            {"k": "peri", "i": "kas", "m": "Alacağınıza yazılır."},
-            {"k": "cengo", "i": "gulen", "m": "Yazılsın."},
+            {
+              "k": "peri",
+              "i": "normal",
+              "m": "Yarın kaçta geliyorsunuz?",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.normal"
+            },
+            {
+              "k": "cengo",
+              "i": "kas",
+              "m": "Yedi yıldır hiç gelmedim, Peri. Bugün geldim, o kadar.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.normal"
+            },
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Yarın da gelin.",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.kas"
+            },
+            {"k": "cengo", "i": "kas", "m": "Maaş?", "kime": "peri", "ekran": "peri+cengo", "yuz": "peri.kas"},
+            {
+              "k": "peri",
+              "i": "kas",
+              "m": "Alacağınıza yazılır.",
+              "kime": "cengo",
+              "ekran": "peri+cengo",
+              "yuz": "cengo.kas"
+            },
+            {
+              "k": "cengo",
+              "i": "gulen",
+              "m": "Yazılsın. Defter kabarık, ama yazılsın.",
+              "kime": "peri",
+              "ekran": "peri+cengo",
+              "yuz": "peri.kas"
+            },
             {
               "k": "not",
               "m": "Cengo merdivenden iniyor. Peri bir an kapının önünde duruyor, elini cebine sokuyor; tel orada.",
@@ -863,25 +1478,108 @@
           "meta": "Tekne Boğaz'a gitmiş; Bebek'te Nazlı'ya benzer, beyaz bir tekne görülmüş. Kemal Reis'in de tam o saatte yarım saati boş.",
           "sahne": {
             "arka": "A10",
+            "set": "manto",
             "figurler": ["peri", "cengo"],
             "satirlar": [
-              {"k": "not", "m": "İskelenin çay ocağı. Çaycı, Cengo'yu görünce cebini yokluyor.", "mekan": true},
-              {"k": "cayci", "i": "normal", "m": "Üç bardak. Al, ödedim. Bitti mi?", "gir": "cayci"},
-              {"k": "cengo", "i": "gulen", "m": "Bitti. Şimdi bir de konuş."},
-              {"k": "cayci", "m": "Salı gece yarısı Nazlı'nın motoru çalıştı. Boğaz'a doğru, kuzeye gitti."},
-              {"k": "cayci", "m": "Dümendeki bana el salladı. Karanlıktı, yüzünü seçemedim."},
-              {"k": "cengo", "i": "kas", "m": "El sallayan hırsız görmedim ben. Kemal o gece neredeydi?"},
+              {
+                "k": "not",
+                "m": "İskelenin çay ocağı. Omzuna inen dalgalı kır saçlı, başında lacivert bir bere, ufak tefek bir adam bardakları diziyor.",
+                "mekan": true
+              },
+              {
+                "k": "not",
+                "m": "Çaycı Cengo'yu görünce cebini yokluyor.",
+                "gir": "cayci",
+                "gi": "normal",
+                "ekran": "cayci"
+              },
               {
                 "k": "cayci",
-                "m": "Burada, okey oynuyordu. Gece yarısına doğru \"tekneye bakıp geleyim\" dedi; yarım saat yoktu."
+                "i": "normal",
+                "m": "Üç bardak çay, Cengo. Al, ödedim. Borcum bitti mi?",
+                "kime": "cengo",
+                "ekran": "cengo+cayci",
+                "yuz": "cengo.gulen"
               },
-              {"k": "peri", "i": "kas", "m": "Tam gece yarısı."},
+              {
+                "k": "cengo",
+                "i": "gulen",
+                "m": "Bitti, usta. Şimdi bir de konuş. Salı gecesi Rıza Reis'in teknesini gördün mü?",
+                "kime": "cayci",
+                "ekran": "cengo+cayci",
+                "yuz": "cayci.normal"
+              },
               {
                 "k": "cayci",
-                "m": "Bir de sabah Bebek'teki balıkçı arkadaşım aradı. \"Sizin Nazlı'ya benzer bir tekne var burada,\" dedi. \"Ama beyaz.\""
+                "i": "normal",
+                "m": "Salı gece yarısı Nazlı'nın motoru çalıştı. Sesini kırk yıldır bilirim. Boğaz'a doğru, kuzeye gitti.",
+                "kime": "cengo",
+                "ekran": "cengo+cayci",
+                "yuz": "cengo.kas"
               },
-              {"k": "peri", "i": "merakli", "m": "Beyaz mı?"},
-              {"k": "cayci", "m": "Öyle dedi. Ben görmedim.", "cik": true}
+              {
+                "k": "cayci",
+                "i": "normal",
+                "m": "Dümendeki bana el salladı. Karanlıktı; yüzünü seçemedim, ben de salladım.",
+                "ekran": "cengo+cayci",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "El sallayan hırsız görmedim ben. Kemal o gece neredeydi, usta?",
+                "kime": "cayci",
+                "ekran": "cengo+cayci",
+                "yuz": "cayci.normal"
+              },
+              {
+                "k": "cayci",
+                "i": "normal",
+                "m": "Buradaydı, okey oynuyordu. Gece yarısına doğru \"tekneye bakıp geleyim\" dedi, kalktı. Yarım saat yoktu.",
+                "kime": "cengo",
+                "ekran": "cengo+cayci",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Tam gece yarısı. Tam Nazlı iskeleden çıkarken.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "cayci",
+                "i": "normal",
+                "m": "Bir şey daha. Bu sabah Bebek'teki balıkçı arkadaşım aradı. \"Sizin Nazlı'ya benzer bir tekne var burada\" dedi.",
+                "kime": "peri",
+                "ekran": "peri+cayci",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "cayci",
+                "i": "normal",
+                "m": "\"Ama beyaz\" dedi. Nazlı kırk yıldır mavidir.",
+                "ekran": "peri+cayci",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "peri",
+                "i": "merakli",
+                "m": "Beyaz mı? Nazlı'ya benzeyen beyaz bir tekne mi?",
+                "kime": "cayci",
+                "ekran": "peri+cayci",
+                "yuz": "cayci.normal"
+              },
+              {
+                "k": "cayci",
+                "i": "normal",
+                "m": "Öyle dedi. Ben görmedim; ocağı bırakıp Bebek'e gidemem. Çayınız soğumasın.",
+                "cik": true,
+                "kime": "peri",
+                "ekran": "peri+cayci",
+                "yuz": "peri.merakli"
+              }
             ]
           }
         },
@@ -896,33 +1594,123 @@
           "meta": "Zinciri anahtarı olan biri açmış. Yan bağlamadaki Kemal Reis'in elleri ve teknesi taze beyaz boyalı; “uzağa bakmayın” diyor.",
           "sahne": {
             "arka": "A9",
+            "set": "manto",
             "figurler": ["peri", "cengo"],
             "satirlar": [
-              {"k": "not", "m": "Karaköy iskelesi. Nazlı'nın yeri boş; zincir yerinde.", "mekan": true},
-              {"k": "not", "m": "Kilidi kırılmamış, zorlanmamış. Cengo kilide eğiliyor.", "kare": "D2"},
+              {
+                "k": "not",
+                "m": "Karaköy iskelesi, balıkçı bağlaması. Nazlı'nın yeri boş; zincir babaya sarılı duruyor.",
+                "mekan": true
+              },
+              {"k": "not", "m": "Zincirin kilidi kırılmamış, zorlanmamış. Cengo kilide eğiliyor.", "kare": "D2"},
               {
                 "k": "cengo",
                 "i": "kas",
-                "m": "Bu anahtarla açılmış, sonra yeniden kilitlenmiş. Ya da benden iyi biri varmış; ona inanmam."
+                "m": "Bu kilit anahtarla açılmış, Peri; sonra yeniden kilitlenmiş. Ya da benden iyi biri var, ona da inanmam.",
+                "kare": "D2"
               },
-              {"k": "peri", "i": "kas", "m": "Rıza Reis \"yedekler evde dururdu\" demişti."},
-              {"k": "cengo", "i": "kas", "m": "Evde kim var?"},
-              {"k": "peri", "i": "normal", "m": "Bir oğlu var. Serkan."},
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Rıza Reis yedek anahtarların evde, bir çekmecede durduğunu söylemişti.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "O evde reisten başka kim oturuyor?",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "peri",
+                "i": "normal",
+                "m": "Bir oğlu var: Serkan. Rıza Reis \"ona söylemeyin\" demişti.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.kas"
+              },
               {
                 "k": "not",
-                "m": "Yan bağlamada iri bir adam teknesinin başında. Elleri bileklerine kadar beyaz boya; küpeşte taze boyalı.",
-                "gir": "kemal"
+                "m": "Yan bağlamada iri, kızıl sakallı bir adam teknesinin başında; sarı bir balıkçı muşambası giymiş, elleri bileklerine kadar beyaz boya. Küpeştesi taze boyalı.",
+                "gir": "kemal",
+                "gi": "normal",
+                "ekran": "kemal"
               },
-              {"k": "peri", "i": "normal", "m": "Kemal Reis?"},
-              {"k": "kemal", "i": "normal", "m": "Ne olacak?"},
-              {"k": "peri", "i": "kas", "m": "Salı gece neredeydiniz?"},
-              {"k": "kemal", "m": "Teknemdeydim. Ne olacak?"},
-              {"k": "cengo", "i": "kas", "m": "Nazlı giderken?"},
-              {"k": "kemal", "m": "Nazlı'yı ben ne yapayım?"},
-              {"k": "not", "m": "Fırçayı kovaya atıyor."},
-              {"k": "kemal", "i": "ofkeli", "m": "Hırsız arıyorsanız uzağa bakmayın."},
-              {"k": "cengo", "i": "kas", "m": "Bu bir itiraf mıydı, tavsiye mi?", "kime": "peri"},
-              {"k": "peri", "i": "kas", "m": "Belki ikisi."}
+              {
+                "k": "peri",
+                "i": "normal",
+                "m": "Kemal Reis siz misiniz? Rıza Reis'in teknesi için geldik.",
+                "kime": "kemal",
+                "ekran": "peri+kemal",
+                "yuz": "kemal.normal"
+              },
+              {
+                "k": "kemal",
+                "i": "normal",
+                "m": "Benim. Ne olacak? Rıza'nın teknesi beni ilgilendirmez.",
+                "kime": "peri",
+                "ekran": "peri+kemal",
+                "yuz": "peri.normal"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Salı gece yarısı neredeydiniz, Kemal Reis?",
+                "kime": "kemal",
+                "ekran": "peri+kemal",
+                "yuz": "kemal.normal"
+              },
+              {
+                "k": "kemal",
+                "i": "normal",
+                "m": "Teknemin başındaydım. Ne olacak? Ben her gece bir yerdeyim.",
+                "kime": "peri",
+                "ekran": "peri+kemal",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Nazlı iskeleden çıkarken sen neredeydin peki?",
+                "kime": "kemal",
+                "ekran": "cengo+kemal",
+                "yuz": "kemal.normal"
+              },
+              {
+                "k": "kemal",
+                "i": "ofkeli",
+                "m": "Nazlı'yı ben ne yapayım? Benim teknem var; iki tekneyi aynı anda kim çeker?",
+                "kime": "cengo",
+                "ekran": "cengo+kemal",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "kemal",
+                "i": "ofkeli",
+                "m": "Hırsız arıyorsanız uzağa bakmayın. Bu iskeleyi benden iyi bilen var.",
+                "ekran": "cengo+kemal",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Bu bir itiraf mıydı, Peri, yoksa tavsiye mi?",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Belki ikisi de.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.kas"
+              }
             ]
           }
         },
@@ -937,6 +1725,7 @@
           "meta": "Nazlı Bebek'te, bir dizi setinde; tekneyi set ekibi boyamış. Set sorumlusu Tuba “tekne bizim” deyip bizi kovdu.",
           "sahne": {
             "arka": "A11",
+            "set": "manto",
             "figurler": ["peri", "cengo"],
             "satirlar": [
               {
@@ -944,33 +1733,152 @@
                 "m": "Bebek. Sahil yolunda bir dizi seti: bariyerler, kablolar, jeneratör sesi.",
                 "mekan": true
               },
-              {"k": "peri", "i": "normal", "m": "Dur, ben hallederim. Beni tanırlar."},
-              {"k": "cengo", "i": "kas", "m": "Kim tanır?"},
-              {"k": "peri", "i": "kas", "m": "Herkes. Ben güzellik kraliçesiydim."},
-              {"k": "asistan", "m": "(Peri'yi baştan aşağı süzüp) Figüranlar arkadan."},
-              {"k": "peri", "i": "sinirli", "m": "…Figüran mı?"},
-              {"k": "cengo", "i": "gulen", "m": "Kraliçeler arkadan giriyormuş.", "kime": "peri"},
-              {"k": "peri", "i": "sinirli", "m": "Bir kelime daha edersen maaşını keserim."},
-              {"k": "cengo", "i": "gulen", "m": "Önce bir verin, sonra kesin.", "kime": "peri"},
-              {"k": "asistan", "m": "(telefonunu figüranlara gösteriyor) Bu sezonun yıldızı: gerçek bir lüks yat."},
+              {
+                "k": "peri",
+                "i": "normal",
+                "m": "Durun, ben hallederim. Beni burada herkes tanır.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Kim tanır, Peri? Rıza Reis bile seni yanlış yarışmadan tanıdı.",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.normal"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Herkes. Ben güzellik kraliçesiydim; televizyon beni sever.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "not",
+                "m": "Kızıl küt saçlı, iri gözlüklü, boynunda kulaklık bir kız Peri'yi baştan aşağı süzüyor.",
+                "gir": "asistan",
+                "gi": "normal",
+                "ekran": "asistan"
+              },
+              {
+                "k": "asistan",
+                "i": "normal",
+                "m": "Figüranlar arkadan girer, abla. Kostüm çadırı solda.",
+                "kime": "peri",
+                "ekran": "peri+asistan",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "peri",
+                "i": "sinirli",
+                "m": "Figüran mı? Ben figüran değilim, kızım!",
+                "kime": "asistan",
+                "ekran": "peri+asistan",
+                "yuz": "asistan.normal"
+              },
+              {
+                "k": "cengo",
+                "i": "gulen",
+                "m": "Kraliçeler de arkadan giriyormuş, Peri. Ben de bilmiyordum.",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.sinirli"
+              },
+              {
+                "k": "peri",
+                "i": "sinirli",
+                "m": "Bir kelime daha ederseniz maaşınızı keserim.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.gulen"
+              },
+              {
+                "k": "cengo",
+                "i": "gulen",
+                "m": "Önce bir maaş ver, sonra kes.",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.sinirli"
+              },
+              {
+                "k": "asistan",
+                "i": "normal",
+                "m": "(telefonunu figüranlara gösteriyor) Bu sezonun yıldızı burada: gerçek bir lüks yat!",
+                "cik": true,
+                "kime": "peri",
+                "ekran": "peri+asistan",
+                "yuz": "peri.sinirli"
+              },
               {
                 "k": "not",
                 "m": "Setin ortasında \"lüks yat\": beyaza boyanmış, ahşap gövdeli, yaşlı bir balıkçı teknesi. Pruvadaki taze boyanın altından eski bir ad seçiliyor: Nazlı.",
                 "kare": "D3"
               },
-              {"k": "boyaci", "m": "Dokunmayın, daha kurumadı. Dün gece geldi, sabah biz boyadık.", "kare": "D3"},
-              {"k": "peri", "i": "sinirli", "m": "Hırsızı bulduk."},
-              {"k": "cengo", "i": "kas", "m": "Hırsız kamera kurmaz.", "kime": "peri"},
+              {
+                "k": "boyaci",
+                "m": "Dokunmayın, boya daha kurumadı. Bu tekne dün gece geldi; sabah biz boyadık.",
+                "kare": "D3"
+              },
+              {
+                "k": "peri",
+                "i": "sinirli",
+                "m": "Hırsızı bulduk, Cengo! Nazlı burada!",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Hırsız kamera kurmaz, Peri. Bunlar başka bir iş çeviriyor.",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.sinirli"
+              },
               {
                 "k": "not",
-                "m": "Elinde üç telefonla bir kadın koşarak geliyor; herkes ona \"Tuba Hanım\" diyor.",
+                "m": "Elinde üç telefonla, koyu saçları topuz, bir kadın koşarak geliyor; herkes ona \"Tuba Hanım\" diyor.",
                 "gir": "tuba",
-                "peri": "merakli"
+                "gi": "normal",
+                "ekran": "tuba"
               },
-              {"k": "tuba", "i": "normal", "m": "Tekne bizim, belgesi tamam. Çekimdeyiz, gidin."},
-              {"k": "peri", "i": "kas", "m": "Belgeyi görebilir miyim?"},
-              {"k": "tuba", "m": "Çekimdeyiz dedim.", "cik": true},
-              {"k": "cengo", "i": "kas", "m": "Belgesi o kadar tamam ki göstermeye kıyamıyor."}
+              {
+                "k": "tuba",
+                "i": "normal",
+                "m": "Tekne bizim, belgesi tamam. Çekimdeyiz, lütfen gidin.",
+                "kime": "peri",
+                "ekran": "peri+tuba",
+                "yuz": "peri.merakli"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Belgeyi görebilir miyim, Tuba Hanım? Bir bakıp gideceğim.",
+                "kime": "tuba",
+                "ekran": "peri+tuba",
+                "yuz": "tuba.normal"
+              },
+              {
+                "k": "tuba",
+                "i": "normal",
+                "m": "Çekimdeyiz dedim. Figüranlar da arkadan girer.",
+                "cik": true,
+                "kime": "peri",
+                "ekran": "peri+tuba",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Belgesi o kadar tamam ki göstermeye kıyamıyor, Peri.",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.sinirli"
+              }
             ]
           },
           "cekirdek": true
@@ -986,26 +1894,96 @@
           "meta": "Tekneyi sete Karaköy'den bir balıkçı kiralamış; “sahibiyim” demiş. Adını kimse sormamış.",
           "sahne": {
             "arka": "A12",
+            "set": "manto",
             "figurler": ["peri", "cengo"],
             "satirlar": [
               {
                 "k": "not",
-                "m": "Set arkası, yemek masası. Cengo bir tabak pilav alıp Tuba'nın yanına oturuyor.",
+                "m": "Set arkasında uzun bir yemek masası. Cengo bir tabak pilav alıp Tuba'nın yanına oturuyor.",
                 "mekan": true,
                 "kare": "K16"
               },
-              {"k": "cengo", "i": "gulen", "m": "Pilavınız güzel.", "gir": "tuba"},
-              {"k": "tuba", "i": "normal", "m": "Sen kimsin?"},
-              {"k": "cengo", "i": "normal", "m": "Teknenin sahibinin adamıyım."},
+              {
+                "k": "cengo",
+                "i": "gulen",
+                "m": "Pilavınız güzelmiş, Tuba Hanım. Setin aşçısına selamımı söyleyin.",
+                "gir": "tuba",
+                "kime": "tuba",
+                "ekran": "cengo+tuba",
+                "yuz": "tuba.normal"
+              },
               {
                 "k": "tuba",
-                "m": "Sahibi değil mi o? Karaköy'den bir balıkçı geldi, \"sahibiyim\" dedi. Kiraladık, nakit. Üç günlüğüne, günü otuz beş bin."
+                "i": "normal",
+                "m": "Sen kimsin? Figüran değilsin; figüranlar yemeğe sonra gelir.",
+                "kime": "cengo",
+                "ekran": "cengo+tuba",
+                "yuz": "cengo.gulen"
               },
-              {"k": "peri", "i": "kas", "m": "Adı neydi?"},
-              {"k": "tuba", "m": "Sormadım. Nakit veren adama ad sorulmaz."},
-              {"k": "peri", "i": "kas", "m": "Ruhsatını gördünüz mü?"},
-              {"k": "tuba", "m": "Göstermedi, ben de sormadım. Çekim cumaya yetişmezse ben yetişemem.", "cik": true},
-              {"k": "cengo", "i": "gulen", "m": "Pilavı da güzeldi."}
+              {
+                "k": "cengo",
+                "i": "normal",
+                "m": "Teknenin sahibinin adamıyım. Nazlı'nın, yani sizin lüks yatın.",
+                "kime": "tuba",
+                "ekran": "cengo+tuba",
+                "yuz": "tuba.normal"
+              },
+              {
+                "k": "tuba",
+                "i": "normal",
+                "m": "Sahibi mi? Biz tekneyi sahibinden kiraladık. Karaköy'den bir balıkçı geldi, \"sahibiyim\" dedi.",
+                "kime": "cengo",
+                "ekran": "cengo+tuba",
+                "yuz": "cengo.normal"
+              },
+              {
+                "k": "tuba",
+                "i": "normal",
+                "m": "Nakit verdik, üç günlüğüne; günü otuz beş bin. Cumartesi gelip geri alacak.",
+                "ekran": "cengo+tuba",
+                "yuz": "cengo.normal"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "O balıkçının adı neydi, Tuba Hanım?",
+                "kime": "tuba",
+                "ekran": "peri+tuba",
+                "yuz": "tuba.normal"
+              },
+              {
+                "k": "tuba",
+                "i": "normal",
+                "m": "Sormadım. Nakit veren adama ad sorulmaz; ben de sormam.",
+                "kime": "peri",
+                "ekran": "peri+tuba",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Ruhsatını ya da herhangi bir belgesini gördünüz mü?",
+                "kime": "tuba",
+                "ekran": "peri+tuba",
+                "yuz": "tuba.normal"
+              },
+              {
+                "k": "tuba",
+                "i": "normal",
+                "m": "Göstermedi, ben de istemedim. Çekim cumaya yetişmezse ben yetişemem.",
+                "cik": true,
+                "kime": "peri",
+                "ekran": "peri+tuba",
+                "yuz": "peri.kas"
+              },
+              {
+                "k": "cengo",
+                "i": "gulen",
+                "m": "Pilavı da güzeldi, Peri. Bir tabak daha alsam ayıp olur mu?",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.kas"
+              }
             ]
           }
         },
@@ -1020,28 +1998,101 @@
           "meta": "Serkan sakin; yedek anahtarın babasında kaldığını söylüyor. Kapısında borç notu: cumaya yüz bine yakın borcu var.",
           "sahne": {
             "arka": "A13",
+            "set": "manto",
             "figurler": ["peri", "cengo"],
             "satirlar": [
-              {"k": "peri", "i": "utanmis", "m": "Rıza Reis \"oğluma söylemeyin\" dedi."},
-              {"k": "cengo", "i": "gulen", "m": "Söylemiyoruz. Soruyoruz."},
+              {
+                "k": "peri",
+                "i": "utanmis",
+                "m": "Rıza Reis \"oğluma söylemeyin\" dedi. Şimdi oğlunun kapısındayız.",
+                "kime": "cengo",
+                "ekran": "peri+cengo",
+                "yuz": "cengo.gulen"
+              },
+              {
+                "k": "cengo",
+                "i": "gulen",
+                "m": "Söylemiyoruz, Peri. Yalnız soruyoruz. İkisi ayrı şey.",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.utanmis"
+              },
               {
                 "k": "not",
-                "m": "Karaköy'de kapalı bir balık-ekmek dükkânı. Kepengin önünde otuzlarında bir adam.",
-                "gir": "serkan"
+                "m": "Karaköy'de kepengi inik bir balık-ekmek dükkânı. Önünde omzuna dökülen siyah saçlı, ince bıyıklı, otuzlarında bir adam.",
+                "gir": "serkan",
+                "gi": "normal",
+                "ekran": "serkan"
               },
-              {"k": "peri", "i": "normal", "m": "Serkan Bey? Babanızın teknesi…"},
-              {"k": "serkan", "i": "normal", "m": "Duydum. Kemal'le kavgalılar, biliyorsunuz."},
-              {"k": "cengo", "i": "kas", "m": "Teknenin yedek anahtarı kimde?"},
-              {"k": "serkan", "m": "Yedek mi? Yıllar önce babamda kaldı. Evde bir yerdedir."},
+              {
+                "k": "peri",
+                "i": "normal",
+                "m": "Serkan Bey? Babanızın teknesi için geldik.",
+                "kime": "serkan",
+                "ekran": "peri+serkan",
+                "yuz": "serkan.normal"
+              },
+              {
+                "k": "serkan",
+                "i": "normal",
+                "m": "Duydum. Bütün iskele duydu. Babamla Kemal kavgalı, biliyorsunuz.",
+                "kime": "peri",
+                "ekran": "peri+serkan",
+                "yuz": "peri.normal"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Teknenin yedek anahtarı kimde, Serkan? Babanın çekmecesinde yokmuş.",
+                "kime": "serkan",
+                "ekran": "cengo+serkan",
+                "yuz": "serkan.normal"
+              },
+              {
+                "k": "serkan",
+                "i": "normal",
+                "m": "Yedek mi? Yıllar önce babamda kaldı. Evde bir yerdedir; çekmeceler karışık.",
+                "kime": "cengo",
+                "ekran": "cengo+serkan",
+                "yuz": "cengo.kas"
+              },
               {
                 "k": "not",
                 "m": "Kepengin üstüne bantlanmış, el yazısı bir not: \"Cuma günü ya para ya anahtar. — Ev sahibi.\"",
                 "kare": "D4"
               },
-              {"k": "peri", "i": "normal", "m": "Cumaya ne kadar borcunuz var?"},
-              {"k": "serkan", "m": "Yüz bine yakın. Ne alakası var?"},
-              {"k": "peri", "i": "kas", "m": "Bilmiyorum. Henüz."},
-              {"k": "cengo", "i": "kas", "m": "Dükkân kapalı, borç açık.", "kime": "peri"}
+              {
+                "k": "peri",
+                "i": "normal",
+                "m": "Cuma gününe kadar ne kadar borcunuz var, Serkan Bey?",
+                "kime": "serkan",
+                "ekran": "peri+serkan",
+                "yuz": "serkan.normal"
+              },
+              {
+                "k": "serkan",
+                "i": "normal",
+                "m": "Yüz bine yakın. Kira, veresiye balık… Bunun tekneyle ne alakası var?",
+                "kime": "peri",
+                "ekran": "peri+serkan",
+                "yuz": "peri.normal"
+              },
+              {
+                "k": "peri",
+                "i": "kas",
+                "m": "Bilmiyorum. Henüz bilmiyorum.",
+                "kime": "serkan",
+                "ekran": "peri+serkan",
+                "yuz": "serkan.normal"
+              },
+              {
+                "k": "cengo",
+                "i": "kas",
+                "m": "Dükkân kapalı, borç açık. Kepenk inince borç inmiyor, Peri.",
+                "kime": "peri",
+                "ekran": "peri+cengo",
+                "yuz": "peri.kas"
+              }
             ]
           }
         }
@@ -1051,7 +2102,7 @@
           "id": "sete_gotur",
           "gate": "yok",
           "etiket": "Rıza Reis'i sete götür",
-          "sonuc": "Rıza Reis'i Bebek'e, sete götürdün. Çekimin ortasında tekneye çıktı, boyaya tırnağını geçirdi. Çekim durdu. Set sorumlusu kiralayanı herkesin önünde tarif etti; Rıza Reis oğlunun yaptığını kırk kişinin içinde öğrendi. Yapım, Serkan'dan kira parasını geri istedi. Tekne o akşam iskeleye döndü, beyaz.",
+          "sonuc": "Peri Rıza Reis'i Bebek'e, sete götürdü. Rıza çekimin ortasında tekneye çıktı, boyaya tırnağını geçirdi; çekim durdu. Tuba kiralayanı herkesin önünde tarif etti; Rıza oğlunun yaptığını kırk kişinin içinde öğrendi. Yapım, Serkan'dan kira parasını geri istedi. Nazlı o akşam iskeleye döndü, beyaz. Rıza ücreti iskelede, tek söz etmeden saydı.",
           "cengo_sonuc": [
             {
               "kosul": "varsayilan",
@@ -1061,14 +2112,14 @@
           "kare": "K3",
           "cengoBag": 1,
           "para": 0,
-          "onizleme": "Tekne bugün döner. Rıza, oğlunun yaptığını herkesin önünde öğrenir.",
-          "cengo_replik": {"i": "gulen", "yuz": "peri.normal"}
+          "cengo_replik": {"i": "gulen", "yuz": "peri.normal"},
+          "secenek": "“Babanı sete götüreceğim. Teknesini kendi gözüyle görsün.”"
         },
         {
           "id": "her_seyi_anlat",
           "gate": "yok",
           "etiket": "Rıza Reis'e her şeyi anlat",
-          "sonuc": "Rıza Reis'e her şeyi anlattın: tekneyi, seti, oğlunu, cuma günkü borcu. Rıza Reis kasketini çıkardı, taktı, yine çıkardı. Ertesi sabah Nazlı iskeledeydi. Baba oğul bir hafta konuşmadı; sonra Rıza Reis borcun yarısını ödedi. Büroya bir kasa levrek geldi.",
+          "sonuc": "Peri Rıza Reis'e her şeyi anlattı: tekneyi, seti, oğlunu, cuma günkü borcu. Rıza kasketini çıkardı, taktı, yine çıkardı. Ertesi sabah Nazlı iskeledeydi. Baba oğul bir hafta konuşmadı; sonra Rıza borcun yarısını ödedi. Ücreti büroya kendisi getirdi; yanında bir kasa levrek.",
           "cengo_sonuc": [
             {
               "kosul": "varsayilan",
@@ -1078,14 +2129,14 @@
           "kare": "K4",
           "cengoBag": 0,
           "para": 0,
-          "onizleme": "Tekne yarın döner. Baba oğul küser.",
-          "cengo_replik": {"i": "gulen", "yuz": "peri.normal"}
+          "cengo_replik": {"i": "gulen", "yuz": "peri.normal"},
+          "secenek": "“Babana her şeyi ben anlatacağım. Bu akşam.”"
         },
         {
           "id": "serkanla_anlas",
           "gate": "yok",
           "etiket": "Serkan'la anlaş, tekneyi sessizce geri getir",
-          "sonuc": "Serkan'la anlaştın: çekim cuma bitecek, tekne cumartesi sabahı iskelede olacak, boyasını yapım sökecek. Rıza Reis'e \"gençler almış, Bebek'te bırakmışlar, cumartesi getiriyorlar\" dedin. İnanmadı, sormadı. Üç gün daha denize çıkamadı; teknesi kendiliğinden bulunduğu için ücretten üç bin lira kırdırdı.",
+          "sonuc": "Peri Serkan'la anlaştı: çekim cuma bitecek, tekne cumartesi sabahı iskelede olacak, boyasını yapım sökecek. Rıza Reis'e \"Gençler almış, Bebek'te bırakmışlar; cumartesi getiriyorlar\" dedi. Rıza inanmadı, sormadı. Üç gün daha denize çıkamadı. Cumartesi teknesini iskelede buldu; ücreti ödedi, Peri'nin yüzüne bakmadı.",
           "cengo_sonuc": [
             {
               "kosul": "varsayilan",
@@ -1095,14 +2146,14 @@
           "kare": "K5",
           "cengoBag": 1,
           "para": -3000,
-          "onizleme": "Rıza'ya yalan söylersin. Tekne üç gün sonra döner; Rıza ücretten 3.000 ₺ kırar.",
-          "cengo_replik": {"i": "kas", "yuz": "peri.utanmis"}
+          "cengo_replik": {"i": "kas", "yuz": "peri.utanmis"},
+          "secenek": "“Cumartesi sabah tekneyi getir. Babana bir şey söylemeyeceğim.”"
         },
         {
           "id": "susmayi_sat",
           "gate": "yok",
           "etiket": "Yapımcıya susmayı sat",
-          "sonuc": "Yapımcıyla bir \"danışmanlık sözleşmesi\" imzaladın. Konusu: dizinin \"lüks yatının\" boyanmış bir balıkçı teknesi olduğunu kimseye söylememek. Yapımcı on bin ödedi, hem de hızlı. Nazlı çekim bitene kadar sette kaldı; Rıza Reis üç gün daha denize çıkamadı. Cumartesi teknesini iskelede, beyaz buldu.",
+          "sonuc": "Peri sete döndü, yapımcıyla bir \"danışmanlık sözleşmesi\" imzaladı. Konusu: dizinin \"lüks yatının\" boyanmış bir balıkçı teknesi olduğunu kimseye söylememek. Yapımcı on bin ödedi, hem de hızlı. Nazlı çekim bitene kadar sette kaldı; Rıza Reis üç gün daha denize çıkamadı. Cumartesi teknesini iskelede, beyaz buldu; ücreti ödedi.",
           "cengo_sonuc": [
             {
               "kosul": "varsayilan",
@@ -1112,8 +2163,8 @@
           "kare": "K6",
           "cengoBag": -1,
           "para": 10000,
-          "onizleme": "Yapımcı sana 10.000 ₺ öder. Tekne üç gün sette kalır.",
-          "cengo_replik": {"i": "kas", "yuz": "peri.utanmis"}
+          "cengo_replik": {"i": "kas", "yuz": "peri.utanmis"},
+          "secenek": "“Yapımcıyla konuşacağım. Susmamın bir bedeli var.”"
         }
       ],
       "seeds": {},
@@ -1125,20 +2176,16 @@
           {"id": "tuba", "ad": "Tuba", "gorunur": "tuba_ters"}
         ],
         "dogru_ciftler": [["kiralayan_balikci", "kilit_saglam"], ["kiralayan_balikci", "serkan_borc"], ["kilit_saglam", "serkan_borc"]],
-        "ucret": {"dogru": 35000, "zayif": 30000, "yanlis": 20000},
-        "kesinti": {
-          "zayif": "Anlaşılan ücret {anlasilan}. Kanıtın zayıf kaldı; Rıza Reis {kesinti} kesti.",
-          "yanlis": "Anlaşılan ücret {anlasilan}. Masum birini suçladın; Rıza Reis {kesinti} kesti."
-        },
+        "ucret": {"dogru": 50000, "zayif": 50000, "yanlis": 50000},
         "giris_grup": "Rıza Reis'in anlattıkları",
         "cozum": {
           "yollar": [
-            "Zincir anahtarla açılmış + Kiralayan Karaköy'den bir balıkçı.",
-            "Kiralayan Karaköy'den bir balıkçı + Serkan'ın cuma borcu.",
-            "Zincir anahtarla açılmış + Serkan'ın cuma borcu."
+            "Zincir anahtarla açılmıştı; yedekler Rıza Reis'in evindeydi + tekneyi kiralayan Karaköylü bir balıkçıydı.",
+            "Tekneyi kiralayan Karaköylü bir balıkçıydı + Serkan'ın cuma günü ödemesi gereken borcu vardı.",
+            "Zincir anahtarla açılmıştı; yedekler Rıza Reis'in evindeydi + Serkan'ın cuma günü ödemesi gereken borcu vardı."
           ],
           "masum": {
-            "kemal": "Kemal masumdu: o gece tekneyi Rıza'nın oğlu götürdü; Kemal gördü ama sustu.",
+            "kemal": "Kemal Reis masumdu: Nazlı'yı Rıza Reis'in oğlu götürmüştü. Kemal o gece görmüş, Rıza'yla kavgalı olduğu için susmuştu.",
             "tuba": "Tuba masumdu: tekneyi \"sahibiyim\" diyen birinden kiralamıştı. Hırsız değil, kandırılmıştı."
           }
         },
@@ -1149,7 +2196,32 @@
           "Kemal Reis o saatte iskeledeydi: öğleden sonra boyadığı kendi teknesine branda örtmeye gitmişti, ellerindeki beyaz boya o yüzdendi. Serkan'ı gördü ama Rıza'yla kavgalı olduğu için sustu.",
           "Bebek'te set ekibi tekneyi beyaza boyadı; dizide \"lüks yat\" oldu. Setin sorumlusu Tuba tekneyi Karaköy'den bir balıkçıdan kiraladığını sanıyordu; kiralayanın sahibi olmadığını bilmiyordu.",
           "Serkan cuma borcunu ödeyecek, cumartesi sabahı tekneyi sessizce geri getirecekti."
-        ]
+        ],
+        "kanit_ad": {
+          "bebek_yonu": "Tekne kuzeye gitti",
+          "kemal_kayboldu": "Kemal yarım saat yoktu",
+          "kilit_saglam": "Zincir anahtarla açılmış",
+          "kemal_boya": "Kemal'in boyalı elleri",
+          "kemal_inkar": "Kemal'in sözü",
+          "set_teknesi": "Setteki beyaz tekne",
+          "nazli_izi": "Boyanın altındaki ad",
+          "yat_tanitimi": "\"Lüks yat\"",
+          "set_boyadi": "Boyayı set yaptı",
+          "tuba_ters": "Tuba'nın tavrı",
+          "kiralayan_balikci": "Kiralayan balıkçı",
+          "serkan_anahtar_inkar": "Serkan'ın anahtar sözü",
+          "serkan_borc": "Serkan'ın cuma borcu"
+        },
+        "cengo_kanit": {
+          "kiralayan_balikci": "Kiralayan Karaköylü bir balıkçıydı, Peri; \"sahibiyim\" demiş. Nazlı'ya sahibi gibi kim binebilir?",
+          "kilit_saglam": "Zinciri kıran yoktu, Peri; anahtarla açılmıştı. Yedek anahtarlar da reisin evindeydi.",
+          "serkan_borc": "Serkan'ın cumaya yüz bin borcu vardı, Peri. Borçlu adam babasının teknesine başka gözle bakar."
+        },
+        "cengo_kanit_replik": {
+          "kiralayan_balikci": {"i": "normal", "yuz": "peri.kas"},
+          "kilit_saglam": {"i": "kas", "yuz": "peri.kas"},
+          "serkan_borc": {"i": "normal", "yuz": "peri.utanmis"}
+        }
       },
       "anahtarlar": {
         "bebek_yonu": ["Bebek", "kuzey"],
@@ -2958,7 +4030,7 @@
       "giris": [
         {
           "kosul": "varsayilan",
-          "metin": "Karaköy'deki Susam Pastanesi bir pazar gecesi soyuldu. Kurucusu Nadide Hanım: arka cam kırık, kasa açık, hafta sonu hasılatı gitmiş; sigortaya 720.000 ₺ bildirilmiş, eksper ödemeyi durdurmuş. Eksper müdür Kenan'dan, dükkânı yöneten Ferruh tezgâhtar Gizem'den şüpheleniyor. Ücret kırk bin, hırsız bulununca.",
+          "metin": "Karaköy'deki Susam Pastanesi bir pazar gecesi soyuldu. Kurucusu Nadide Hanım: arka cam kırık, kasa açık, hafta sonu hasılatı gitmiş; sigortaya 720.000 ₺ bildirilmiş, eksper ödemeyi durdurmuş. Eksper müdür Kenan'dan, dükkânı yöneten Ferruh tezgâhtar Gizem'den şüpheleniyor. Ücret elli bin, hırsız bulununca.",
           "acilan": ["susam_soyuldu", "gizem_kapatti", "kenan_acti"]
         }
       ],
@@ -3850,7 +4922,7 @@
           ["kenan_deneme", "gizem_foto"],
           ["kenan_deneme", "borc_elden"]
         ],
-        "ucret": {"dogru": 40000, "zayif": 40000, "yanlis": 40000},
+        "ucret": {"dogru": 50000, "zayif": 50000, "yanlis": 50000},
         "giris_grup": "Nadide Hanım'ın anlattıkları",
         "cozum": {
           "yollar": [
@@ -4071,7 +5143,7 @@
             {
               "k": "peri",
               "i": "kas",
-              "m": "Kısa bir mola. Gelelim işe: ücretimiz kırk bin lira.",
+              "m": "Kısa bir mola. Gelelim işe: ücretimiz elli bin lira.",
               "gir": "nadide",
               "kime": "nadide",
               "ekran": "peri+nadide",
@@ -4080,7 +5152,7 @@
             {
               "k": "nadide",
               "i": "normal",
-              "m": "Kabul. Kırk bini hırsızı bulduğunuzda öderim.",
+              "m": "Kabul. Elli bini hırsızı bulduğunuzda öderim.",
               "kime": "peri",
               "ekran": "peri+nadide",
               "yuz": "peri.kas"
@@ -4843,7 +5915,7 @@
       "giris": [
         {
           "kosul": "varsayilan",
-          "metin": "Cihangir'de kırk yıldır kahve falı bakan Feraye Hanım'ın müşterilerine onun fal sözüyle başlayan şantaj mesajları geliyor. Yaşam koçu Tarık Bey onu sokakta şantajcı ilan etti. Feraye eski çırağı Rana'dan da Tarık'ın kendisinden de şüpheleniyor. Ücret kırk bin, şantajcı bulununca.",
+          "metin": "Cihangir'de kırk yıldır kahve falı bakan Feraye Hanım'ın müşterilerine onun fal sözüyle başlayan şantaj mesajları geliyor. Yaşam koçu Tarık Bey onu sokakta şantajcı ilan etti. Feraye eski çırağı Rana'dan da Tarık'ın kendisinden de şüpheleniyor. Ücret elli bin, şantajcı bulununca.",
           "acilan": ["santaj_mesaji", "rana_bilir", "rana_giremez", "tarik_sucladi"]
         }
       ],
@@ -5682,7 +6754,7 @@
           ["tarik_sir", "mesaj_cumle"],
           ["tarik_sir", "sebnem_aksam"]
         ],
-        "ucret": {"dogru": 40000, "zayif": 40000, "yanlis": 40000},
+        "ucret": {"dogru": 50000, "zayif": 50000, "yanlis": 50000},
         "giris_grup": "Feraye Hanım'ın anlattıkları",
         "cozum": {
           "yollar": [
@@ -5948,7 +7020,7 @@
             {
               "k": "peri",
               "i": "normal",
-              "m": "Gelelim işe. Ücretimiz kırk bin lira; şantajcıyı bulduğumuzda ödersiniz.",
+              "m": "Gelelim işe. Ücretimiz elli bin lira; şantajcıyı bulduğumuzda ödersiniz.",
               "gir": "feraye",
               "kime": "feraye",
               "ekran": "peri+feraye",
@@ -5957,7 +7029,7 @@
             {
               "k": "feraye",
               "i": "normal",
-              "m": "Kırk bin, tamam. Üstüne bir fal da benden, bedava.",
+              "m": "Elli bin, tamam. Üstüne bir fal da benden, bedava.",
               "kime": "peri",
               "ekran": "peri+feraye",
               "yuz": "peri.normal"
@@ -6717,7 +7789,7 @@
       "giris": [
         {
           "kosul": "varsayilan",
-          "metin": "Antikacı Muammer Bey'in değerli çalar cep saati Kadıköy vapurunda, o lavabodayken çantası ikiziyle değiştirilerek çalındı. Çayı döken çaycı Kadir'den ve saati iki kez isteyen koleksiyoncu Nedim Bey'den şüpheleniyor. Ücret kırk bin, saat bulununca.",
+          "metin": "Antikacı Muammer Bey'in değerli çalar cep saati Kadıköy vapurunda, o lavabodayken çantası ikiziyle değiştirilerek çalındı. Çayı döken çaycı Kadir'den ve saati iki kez isteyen koleksiyoncu Nedim Bey'den şüpheleniyor. Ücret elli bin, saat bulununca.",
           "acilan": ["saat_degisti", "kadir_dokdu", "nedim_istedi"]
         }
       ],
@@ -7671,7 +8743,7 @@
           ["kolek_kasada", "vapur_arandi"],
           ["kolek_kasada", "usta_uc"]
         ],
-        "ucret": {"dogru": 40000, "zayif": 40000, "yanlis": 40000},
+        "ucret": {"dogru": 50000, "zayif": 50000, "yanlis": 50000},
         "giris_grup": "Muammer Bey'in anlattıkları",
         "cozum": {
           "yollar": [
@@ -7937,14 +9009,14 @@
             {
               "k": "peri",
               "i": "normal",
-              "m": "Ücretimiz kırk bin lira. Saati bulduğumuzda ödersiniz.",
+              "m": "Ücretimiz elli bin lira. Saati bulduğumuzda ödersiniz.",
               "ekran": "peri+muammer",
               "yuz": "muammer.normal"
             },
             {
               "k": "muammer",
               "i": "normal",
-              "m": "Saat geri gelirse kırk bin, az bile.",
+              "m": "Saat geri gelirse elli bin, az bile.",
               "kime": "peri",
               "ekran": "peri+muammer",
               "yuz": "peri.normal"
@@ -8710,7 +9782,7 @@
       "giris": [
         {
           "kosul": "varsayilan",
-          "metin": "Cengo'nun kızı Eylül büroya geldi: annesi Gamze'nin düğününü üç isimsiz mektup bozmak üzere. Gamze mektupları Cengo'nun yazdığını, damat Haldun Bey eski eşi Jale Hanım'ın yazdığını düşünüyor. Eylül, Gizem'le hemen anlaştı; Peri'yi kıskandı. Ücret kırk bin, Haldun Bey ödüyor.",
+          "metin": "Cengo'nun kızı Eylül büroya geldi: annesi Gamze'nin düğününü üç isimsiz mektup bozmak üzere. Gamze mektupları Cengo'nun yazdığını, damat Haldun Bey eski eşi Jale Hanım'ın yazdığını düşünüyor. Eylül, Gizem'le hemen anlaştı; Peri'yi kıskandı. Ücret elli bin, Haldun Bey ödüyor.",
           "acilan": ["mektup_geldi", "cengo_suphe", "jale_suphe"]
         }
       ],
@@ -9749,7 +10821,7 @@
           ["jale_siparis", "prova_torba"],
           ["jale_siparis", "kalip_kagit"]
         ],
-        "ucret": {"dogru": 40000, "zayif": 40000, "yanlis": 40000},
+        "ucret": {"dogru": 50000, "zayif": 50000, "yanlis": 50000},
         "giris_grup": "Eylül'ün anlattıkları",
         "cozum": {
           "yollar": [
@@ -10156,7 +11228,7 @@
             {
               "k": "peri",
               "i": "normal",
-              "m": "Ücretimiz kırk bin lira. İş bitince ödenir.",
+              "m": "Ücretimiz elli bin lira. İş bitince ödenir.",
               "kime": "eylul",
               "ekran": "peri+eylul",
               "yuz": "eylul.normal"

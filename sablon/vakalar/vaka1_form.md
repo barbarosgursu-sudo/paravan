@@ -32,7 +32,7 @@ V1 sezonun ilk vakasıdır: sonraki vakalar ondan ayrışmak üzere yazıldı. B
 | Vaka | 1 — Kayıp Tekne |
 | Tip | Bilmece |
 | İpucu / hak | 5 / 4 (YAPI-5: Vaka 1'e özel; ilk vaka, oyuncu öğreniyor). 3 hakla da doğru yol var (İskele + Serkan). |
-| Vaka ücreti | 35.000 ₺ (Rıza Reis öder; **kesinti yok** — YAPI-32) |
+| Vaka ücreti | 50.000 ₺ (Rıza Reis öder; **kesinti yok** — YAPI-32) |
 
 ## 2. Gerçek *(oyuncuya gösterilmez)*
 
@@ -93,7 +93,7 @@ Peri temel sette, kırmızı mantoda; Cengo temel sette.
   - **Kemal'den şüpheleniyor, sebebiyle:** yan bağlamadaki balıkçı; yirmi yıldır Rıza'nın bağlama yerine göz diker. Geçen hafta iskelede yer yüzünden kavga ettiler, Kemal yakasına yapıştı. "Tekne yoksa yer boşalır; yer boşalırsa Kemal'e kalır."
   - Bir oğlu var, Serkan; dükkânı batmış. Giderken: "Oğlum Serkan'a söylemeyin. Zaten derdi başından aşkın, üzülür." *(Serkan'ın adı burada duyulur; şüpheli olarak değil.)*
 - **Adı anılan şüpheli:** Kemal Reis.
-- **Ücret konuşması:** Peri: "Otuz beş bin." Rıza yutkunur: "Tekne dönünce öderim." Cengo (Rıza'ya, alçak sesle): "Merak etme reis, ben bedavaya çalışıyorum." *(Açılışın "alacağım" şakasına bağlanır.)* Ücret sonda, kesintisiz ödenir.
+- **Ücret konuşması:** Peri: "Elli bin." Rıza yutkunur: "Tekne dönünce öderim." Cengo (Rıza'ya, alçak sesle): "Merak etme reis, ben bedavaya çalışıyorum." *(Açılışın "alacağım" şakasına bağlanır.)* Ücret sonda, kesintisiz ödenir.
 - **Çekicilik anı:** Peri mantoyu çıkarıp askıya asar; krem saten bluz ve kalem etek. Rıza gözünü kaçırır: "Kızım, sen o yarışmadaki değil misin?" Peri: "Güzellik yarışması. Kraliçeydim." Rıza: "Ben yemek yarışması sandım." *(tekrar eden şaka 1'in ilk basamağı)*
 - **Peri–Cengo atışması (TON-11):** Cengo: "Yarışmayı hatırlayan son seyirci de bulundu." + camdaki "Dedektif" yazısı ("Üç aydır geliyorum, hiç bakmadım").
 - **Nasıl bitiyor:** İş kabul. Konuşma sahnesinde plan: Peri kayıt ve dilekçe ister, Cengo çaycıyı önerir ("Bana üç bardak çay borcu var"). İlk gidilecek yer Karaköy iskelesi.
@@ -165,7 +165,7 @@ Peri 2 (İskele, Bebek), Cengo 2 (Çaycı, Set sorumlusu), ortak 1 (Serkan). *İ
 
 **Zayıf kanıtlar:** her çiftin tek yarısı; ayrıca serkan_anahtar_inkar, bebek_yonu, set_teknesi.
 
-**Kim yaptı?'da ekranda:** Kemal her zaman (girişte anılır); Serkan her zaman (girişte adı duyulur); Tuba 3. ipucundan sonra.
+**Kim yaptı?'da ekranda** (BILGI-12: adının geçmesi yetmez): Kemal her zaman (Rıza girişte suçluyor); Serkan, onunla konuşunca (5) ya da zincirin anahtarla açıldığı anlaşılınca (2: "O evde kim oturuyor?" "Bir oğlu var, Serkan."); Tuba 3. ipucundan sonra. Her 4'lü seçimde 2 ya da 5 vardır; hakkını bitiren her oyuncu Serkan'ı görür.
 
 ## 8. Defter cümleleri *(suçluyu söylemez — BILGI-6)*
 
@@ -198,7 +198,7 @@ Peri 2 (İskele, Bebek), Cengo 2 (Çaycı, Set sorumlusu), ortak 1 (Serkan). *İ
   - **Yollar** (sade dille): "Zincir anahtarla açılmıştı; kiralayan Karaköylü bir balıkçıydı." · "Kiralayan Karaköylü bir balıkçıydı; Serkan'ın cumaya borcu vardı." · "Zincir anahtarla açılmıştı; Serkan'ın cumaya borcu vardı."
   - **MASUM kemal:** "Kemal Reis masumdu: Nazlı'yı Rıza Reis'in oğlu götürmüştü. Kemal o gece görmüş, Rıza'yla kavgalı olduğu için susmuştu."
   - **MASUM tuba:** "Tuba masumdu: tekneyi 'sahibiyim' diyen birinden kiralamıştı. Hırsız değil, kandırılmıştı."
-- **Ücret:** her sonuçta 35.000 ₺; `## ucret` bölümü silinir, kademeler eşit (YAPI-32).
+- **Ücret:** her sonuçta 50.000 ₺; `## ucret` bölümü silinir, kademeler eşit (YAPI-32).
 
 **Cengo'nun söylenmeyen kanıt satırları** (büroda; `## cengo_kanit` — YAPI-25; her satır yalnız kendi kanıtını anar):
 
@@ -259,9 +259,9 @@ Peri 2 (İskele, Bebek), Cengo 2 (Çaycı, Set sorumlusu), ortak 1 (Serkan). *İ
 
 **Sahne (her yolda):** Büro, aynı akşam; iskelenin ışıkları yanmış. Koridor: Peri anahtarı kilide sokar, olmaz. "Bu kapı beni hiç sevmedi." Cengo: "Kapı kimseyi sevmez. Kilit sever." Cengo teliyle kilitler (D1).
 
-- **Bağ düşükse (0 ve altı):** Cengo teli kilitte bırakır, Peri'ye uzatmaz: "Lazım olursa." Peri almaz; Cengo dönünce kilitten çekip kendi cebine koyar.
+- **Bağ düşükse (0 ve altı):** Cengo teli kilitte bırakır, Peri'ye uzatmaz: "Lazım olursa." Peri almaz; Cengo dönünce kilitten çekip Peri görmeden onun mantosunun cebine koyar (son satırda tel Peri'nin cebinde).
 - **Bağ yüksekse (+1 ve üstü):** Cengo teli Peri'nin avucuna koyar, eli bir an kalır. Peri: "Ben hırsız değilim. Kilit kurcalamam." Cengo: "Biliyorum. Cebinde dursun." Peri teli mantosunun cebine koyar.
-- **Son (her yolda):** Peri: "Yarın kaçta geliyorsunuz?" Cengo: "Ben pazartesileri geliyordum." Peri: "Yarın gelin." Cengo: "Maaş?" Peri: "Alacağınıza yazılır." Cengo: "Yazılsın." (şaka 2'nin sonu)
+- **Son (her yolda):** Peri: "Yarın kaçta geliyorsunuz?" Cengo: "Yedi yıldır hiç gelmedim, Peri. Bugün geldim, o kadar." Peri: "Yarın da gelin." *(Açılışla uyum: Cengo büroya ilk kez bugün geldi; eski "Üç aydır geliyorum" ve "pazartesileri geliyordum" sözleri açılışla çelişiyordu.)* Cengo: "Maaş?" Peri: "Alacağınıza yazılır." Cengo: "Yazılsın." (şaka 2'nin sonu)
 
 *(Peri Cengo'ya "siz" der; Cengo Peri'ye hep "sen" der.)*
 
@@ -319,7 +319,7 @@ Hangi resmin yeniden üretileceği Oğuz Bey'in kararı (❓ 1). Yeniden üretil
 
 | tutar | ne | dayanak |
 |---|---|---|
-| 35.000 ₺ | vaka ücreti (Rıza öder; kesinti yok) | İstanbul'da 2 kişilik haftalık takip ≈ 75.000 ₺ (Milliyet, 2026); net asgari ücret 28.075 ₺ |
+| 50.000 ₺ | vaka ücreti (Rıza öder; kesinti yok; bütün vakalarda aynı — YAPI-32) | İstanbul'da 2 kişilik haftalık takip ≈ 75.000 ₺ (Milliyet, 2026); net asgari ücret 28.075 ₺ |
 | 35.000 ₺/gün, 3 gün | sete tekne kirası (metinde "günü otuz beş bin") | tahmin; yat kiralama bunun birkaç katı |
 | ~100.000 ₺ | Serkan'ın borcu ("yüz bine yakın") | tahmin: birkaç aylık dükkân kirası + veresiye; üç günlük kira (105.000 ₺) kapatır |
 | 10.000 ₺ | yapımcının ödediği sus payı | hikâye içi; bir yapım için küçük, ücretin altında |

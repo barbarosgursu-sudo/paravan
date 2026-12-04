@@ -18,7 +18,7 @@ ailesi değil: kurucu ortak. Suçlu ona yıllarca güvenilmiş ortak.
 | Vaka | 3 — Simit Soygunu |
 | Tip | Bilmece |
 | İpucu / hak | 6 / 3 (+1 reklam) |
-| Vaka ücreti | 40.000 ₺ |
+| Vaka ücreti | 50.000 ₺ |
 | Süre hedefi | 15–25 dakika |
 
 ## 2. Gerçek *(oyuncuya gösterilmez)*
@@ -59,7 +59,7 @@ ailesi değil: kurucu ortak. Suçlu ona yıllarca güvenilmiş ortak.
   - **Ferruh** tezgâhtar **Gizem**'den şüpheleniyor: pazar akşamı dükkânı o kapatmış, anahtar onda. Eksper ise Kenan'dan: kasayı müdür bilir.
   - Nadide: "Ferruh'a on beş yıldır güvenirim. Ama o kıza da inanmam. Kenan'a da."
 - **Adı anılan şüpheliler:** Gizem, Kenan. (Ferruh müşterinin güvendiği adam olarak anılır, suçlanmaz.)
-- **Ücret konuşması:** Peri: "Kırk bin." Nadide: "Kırk bin. Hırsız bulununca." Cengo: "Simitle ödenebiliyor mu?" Nadide: "Senin defterin ayrı, oğlum."
+- **Ücret konuşması:** Peri: "Elli bin." Nadide: "Elli bin. Hırsız bulununca." Cengo: "Simitle ödenebiliyor mu?" Nadide: "Senin defterin ayrı, oğlum."
 - **Çekicilik anı / espri (birlikte):** ✅ Peri dedektifliğin havasına girmiş: **kitaba göre dedektif kılığında** — bej trençkot, eşarp, iri güneş gözlüğü. "Dedektif iz sürerken tanınmaz." Cengo: "Film setinden mi geldin?" Peri: "Kılık bu. Kitapta yazıyor." Nadide kapıdan girer girmez: "Peri Hanım! Ben sizin eski hayranınızım." Peri (gözlüğün arkasından, gizli görevde): "Ben o değilim." Nadide: "Tabii, tabii." Cengo (Peri'ye): "Kılık işe yaradı." *(Şaka tanınmada değil, Peri'nin boşuna saklanmasında; V1–V2'deki "siz o değil misiniz?" tekrar edilmez. "Tabii, tabii" vaka boyunca döner, her ağızda kendi sesiyle: A'da Ferruh "Tabii efendim, tabii", C'de Gizem "Tabii, tatlım". Nadide girişte afişten söz etmez — afiş A'da sürpriz.)* Büro sıcak; Peri trençkotun kemerini çözer, bacak bacak üstüne atar: altında dar siyah elbise. Nadide hayranlıkla bakar. Cengo: "Gizli görev bitti mi?" Peri: "Mola."
 - **Cengo'nun Gizem'i tanıması:** Cengo: "Gizem'i tanırım. Bana veresiye yazar." Peri ona bakar: "Ne kadar?" Cengo: "Gizem'e göre değişiyor." *(İlk kıskançlık kıvılcımı; Gizem henüz ekranda yok.)*
 - **Nasıl bitiyor:** İş kabul; ilk yer Susam'ın merkezi (Ferruh gezdirecek).
@@ -269,7 +269,7 @@ Para çuvaldan çıktı; 480.000 ₺ Susam'ın kendi parası. Soru, sigortaya ne
 
 | tutar | ne | dayanak |
 |---|---|---|
-| 40.000 ₺ | vaka ücreti | V1 35.000 (yoksul müşteri), V2 50.000 (zengin, acil); orta hâlli esnaf, 2 gün |
+| 50.000 ₺ | vaka ücreti | bütün vakalarda aynı (YAPI-32, 4 Aralık 2026) |
 | 720.000 ₺ | sigortaya bildirilen hafta sonu hasılatı (cuma–pazar, 4 dükkân) | **tahmin:** dükkân başına günde ~60.000 ₺ (simit 30 ₺, Eylül 2026; çay, pasta; kalabalık Karaköy merkezi) × 4 × 3 |
 | 240.000 ₺ | cuma hasılatı = elden ödenen un borcu | aynı hesap, bir gün |
 | 480.000 ₺ | kasadaki gerçek para (cumartesi + pazar), un çuvalında | aynı hesap, iki gün |

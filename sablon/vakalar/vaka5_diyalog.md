@@ -25,7 +25,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ## sahne giris
 ⚙ arka: A72 · figurler: peri, cengo · set: ipek · cset: balikci
 ⚙ akış: Büro, sabah. Peri masada hırkasıyla, Cengo pencerede iskeleyi seyrediyor. Muammer kapıdan girer, elinde kadife kutu. Çekicilik anı şüphelilerden sonra: Peri pencereyi açıp hırkasını çıkarır.
-⚙ K17: büro, en az 15 satır (kural 5c), şüpheli (Kadir, Nedim) anılıyor, Selim suçlanmadan anılıyor, ücret kırk bin; ipucu bilgisi yok (saati kime gösterdiği, üst güvertede kaç kişi olduğu, vapurun arandığı, çantanın ustası, saatin nereden alındığı).
+⚙ K17: büro, en az 15 satır (kural 5c), şüpheli (Kadir, Nedim) anılıyor, Selim suçlanmadan anılıyor, ücret elli bin; ipucu bilgisi yok (saati kime gösterdiği, üst güvertede kaç kişi olduğu, vapurun arandığı, çantanın ustası, saatin nereden alındığı).
 
 *Sabah. Büro. Peri masada; ince bir hırkanın altında zümrüt yeşili bir elbise. Cengo pencereden iskeleyi seyrediyor.* {ekran: peri+cengo, yuz: peri.normal+cengo.normal}
 *Kapı çalınıyor. İçeri bordo kadife ceketli, fönlü saçlı, kalın bıyıklı bir bey giriyor; elinde kadife bir kutu.* {gir: muammer, gi: kutu, ekran: muammer}
@@ -55,8 +55,8 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 *Peri kalkıp pencereyi açıyor; içeri iskelenin rüzgârı doluyor. Hırkasını çıkarıp sandalyenin arkasına asıyor: altında askılı, zümrüt yeşili ince ipek bir elbise.* {kare: K79, set: ipek_acik}
 **MUAMMER [normal]:** Siz de iyi korunmuşsunuz, hanımefendi. Bu ipek çok iyi bir dönemden kalma. {gir: muammer, kime: peri, ekran: peri+muammer, yuz: peri.merakli}
 **PERİ [kas]:** Ben antika değilim, Muammer Bey. {ekran: peri+muammer, yuz: muammer.normal}
-**PERİ [normal]:** Ücretimiz kırk bin lira. Saati bulduğumuzda ödersiniz. {ekran: peri+muammer, yuz: muammer.normal}
-**MUAMMER [normal]:** Saat geri gelirse kırk bin, az bile. {kime: peri, ekran: peri+muammer, yuz: peri.normal}
+**PERİ [normal]:** Ücretimiz elli bin lira. Saati bulduğumuzda ödersiniz. {ekran: peri+muammer, yuz: muammer.normal}
+**MUAMMER [normal]:** Saat geri gelirse elli bin, az bile. {kime: peri, ekran: peri+muammer, yuz: peri.normal}
 **CENGO [gulen]:** O zaman bugün vapurda bir Boğaz gezintisi yapacağız, Peri. Simit de alırız. {kime: peri, ekran: peri+cengo, yuz: peri.normal}
 **PERİ [kas]:** Ben vapura binmem, Cengo. Beni deniz tutar. {ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [gulen]:** İskele pencerenin dibinde, Peri. {ekran: peri+cengo, yuz: peri.kas}

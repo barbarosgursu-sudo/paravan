@@ -40,8 +40,8 @@ metnin andığı nesne görünüyor mu?* Adı geçen her kişi o satırda ekrand
 **NADİDE [normal]:** İkisinden de şüphelenmem. Dükkânımı bilirim: unu kırk yıldır Rüstem'den alırım, bir kuruş borcumuz olmadı. {ekran: peri+nadide, yuz: peri.kas}
 *Büro sıcak. Peri trençkotun kemerini çözüp bacak bacak üstüne atıyor; altında dar siyah bir elbise. Nadide Hanım hayranlıkla bakıyor.* {kare: K36, set: trenckot_acik}
 **CENGO [gulen]:** Trençkotu açtın. Gizli görev bitti mi? {kime: peri, ekran: peri+cengo, yuz: peri.kas}
-**PERİ [kas]:** Kısa bir mola. Gelelim işe: ücretimiz kırk bin lira. {gir: nadide, kime: nadide, ekran: peri+nadide, yuz: nadide.normal}
-**NADİDE [normal]:** Kabul. Kırk bini hırsızı bulduğunuzda öderim. {kime: peri, ekran: peri+nadide, yuz: peri.kas}
+**PERİ [kas]:** Kısa bir mola. Gelelim işe: ücretimiz elli bin lira. {gir: nadide, kime: nadide, ekran: peri+nadide, yuz: nadide.normal}
+**NADİDE [normal]:** Kabul. Elli bini hırsızı bulduğunuzda öderim. {kime: peri, ekran: peri+nadide, yuz: peri.kas}
 **CENGO [kas]:** Bir kısmını simitle ödeseniz olmaz mı? Ben dükkânınızın müdavimiyim. {ekran: cengo+nadide, yuz: nadide.normal}
 **NADİDE [normal]:** Seni tanırım oğlum. Dükkânda veresiye defterin var; o borcun ayrı. {kime: cengo, ekran: cengo+nadide, yuz: cengo.kas}
 **PERİ [normal]:** Anlaştık. İşe soygunun olduğu yerden, dükkândan başlarız. {ekran: peri+nadide, yuz: nadide.normal}

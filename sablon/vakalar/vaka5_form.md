@@ -22,7 +22,7 @@ ikiziyle değişti, kutuda kopya saat var; müşteri hırsızlığı ancak alıc
 | Vaka | 5 — Vapur |
 | Tip | Bilmece |
 | İpucu / hak | 6 / 3 (+1 reklam) |
-| Vaka ücreti | 40.000 ₺ |
+| Vaka ücreti | 50.000 ₺ |
 | Süre hedefi | 15–25 dakika |
 
 ## 2. Gerçek *(oyuncuya gösterilmez)*
@@ -84,7 +84,7 @@ Selim kurar; Muammer bunu ona sormadan kurmuştu, Selim çalacağını bilmiyor.
     vapurdaydı. Tesadüf mü?"
   - "Tamircim **Selim** de vapurdaydı; deniz tutar onu, bütün yol üst güvertede hava aldı." *(Selim suçlanmadan anılır.)*
 - **Adı anılan şüpheliler:** Kadir, Nedim Bey.
-- **Ücret konuşması:** Peri: "Kırk bin. İş bitince." Muammer: "Saat dönerse kırk bin, az bile."
+- **Ücret konuşması:** Peri: "Elli bin. İş bitince." Muammer: "Saat dönerse elli bin, az bile."
 - **Çekicilik anı:** Peri vapurdan iner gibi rüzgârlı bir pencerenin önünde: zümrüt yeşili ince ipek elbise, topuklu;
   Muammer onu bir antikayı süzer gibi süzer: "Siz de iyi korunmuşsunuz, hanımefendi." Peri: "Ben antika değilim."
 - **Espri (Peri–Cengo):** Cengo: "Vapura bineceğiz." Peri: "Ben vapura binmem. Deniz tutar." Cengo: "İskele pencerenin
@@ -337,7 +337,7 @@ saat onun elinde. Soru: saate (başkasına verilmiş bir hediye) ve Selim'e ne o
 
 | tutar | ne | dayanak |
 |---|---|---|
-| 40.000 ₺ | vaka ücreti | V3–V4 ile aynı; antikacı, büyük satış |
+| 50.000 ₺ | vaka ücreti | bütün vakalarda aynı (YAPI-32, 4 Aralık 2026) |
 | 400.000 ₺ | alıcının saate verdiği | Osmanlı pazarı için yapılmış saatler Türkiye müzayedelerinde ~100.000 ₺ (1908 tarihli saat, 100.800 ₺) ile 1 milyon ₺ üstü (tuğralı altın cep saati iddiası) arasında; çalar ve alaturka rakamlı iyi bir parça için orta değer. Kontrol 11 Kasım 2026 |
 | 30.000 ₺ | Muammer'in hurdacıya ödediği | değerinin çok altında (bilerek) |
 | 750 ₺ | kopya saat | yeni üretim süs cep saati, çarşı fiyatı (~500–1.500 ₺; tahmin, kaynak bulunamadı) |

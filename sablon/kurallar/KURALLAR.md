@@ -911,6 +911,7 @@ Eski kural kitabı 24; sahibinin kararı, 16 Kasım 2026 (sebep: kasa yalnız bi
 Eski kural kitabı 25.
 - Ücret girişte konuşulabilir (tutar fiyat tablosundan, formda "Vaka ücreti: fiyat tablosundan"); ekranda rakam olarak tutulmaz; sonda ödendiği sahnede söylenebilir.
 - **Müşteri girişte söylediği ücreti öder; kesinti yoktur** (16 Kasım 2026, sahibinin kararı — kasa kalktı, kesintinin anlamı kalmadı): sonuç metninde "beş bin kesti" gibi satır yazılmaz, `## ucret` bölümü yazılmaz (`arac_diyalog.js`'te isteğe bağlı), verideki ücret kademeleri eşittir (`kim_yapti.ucret`: dogru = zayif = yanlis), `kesinti` yok.
+- **Ücret bütün vakalarda aynıdır: 50.000 ₺** (4 Aralık 2026, Oğuz Bey'in kararı). V1, V3–V6 bu tarihte 50.000'e çekildi (V1 35.000, V3–V6 40.000'di).
 - Sus payı / prim (kesinti değil) kaldı.
 - V6 ve V7'de uygulandı (V6: "kendisi söylesin" SONUÇ → Haldun ücreti ödedi; "Cengo'ya bırak" SONUÇ'tan "Haldun ad duymadığı için beş bin kesti." silindi; iki ÖNİZLEME'den "₺ keser" çıktı). **V1–V5'teki kesinti metinleri bilerek bırakıldı**; yeniden geçirilirken `## ucret` silinir, kademeler eşitlenir.
 - Zayıf ya da yanlış suçlamanın bedeli: sahnede duyulur ve Cengo söylenmeyen doğru kanıtı söyler (YAPI-21, YAPI-25).

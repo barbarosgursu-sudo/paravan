@@ -26,7 +26,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ## sahne giris
 ⚙ arka: A6 · figurler: peri, cengo · set: mesai · cset: utulu
 ⚙ akış: Büro, öğleden sonra. Peri ayakları masada. Cengo ütülü gömlekle girer. Çekicilik anı (Eylül gelmeden), Peri masasına döner, kapı çalar, Eylül girer. Gizem çay ocağından tepsiyle gelir. Eylül sonunda Gizem'le çıkar.
-⚙ K17: büro, en az 15 satır (kural 5c), şüpheliler (Cengo, Jale) anılıyor, Müzeyyen suçlanmadan anılıyor, ücret kırk bin; ipucu bilgisi yok (sofrada kim vardı, Eylül'ün mesajı, bank, elbise kılıfını kim tuttu, sipariş günü, kalıp kâğıdı, "herkes öğrenecek" sözü).
+⚙ K17: büro, en az 15 satır (kural 5c), şüpheliler (Cengo, Jale) anılıyor, Müzeyyen suçlanmadan anılıyor, ücret elli bin; ipucu bilgisi yok (sofrada kim vardı, Eylül'ün mesajı, bank, elbise kılıfını kim tuttu, sipariş günü, kalıp kâğıdı, "herkes öğrenecek" sözü).
 
 *Öğleden sonra. Büro. Peri ayakları masada, bir dergi okuyor: dar bir kot, belde düğümlü beyaz bir gömlek, at kuyruğu.* {gizle: cengo, kare: K115}
 *Cengo kapının önünde duruyor: kolalı, ütülü açık mavi bir gömlek, taranmış saç, cilalı ayakkabı.* {gir: cengo, kare: K119}
@@ -77,7 +77,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **PERİ [merakli]:** O bileklik hep bileğinde, Cengo. Hep soracaktım. {kare: D19}
 **EYLÜL [sevincli]:** Ben yaptım! Yedi yaşındayken. Hâlâ takıyorsun, baba! {gir: eylul, kime: cengo, ekran: cengo+eylul, yuz: cengo.normal}
 **EYLÜL [normal]:** Parayı Haldun amca ödeyecek. "Kim yazdıysa bulsunlar, ne isterlerse veririm" dedi. {kime: peri, ekran: peri+eylul, yuz: peri.merakli}
-**PERİ [normal]:** Ücretimiz kırk bin lira. İş bitince ödenir. {kime: eylul, ekran: peri+eylul, yuz: eylul.normal}
+**PERİ [normal]:** Ücretimiz elli bin lira. İş bitince ödenir. {kime: eylul, ekran: peri+eylul, yuz: eylul.normal}
 **CENGO [kas]:** Kızımın işinden para alınmaz, Peri. {kime: peri, ekran: peri+cengo, yuz: peri.normal}
 **PERİ [kas]:** Kızından değil, Cengo. Haldun Bey'den. Yarın Üsküdar'dan başlarız. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
 **EYLÜL [kiskanc]:** Babam nereden başlarsak oradan başlarız. {gir: eylul, kime: peri, ekran: peri+eylul, yuz: peri.kas}

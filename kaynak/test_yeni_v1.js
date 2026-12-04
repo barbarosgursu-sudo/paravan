@@ -128,7 +128,9 @@ console.log("\n=== K19 Kim yaptı? ===");
   k("kısa sonucu olmayan karar artık K19 hatası değil (önizleme kalktı)", !hataVar(sessiz(g), "[K19]", "onizleme"));
 }
 {
-  const g = kopya(G); delete v1(g).kim_yapti.kesinti.yanlis;
+  // V1'de kesinti artık yok (YAPI-32, 4 Aralık 2026): eski biçimi kopyada kurup açıklamasını eksik bırak.
+  const g = kopya(G); const ky = v1(g).kim_yapti;
+  ky.ucret = { ...ky.ucret, zayif: ky.ucret.dogru - 1, yanlis: ky.ucret.dogru - 2 }; ky.kesinti = { zayif: "x" };
   k("açıklamasız ücret kesintisi artık K19 hatası değil (kesinti kalktı)", !hataVar(sessiz(g), "[K19]", "kesinti"));
 }
 {

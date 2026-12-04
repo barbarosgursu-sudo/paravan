@@ -25,7 +25,7 @@ karede geçmez. Eylül ipucu sahnelerine ve kovalamacaya girmez; yalnız giriş 
 | Vaka | 6 — İsimsiz Mektuplar |
 | Tip | Bilmece |
 | İpucu / hak | 6 / 3 (+1 reklam) |
-| Vaka ücreti | 40.000 ₺ (Haldun Bey öder) |
+| Vaka ücreti | 50.000 ₺ (Haldun Bey öder) |
 | Süre hedefi | 15–25 dakika |
 
 ## 2. Gerçek *(oyuncuya gösterilmez)*
@@ -110,7 +110,7 @@ karede geçmez. Eylül ipucu sahnelerine ve kovalamacaya girmez; yalnız giriş 
   - Eylül Cengo'nun bileğindeki boncuklu bilekliği görür: "Hâlâ takıyorsun!" (Yedi yaşında yapmış.) Peri ilk kez sorar,
     cevabı Eylül verir. 🟡
 - **Adı anılan şüpheliler:** Cengo (Gamze'nin şüphesi), Jale Hanım (Haldun'un şüphesi).
-- **Ücret konuşması:** Eylül: "Haldun amca ödeyecek; 'kim yazdıysa bulun' dedi." Peri: "Kırk bin. İş bitince." Cengo:
+- **Ücret konuşması:** Eylül: "Haldun amca ödeyecek; 'kim yazdıysa bulun' dedi." Peri: "Elli bin. İş bitince." Cengo:
   "Kızımın işinden para alınmaz." Peri: "Kızından değil. Haldun Bey'den."
 - **Eylül'ü vapura Gizem götürür:** "Ben bırakırım, iskele dibimizde." Giderken Eylül Gizem'e numarasını verir.
 - **Espri (Peri–Cengo):** Eylül gidince Peri: "Büyük dedektif, ha?" Cengo: "Paravan Dedektiflik'in bordrosundayım. Yalan
@@ -400,7 +400,7 @@ kendi sırrı yüzünden susar (her kararda aynı; yazılmaz).
 
 | tutar | ne | dayanak |
 |---|---|---|
-| 40.000 ₺ | vaka ücreti (Haldun öder) | V3–V5 ile aynı |
+| 50.000 ₺ | vaka ücreti (Haldun öder) | bütün vakalarda aynı (YAPI-32, 4 Aralık 2026) |
 | 10.000 / 20.000 ₺ | Kim yaptı? kesintisi (zayıf / yanlış) | ücretin içinden |
 | 10.000 ₺ | "kendisi söylesin"de Haldun'un kesintisi | hikâye içi |
 | 15.000 ₺ | Müzeyyen'in susma parası | hikâye içi; emekli birikimi; kural 26 (ücretin altında) |

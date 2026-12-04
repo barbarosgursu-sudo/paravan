@@ -23,7 +23,7 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 ## sahne giris
 ⚙ arka: A6 · figurler: peri, cengo · set: kase · cset: deri
 ⚙ akış: Büro, sabah. Peri masada paltosuyla, Cengo içeride. Feraye kapıdan girer. Gizem çay ocağından kahvelerle gelir (girişte ilk kez ekranda), fal anında kalır. Çekicilik anı falın ardından: Peri paltoyu çıkarır.
-⚙ K17: büro, en az 15 satır (üst sınır yok, kural 5c), şüpheli (Rana, Tarık) anılıyor, ücret kırk bin; ipucu bilgisi yok (telefonun çektiği yer, kamera, akşam saati, tarot müşterisi, not).
+⚙ K17: büro, en az 15 satır (üst sınır yok, kural 5c), şüpheli (Rana, Tarık) anılıyor, ücret elli bin; ipucu bilgisi yok (telefonun çektiği yer, kamera, akşam saati, tarot müşterisi, not).
 
 *Sabah. Büro. Peri masada, kaşe paltosu ve kırmızı eşarbıyla. Kapı çalınıyor; Cengo açıyor. İçeri tombul, simsiyah saçlı, mor şallı bir kadın giriyor.* {gir: feraye, gi: normal, ekran: peri+cengo, yuz: peri.normal+cengo.normal}
 **CENGO [gulen]:** Feraye Abla, hoş geldin! Geleceğini haber verince senin boncuğu hemen boynuma taktım. {gir: feraye, kime: feraye, ekran: cengo+feraye, yuz: feraye.normal}
@@ -51,8 +51,8 @@ Sahnede olmayan ya da geçmişte kalan birinden söz serbest (SR-A).
 **GİZEM [kadife4_isveli]:** Bana da bakar mısınız? {gir: gizem, kime: feraye, ekran: gizem+feraye, yuz: feraye.fal}
 **FERAYE [normal]:** Sana bakmaya gerek yok kızım. Kırmızı sana da yakışır. {kime: gizem, ekran: feraye+gizem, yuz: gizem.kadife4_isveli}
 *Gizem fincanları toplayıp çay ocağına dönüyor. Büro ısınmış; Peri paltosunu çıkarıp askıya asıyor. Altında vücudu saran kısa siyah triko bir elbise. Bacak bacak üstüne atıyor.* {kare: K61, set: kase_acik}
-**PERİ [normal]:** Gelelim işe. Ücretimiz kırk bin lira; şantajcıyı bulduğumuzda ödersiniz. {gir: feraye, kime: feraye, ekran: peri+feraye, yuz: feraye.normal}
-**FERAYE [normal]:** Kırk bin, tamam. Üstüne bir fal da benden, bedava. {kime: peri, ekran: peri+feraye, yuz: peri.normal}
+**PERİ [normal]:** Gelelim işe. Ücretimiz elli bin lira; şantajcıyı bulduğumuzda ödersiniz. {gir: feraye, kime: feraye, ekran: peri+feraye, yuz: feraye.normal}
+**FERAYE [normal]:** Elli bin, tamam. Üstüne bir fal da benden, bedava. {kime: peri, ekran: peri+feraye, yuz: peri.normal}
 **PERİ [kas]:** Anlaştık. Ama benim fincanıma bakmayın, ben fala inanmam. {ekran: peri+feraye, yuz: feraye.normal}
 
 ## sahne konusma

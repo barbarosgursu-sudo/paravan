@@ -72,3 +72,99 @@
 - [u] **KOD-73** Şüpheli ve Kim yaptı? yolları
 - [u] **ARAYUZ-36** Deneme reklamı
 - [u] **RAF-108** Bedava vakaların yazımı
+
+## Adım 3 — Diyalog yazılır
+
+- [u] **TON-1** Oyunun özü Peri ile Cengo
+- [u] **TON-4** Hava ve mizah
+- [u] **TON-7** Anlatıcı yok
+- [u] **TON-8** Sahne notu yalnız o an görüleni söyler
+- [u] **TON-9** Anlaşılır replik
+- [u] **TON-10** Giriş uzun ve açıklayıcı yazılır
+- [u] **TON-11** Girişte Peri–Cengo atışması
+- [u] **TON-12** Saat "kala" ile geriye sayılmaz
+- [-] **TON-13** Dördüncü duvar seyrek ve yalnız Cengo
+- [u] **TON-16** Tekrar eden şaka büyür
+- [-] **TON-22** Paravan'ın yasal durumu tekrarlanan espridir
+- [u] **KAR-4** İsimler değişmez
+- [u] **KAR-5** Peri'nin kişiliği
+- [u] **KAR-7** Cengo'nun kişiliği
+- [u] **KAR-8** Atışmanın ekseni ve kuralı
+- [u] **KAR-10** Kavuşmazlar; yakınlık eylemdedir
+- [u] **KAR-11** Her sahnede yan yana
+- [u] **KAR-12** İki taraf da hisseder
+- [u] **KAR-14** Bağın anlamı ve kademeleri
+- [u] **KAR-15** Bağın değeri görünmez
+- [u] **KAR-16** Bağ kapanışta iki hâlde görünür
+- [u] **KAR-17** Sıcaklık onay değildir
+- [u] **KAR-21** Bağ küçük adımlarla değişir ve kırılabilir
+- [u] **KAR-27** Peri (kanon)
+- [u] **KAR-28** Cengo (kanon)
+- [-] **KAR-29** Cengo'nun kızı: Eylül
+- [-] **KAR-30** Eylül'ün ailesi ve V6 çevresi
+- [-] **KAR-31** Avukat
+- [u] **KAR-32** Hilmi Bey
+- [u] **KAR-33** Ev sahibi
+- [-] **KAR-34** Gizem (yan karakter)
+- [u] **KAR-36** Nesneler
+- [-] **SINIR-1** Siyaset yok
+- [-] **SINIR-2** Paravan'ın yasal durumu esprisinin sınırı
+- [u] **SINIR-6** Kesin çizgi: çıplaklık ve cinsel eylem yok
+- [u] **SINIR-7** Reşit olmayan hiç kimse bu çerçeveye girmez
+- [u] **SINIR-8** Kovalamaca: Peri erotik ve gülünç; sahnede acı, tehlike, aşağılanma yok
+- [u] **SINIR-10** Hakaretin yönü yukarıdır
+- [u] **SINIR-11** Mavi Ay'dan yalnız yapı alınır
+- [u] **BILGI-2** Oyun cevabı söylemez
+- [u] **BILGI-3** Girişte yasak olanlar
+- [u] **BILGI-7** Anı özeti yalnız herkesin duyduğunu yazar (eski kural kitabı 21d)
+- [u] **BILGI-13** Kişiyi görünür yapan bağ sahnede söylenir
+- [u] **YAPI-6** Girişin yeri, içeriği ve bitişi
+- [u] **YAPI-12** "Kim neyi biliyor" listesi (B)
+- [u] **YAPI-14** Kim yaptı?'nın üç sonucu
+- [-] **YAPI-15** Kilit açarak bulunan kanıt
+- [u] **YAPI-16** Dört yüzleşme sahnesi
+- [u] **YAPI-17** Panik ve kaçışın somut sebebi
+- [u] **YAPI-18** Yüzleşmenin yeri
+- [u] **YAPI-21** Yanlış/zayıf suçlamanın bedeli sahnede ve o vakada kalır; oyun bitmez
+- [u] **YAPI-23** Karar sahnenin içindedir
+- [u] **YAPI-24** Sonuç sahnede gösterilir
+- [u] **YAPI-25** Cengo söylenmeyen doğru kanıtı söyler
+- [u] **YAPI-30** Kirli seçenek Peri'nin bir derdine çare olur
+- [u] **YAPI-31** Para yalnız hikâyededir (kasa yok)
+- [u] **YAPI-32** Ücret hikâyenin parçasıdır; kesinti yok
+- [u] **YAPI-38** Oyun oyuncuya not vermez
+- [u] **YAPI-40** Cengo'nun yorumu gizli not olmamalı
+- [u] **SUREC-12** Adım 3: Diyalog
+- [u] **SATIR-1** Temel ilke: söylenen görünür, görünen söylenmiş
+- [u] **SATIR-2** Sözleşmenin amacı, kapsamı ve nerede yakalandığı
+- [u] **SATIR-3** SR-A Hitap
+- [u] **SATIR-4** Ekran düzeni ve `kime` işaretleri
+- [u] **SATIR-5** SR-G Konuk konuğa konuşursa ikisi de ekranda
+- [u] **SATIR-6** Figürü olmayan konuşmacı
+- [u] **SATIR-13** SR-F İpucu taşıyan eylem her zaman görünür
+- [?] **SATIR-15** SR-I Yüz satıra uyar; bakışın yönü ve hedefi · NOT: Peri'nin "telefon" ifadesi yüzleşmelerde dinleyen yüz olarak da kullanıldı; resmi var (manto.telefon) ama yeni satırlara uyup uymadığı görselsiz turda/resim adımında bakılacak.
+- [u] **SATIR-16** Dinleyenin yüzü de satıra uyar
+- [u] **SATIR-18** SR-K Karar karesi SONUÇ'u gösterir
+- [u] **SATIR-19** SR-L Mekân ve olay akışı mantıklı
+- [u] **SATIR-20** Adı geçen herkes ekranda (iki yönlü)
+- [u] **SATIR-21** Yeni gelen: `{mekan}`, `{gir, gi}` ve yalnız gelen ekranda
+- [u] **SATIR-22** Sahneden ayrılan ve saklanan kişi
+- [u] **SATIR-23** Mekân ve açı çeşitliliği
+- [u] **SATIR-24** Hareket sahneleri (kovalamaca) kareleri
+- [u] **SATIR-25** Satır → görsel tablosu
+- [u] **SATIR-26** Diyaloğu satır satır yazmak (adım 3)
+- [u] **SATIR-34** İfade sözlüğü (Peri ve Cengo)
+- [?] **SATIR-43** Satır–resim bulgusu o vakanın kendi resmiyle kapanır · NOT: Sahne notları Serkan, Kemal, Çaycı ve set asistanının YENİ görünüşünü anlatıyor; gömülü resimler eski görünüşte. Onay 1'de resim kararı hikâye donunca (adım 8) dendi — o zaman kapanır.
+- [u] **KOD-44** Karar alanları (16 Kasım 2026 düzeni)
+- [u] **KOD-47** Düz metin ile sahne aynı içeriğin iki hâli
+- [u] **KOD-49** Diyaloğa yeni kare eklerken üç yer
+- [u] **KOD-51** Motorun yapamadığı istenmez
+- [u] **KOD-52** Sahne satırı bilgiye göre değişmez
+- [u] **KOD-75** Karar sahnede; Cengo satırları
+- [u] **KOD-77** Kasa yok, tohum yok, tutarlar tabloda
+- [u] **KOD-89** Kim yaptı? kanıtları kısa adla
+- [u] **ARAYUZ-16** Figür yerleşimi
+- [u] **ARAYUZ-22** Seçim dallanmaz
+- [u] **ARAYUZ-28** Telefonda yazı kutusu 4 satır
+- [u] **ARAYUZ-32** Paylaş kartı (vaka)
+- [u] **RAF-65** Dosyanın tamamı

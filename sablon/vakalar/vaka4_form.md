@@ -25,7 +25,7 @@ bilgi üstüne kurulu. Müşteri masum ama temiz değil: kendi küçük hilesi, 
 | Vaka | 4 — Falcı |
 | Tip | Bilmece |
 | İpucu / hak | 6 / 3 (+1 reklam) |
-| Vaka ücreti | 40.000 ₺ |
+| Vaka ücreti | 50.000 ₺ |
 | Süre hedefi | 15–25 dakika |
 
 ## 2. Gerçek *(oyuncuya gösterilmez)*
@@ -84,7 +84,7 @@ bilgi üstüne kurulu. Müşteri masum ama temiz değil: kendi küçük hilesi, 
     ağzımdan düşmesin diye bağırıyor."
   - Kafede herkes ona inanır: "Zerrin de, garson Sadık da." *(Sadık suçlanmadan anılır.)*
 - **Adı anılan şüpheliler:** Rana, Tarık.
-- **Ücret konuşması:** Peri: "Kırk bin. İş bitince." Feraye: "Kırk bin. Üstüne bir de fal, bedava." Peri: "Fala
+- **Ücret konuşması:** Peri: "Elli bin. İş bitince." Feraye: "Elli bin. Üstüne bir de fal, bedava." Peri: "Fala
   inanmam." Feraye: "İnanmayana da çıkar, kızım."
 - **Çekicilik anı:** Peri kaşe paltosunu çıkarıp askıya asar; altında vücudu saran kısa siyah triko elbise; kırmızı
   eşarbını boynunda düzeltir, bacak bacak üstüne atar. Feraye süzer: "Fincana gerek yok, sana bakan her şeyi görür."
@@ -375,7 +375,7 @@ Sadık yakalandı; dolabında 60.000 ₺, cebinde faturasız telefon (üç kurba
 
 | tutar | ne | dayanak |
 |---|---|---|
-| 40.000 ₺ | vaka ücreti | V3 ile aynı: orta hâlli esnaf; Feraye'nin ünü iyi kazandırıyor |
+| 50.000 ₺ | vaka ücreti | bütün vakalarda aynı (YAPI-32, 4 Aralık 2026) |
 | 20.000 ₺ | şantaj başına istenen | hikâye içi; ücretin yarısı, kurbanların ödeyebileceği |
 | 60.000 ₺ | Sadık'ın dolabındaki para (3 kurban) | 3 × 20.000 |
 | 100 ₺ | Sadık'ın not başına aldığı (sahibinin kararı, Onay 2) | bir falın küçük bir payı: Aralık 2025 haberine göre kahve falı 1.000 ₺'ye kadar çıkıyor (İstiklal); eski haberlerde 100–300 ₺. Kontrol 10 Kasım 2026 |
