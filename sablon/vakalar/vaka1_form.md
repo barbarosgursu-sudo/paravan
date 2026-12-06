@@ -300,7 +300,7 @@ Hangi resmin yeniden üretileceği Oğuz Bey'in kararı (❓ 1). Yeniden üretil
 
 **Konukların görünüşü 🟢** (SEZON-19, SEZON-26). **Benzerlik aracı (`node kaynak/arac_benzerlik.js 1`) ilk denemede DURDU:** Kemal Rıza'ya (puan 9), Çaycı V7'deki Şükrü'ye (7), Serkan Cengo'ya (6) benziyordu. Kural gereği görünüş değiştirildi; **şimdi GEÇTİ** (6 aday, havuzdaki 50 karakter).
 
-- **Rıza Reis (70):** değişmez. İri, kare yüz, kır kısa saç, kır bıyık ve sakal, kasket, lacivert yelek; ellerinde ağ izleri.
+- **Rıza Reis (70):** değişmez. İri, kare yüz, kır kısa saç, kır bıyık ve sakal, kasket, lacivert yelek; ellerinde ağ izleri. *Resim benzerliği (6 Aralık 2026):* eski figür Selim'e (V5) 1,57 KALDI (sınır 1,55) — **Oğuz Bey "kalsın"** (kasket + lacivert yelek gözle ayrı; Onay 1'de "değişmez"). Rıza'nın üç resmi yenilenmez.
 - **Serkan (32) — yeni 🟢:** ince, **uzun yüz**, **omuza dökülen dağınık siyah saç**, **ince bıyık** (sakal yok); hardal rengi, yıkanmaktan solmuş dükkân tişörtü, üstünde açık ceket. *Eski konuklardan ayıran:* uzun saç + ince bıyık (Cengo kısa kıvırcık kahve, sakallı; Ercan siyah ama geriye taranmış, bıyıksız).
 - **Kemal Reis (50) — yeni 🟢:** iri, **kemikli yüz**, **kızıl kısa kıvırcık saç, kızıl gür sakal**; **sarı balıkçı muşambası**, altında lastik önlük; elleri bileklerine kadar beyaz boya. *Ayıran:* kızıl saç-sakal + sarı muşamba (Rıza kır, kasketli, lacivert; Fikret siyah at kuyruğu; simitçi V5 kızıl ama genç ve ince).
 - **Tuba (42):** değişmez. Orta boy, oval yüz, koyu kahve topuz, lacivert ceket; elinde üç telefon.
