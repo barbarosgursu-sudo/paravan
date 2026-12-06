@@ -107,7 +107,7 @@
         "serkan": {"ad": "Serkan", "ifadeler": ["normal", "panik"]},
         "tuba": {"ad": "Tuba", "ifadeler": ["normal"]},
         "cayci": {"ad": "Çaycı", "ifadeler": ["normal"]},
-        "kemal": {"ad": "Kemal Reis", "ifadeler": ["normal", "ofkeli", "sokak"]},
+        "kemal": {"ad": "Kemal Reis", "ifadeler": ["normal", "ofkeli", "sokak", "sokak_ofkeli"]},
         "asistan": {"ad": "Set asistanı", "ifadeler": ["normal"]},
         "mujgan": {"ad": "Müjgan Hanım", "ifadeler": ["normal", "kas", "ofkeli"]},
         "defne": {"ad": "Defne", "ifadeler": ["normal", "gergin", "panik", "itiraf", "bardak"]},
@@ -311,6 +311,7 @@
         "K11",
         "K11c",
         "K12",
+        "K12b",
         "K13",
         "K14",
         "K15",
@@ -677,7 +678,7 @@
               "m": "Yarışmayı hatırlayan son seyirci de bulundu, Peri. Yanlış yarışma olsa da.",
               "kime": "peri",
               "ekran": "peri+cengo",
-              "yuz": "peri.sinirli"
+              "yuz": "peri.kas"
             },
             {
               "k": "peri",
@@ -800,7 +801,7 @@
               "m": "Kemal'in teknesi yerinde mi peki?",
               "kime": "riza",
               "ekran": "cengo+riza",
-              "yuz": "riza.ofkeli"
+              "yuz": "riza.normal"
             },
             {
               "k": "riza",
@@ -943,7 +944,7 @@
               "m": "Bana borçlu olanlar kaçmaz konuşur. Ben borçlu olduklarımdan kaçarım.",
               "kime": "peri",
               "ekran": "peri+cengo",
-              "yuz": "peri.sinirli"
+              "yuz": "peri.kas"
             },
             {
               "k": "peri",
@@ -1032,7 +1033,13 @@
               "ekran": "peri+serkan",
               "yuz": "peri.telefon"
             },
-            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+            {
+              "k": "not",
+              "m": "Serkan kepengin önünden fırlayıp koşuyor.",
+              "cik": true,
+              "ekran": "serkan",
+              "yuz": "serkan.panik"
+            }
           ]
         },
         "yuzlesme_zayif": {
@@ -1111,7 +1118,13 @@
               "ekran": "peri+serkan",
               "yuz": "peri.telefon"
             },
-            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+            {
+              "k": "not",
+              "m": "Serkan kepengin önünden fırlayıp koşuyor.",
+              "cik": true,
+              "ekran": "serkan",
+              "yuz": "serkan.panik"
+            }
           ]
         },
         "yuzlesme_kemal": {
@@ -1153,7 +1166,7 @@
             },
             {
               "k": "kemal",
-              "i": "ofkeli",
+              "i": "sokak_ofkeli",
               "m": "Dümende Rıza'nın oğlu vardı. Salı gece yarısı, gözümle gördüm!",
               "ekran": "peri+kemal",
               "yuz": "peri.kas"
@@ -1164,11 +1177,11 @@
               "m": "Gördün de sustun mu, Kemal Reis? Reis sabahtan beri seni suçluyor.",
               "kime": "kemal",
               "ekran": "cengo+kemal",
-              "yuz": "kemal.ofkeli"
+              "yuz": "kemal.sokak_ofkeli"
             },
             {
               "k": "kemal",
-              "i": "ofkeli",
+              "i": "sokak_ofkeli",
               "m": "Rıza'ya mı söyleyecektim? Herkesin önünde yakama yapışan adama mı?",
               "kime": "cengo",
               "ekran": "cengo+kemal",
@@ -1197,7 +1210,13 @@
               "ekran": "peri+serkan",
               "yuz": "peri.telefon"
             },
-            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+            {
+              "k": "not",
+              "m": "Serkan kepengin önünden fırlayıp koşuyor.",
+              "cik": true,
+              "ekran": "serkan",
+              "yuz": "serkan.panik"
+            }
           ]
         },
         "yuzlesme_tuba": {
@@ -1275,7 +1294,13 @@
               "ekran": "peri+serkan",
               "yuz": "peri.telefon"
             },
-            {"k": "not", "m": "Serkan kepengin önünden fırlayıp koşuyor.", "cik": true}
+            {
+              "k": "not",
+              "m": "Serkan kepengin önünden fırlayıp koşuyor.",
+              "cik": true,
+              "ekran": "serkan",
+              "yuz": "serkan.panik"
+            }
           ]
         },
         "kovalamaca": {
@@ -1345,7 +1370,7 @@
             {
               "k": "not",
               "m": "Peri ayağa kalkıyor. Bir şey kıpırdıyor: göğsünün arasına küçük bir istavrit sıkışmış. Peri kıpkırmızı, iki parmağıyla kuyruğundan çekip çıkarıyor.",
-              "cengo": "gulen",
+              "ekran": "peri",
               "peri": "istavrit"
             },
             {
@@ -1373,6 +1398,7 @@
               "k": "not",
               "m": "Peri mantosunu sıkıyor; eteklerinden sular süzülüyor. Saçında tek bir pul kalmış.",
               "set": "manto",
+              "ekran": "peri",
               "peri": "islak"
             }
           ]
@@ -1380,20 +1406,20 @@
         "karar_soru": {
           "arka": "A9",
           "set": "manto",
-          "secim_kare": "K12",
+          "secim_kare": "K12b",
           "figurler": ["peri", "cengo", "serkan"],
           "satirlar": [
             {
               "k": "not",
               "m": "Serkan ıslak rıhtımda, levreklerin arasından doğruluyor. Cengo hâlâ kolundan tutuyor.",
-              "kare": "K12"
+              "kare": "K12b"
             },
             {
               "k": "serkan",
               "i": "panik",
               "m": "Babama söyleyecek misiniz? Söyleyin, ne yapacaksınız?",
               "kime": "peri",
-              "kare": "K12"
+              "kare": "K12b"
             }
           ]
         },
@@ -1402,7 +1428,12 @@
           "set": "manto",
           "figurler": ["peri", "cengo"],
           "satirlar": [
-            {"k": "not", "m": "Aynı akşam. Büro. Pencereden iskelenin ışıkları görünüyor. Cengo kapıya yürüyor."},
+            {
+              "k": "not",
+              "m": "Aynı akşam. Büro. Pencereden iskelenin ışıkları görünüyor. Cengo kapıya yürüyor.",
+              "ekran": "cengo",
+              "cengo": "normal"
+            },
             {
               "k": "not",
               "m": "Koridor. Peri anahtarı kilide sokuyor. Olmuyor. Bir daha deniyor. Olmuyor.",
@@ -1432,7 +1463,10 @@
             {
               "k": "not",
               "m": "Peri teli almıyor. Peri arkasını dönünce Cengo teli kilitten çekiyor, sessizce onun mantosunun cebine koyuyor.",
-              "bag": "dusuk"
+              "bag": "dusuk",
+              "ekran": "peri+cengo",
+              "peri": "normal",
+              "cengo": "normal"
             },
             {
               "k": "not",
@@ -1456,7 +1490,13 @@
               "ekran": "peri+cengo",
               "yuz": "peri.tel"
             },
-            {"k": "not", "m": "Peri teli bir süre tutuyor. Sonra mantosunun cebine koyuyor.", "bag": "yuksek"},
+            {
+              "k": "not",
+              "m": "Peri teli bir süre tutuyor. Sonra mantosunun cebine koyuyor.",
+              "bag": "yuksek",
+              "ekran": "peri",
+              "peri": "tel"
+            },
             {
               "k": "peri",
               "i": "normal",
@@ -1531,7 +1571,8 @@
                 "m": "Çaycı Cengo'yu görünce cebini yokluyor.",
                 "gir": "cayci",
                 "gi": "normal",
-                "ekran": "cengo+cayci"
+                "ekran": "cengo+cayci",
+                "cengo": "normal"
               },
               {
                 "k": "cayci",
@@ -1802,7 +1843,8 @@
                 "m": "Kızıl küt saçlı, iri gözlüklü, boynunda kulaklık bir kız Peri'yi baştan aşağı süzüyor.",
                 "gir": "asistan",
                 "gi": "normal",
-                "ekran": "peri+asistan"
+                "ekran": "peri+asistan",
+                "peri": "kas"
               },
               {
                 "k": "asistan",
@@ -1884,7 +1926,7 @@
                 "m": "Elinde üç telefonla, koyu saçları topuz, bir kadın koşarak geliyor; herkes ona \"Tuba Hanım\" diyor.",
                 "gir": "tuba",
                 "gi": "normal",
-                "ekran": "peri+tuba"
+                "ekran": "tuba"
               },
               {
                 "k": "tuba",

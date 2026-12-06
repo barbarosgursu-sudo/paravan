@@ -221,7 +221,9 @@ function resimDenetle(g) {
   }
   for (const f of kullanilan) {
     if (!poz[f]) B('poz kaydı', f, `vaka${N}_kapi.md → ## poz tablosunda yok (K3, K9, K12, K13 bu kayda bakar)`);
-    if (!yz.has(f)) B('K6', f, 'figür yapay zekâ kesimiyle gömülmemiş (gorseller.json → kesim_yz) — saç/kol arasında zemin kalabilir');
+    // K6 kalsın (6 Aralık 2026, Oğuz Bey): kaynak PNG'si olmayan eski figür (V1: açılışla ortak Peri/Cengo, Rıza, Tuba) sahibinin
+    // "kalsın"ıyla geçer; kayıtta `- K6 | <figür anahtarı>`.
+    if (!yz.has(f) && !kalsinMi('K6', f)) B('K6', f, 'figür yapay zekâ kesimiyle gömülmemiş (gorseller.json → kesim_yz) — saç/kol arasında zemin kalabilir');
   }
   // K5: el sayfası onayı (arac_el.py yazar; sahibi/denetleyen onaylar)
   const el = spawnSync(require('./arac_python.js').python(), [path.join(KOK, 'arac_el.py'), '--kapi', VAKA], { cwd: KOK, encoding: 'utf8' });

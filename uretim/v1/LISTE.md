@@ -44,3 +44,5 @@ TOPUZ (giriş ve oyundaki V1 resimleri gibi). V8'in `manto8`'i (kuşak çözük,
 **Parti 3:** G12 `serkan.panik` · G13 `kemal.ofkeli` · G14 `kemal.sokak` · G15 `kemal.sokak_ofkeli` · G16 K10b · G17 K10 ·
 G18 K10c · G19 K11 · G20 K11c · G21 K8 · G22 K12 · G23 K12b · G24 K9 · G25 D4 · G26 kart afişi. Kalan eski resimler G27'den
 sonra tabloya (`sablon/vakalar/vaka1_gorsel.md`) eski hâliyle girer (el onayı, poz kaydı gömmede).
+
+**GÖMÜLDÜ (6 Aralık 2026 gece): resim kapısı GEÇTİ** — ayrıntı `DURUM.md`.

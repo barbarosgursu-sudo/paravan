@@ -1354,5 +1354,13 @@ if (YENI) {
   fs.mkdirSync("../yeni", { recursive: true });
   fs.copyFileSync("yeni_gorsel/paylas_onizleme.jpg", "../yeni/paylas.jpg");
 }
-fs.writeFileSync(HEDEF, cikti);
+// Windows'ta 100 MB'lık sayfayı başka bir süreç (virüs tarayıcı, dizinleyici) bir an tutabiliyor: "UNKNOWN: unknown error, open"
+// (6 Aralık 2026, Oğuz Bey'in bilgisayarı; kapı commit'i bu yüzden durdu). Birkaç kez, arada bekleyerek yeniden dener.
+for (let deneme = 1; ; deneme++) {
+  try { fs.writeFileSync(HEDEF, cikti); break; }
+  catch (e) {
+    if (deneme >= 8 || !/UNKNOWN|EBUSY|EPERM|EACCES/.test(e.code || e.message)) throw e;
+    Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 500 * deneme);
+  }
+}
 console.log(HEDEF.slice(3) + " yenilendi:", (cikti.length/1024).toFixed(0), "KB");

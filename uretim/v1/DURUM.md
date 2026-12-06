@@ -2,6 +2,14 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (6 Aralık 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**6 Aralık 2026 gece — VAKA 1 GÖMÜLDÜ, RESİM KAPISI GEÇTİ.** `arac_paket.js --yaz` 18 görsel (8 figür YZ kesimli, 9 kare, D4);
+kart afişi `kart_v1.webp`, masa kartı `masa_v1.webp` (kırpma y=200). Diyalog etiketleri veride (`kemal.sokak_ofkeli`, K12b). Boylar
+(Oğuz Bey, GOMME-13): Serkan 1,04 → ölçek 0,68 · Kemal 1,05 → 0,69 · Çaycı 0,88 → 0,58 · asistan 0,90 → 0,59. Portreler Serkan, Kemal,
+Çaycı yeni figürden. Kapı kaydı `vaka1_kapi.md` (taslak adı kalktı; V1 artık kapıda): poz tablosu 30 figür; K6 eski figürler, K4 (3),
+K2 (1), K11 (12 binme) Oğuz Bey "kalsın". Kapı 51 bulgu verdi; 33'ü yalnız etiketle düzeldi (söz farkı 0; Peri'nin iki, Rıza'nın bir
+dinleme yüzü konuşmayan yüze döndü). Görselli tur `0 set dogru --hepsi` bakıldı. Kullanılmayan eski webp'ler (`ara_k8_kovalamaca` vb.)
+`yeni_gorsel/`'de duruyor, silinmedi. Kalan eski resimler G28+ tabloya yazılmadı (araçlar istemiyor).
+
 **6 Aralık 2026 gece — PARTİ 3 BİTTİ, ONAYLI (G12–G27; el onayı Oğuz Bey).** İfadeler G12 `serkan.panik`, G13 `kemal.ofkeli`
 (ilki Fikret'e 1,60 KALDI → Düzeltme 1, 1,30 GEÇTİ), G14 `kemal.sokak`, G15 `kemal.sokak_ofkeli`; D4 not kepenkte (G25, Düzeltme 1: silik
 satırlar); kart afişi G26 (Peri, Cengo; arkada Rıza, Kemal sokak, Tuba, Serkan; yöntem nesnesi yok).
