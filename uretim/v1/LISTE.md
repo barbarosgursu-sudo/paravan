@@ -39,6 +39,8 @@ TOPUZ (giriş ve oyundaki V1 resimleri gibi). V8'in `manto8`'i (kuşak çözük,
 **Parti 2 BİTTİ (6 Aralık 2026 akşam): G7–G11 onaylı.**
 
 **Parti 2:** G7 Serkan kartı · G8 Kemal kartı (muşamba) · G9 Kemal kartı (sokak) · G10 Çaycı kartı · G11 Asistan kartı.
-**Parti 3 (taslak):** G12 `serkan.panik` · G13 `kemal.ofkeli` · G14 `kemal.sokak` · G15 `kemal.sokak_ofkeli` · G16 K10b · G17 K10 ·
+**Parti 3 BİTTİ (6 Aralık 2026 gece): G12–G27 onaylı** (G27 = Peri açık manto kartı; kovalamaca kareleri eski resimlerin üstüne — `DURUM.md`). Kalan eski resimler G28'den sonra.
+
+**Parti 3:** G12 `serkan.panik` · G13 `kemal.ofkeli` · G14 `kemal.sokak` · G15 `kemal.sokak_ofkeli` · G16 K10b · G17 K10 ·
 G18 K10c · G19 K11 · G20 K11c · G21 K8 · G22 K12 · G23 K12b · G24 K9 · G25 D4 · G26 kart afişi. Kalan eski resimler G27'den
 sonra tabloya (`sablon/vakalar/vaka1_gorsel.md`) eski hâliyle girer (el onayı, poz kaydı gömmede).

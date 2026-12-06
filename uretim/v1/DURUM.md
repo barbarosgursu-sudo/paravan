@@ -2,6 +2,16 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (6 Aralık 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**6 Aralık 2026 gece — PARTİ 3 BİTTİ, ONAYLI (G12–G27; el onayı Oğuz Bey).** İfadeler G12 `serkan.panik`, G13 `kemal.ofkeli`
+(ilki Fikret'e 1,60 KALDI → Düzeltme 1, 1,30 GEÇTİ), G14 `kemal.sokak`, G15 `kemal.sokak_ofkeli`; D4 not kepenkte (G25, Düzeltme 1: silik
+satırlar); kart afişi G26 (Peri, Cengo; arkada Rıza, Kemal sokak, Tuba, Serkan; yöntem nesnesi yok).
+**Kovalamaca kareleri (G16–G24) Oğuz Bey'in isteğiyle ESKİ resimlerin üstüne:** "Peri koşarken paltosunun önü açık … eski resimleri yeni
+karakterler hariç mümkün olduğunca aynı kullan." Eski kare birinci referans (`referanslar/eski_k*.jpg`), yalnız yeni Serkan / yeni Çaycı;
+simitçinin kolu, önlüklü adam ve Cengo'nun cebindeki bordo kumaş çıktı. Peri'nin açık manto kartı G27 (etek SİYAH — Oğuz Bey). K8'de
+(G21) Peri'nin elinde levrek (Oğuz Bey; metinde yok), saç dağınık, pullu; K9'da (G24) sırılsıklam, pullu. K11'de teyzenin kaşığı eskisi
+gibi kaldı. İlk istemler `prompts/eski/G<n>_ilk.md`.
+Sırada: gömme (kalan eski resimler tabloya G28'den sonra, poz kaydı, portreler Serkan/Kemal/Çaycı, masa kartı).
+
 **6 Aralık 2026 akşam — PARTİ 2 BİTTİ, ONAYLI (G7–G11 konuk kıyafet kartları; el onayı Oğuz Bey, G1–G2 dahil).** Hepsi tarz GEÇTİ.
 Kartta kişi istemden okunmuyor (V8'deki gibi); benzerlik elle `--kim` ile: G8 Necmi 1,11 · G9 Necmi 1,22 · G10 Serkan 0,96 · G11 Pınar 1,25
 GEÇTİ; G7 Serkan Cengo 1,54 ŞÜPHELİ → temeldeki "kalsın" kararıyla (`vaka1_kapi_taslak.md`). Kemal'in sokak kıyafeti (Oğuz Bey):
