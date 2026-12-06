@@ -88,7 +88,7 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 ⚙ akış: İskelenin çay ocağı. Çaycı borcunu öder (şaka 2). Salı gece yarısı Nazlı kuzeye gitti; dümendeki el salladı, yüzü seçilmedi. Kemal okeyden kalkıp yarım saat yok oldu. Bebek'teki arkadaşı aradı: Nazlı'ya benzer, ama beyaz bir tekne.
 ⚙ BILGI-4: dümendekinin yüzü yok; Kemal'in yarım saati yanıltır.
 
-*İskelenin çay ocağı. Omzuna inen dalgalı kır saçlı, başında lacivert bir bere, ufak tefek bir adam bardakları diziyor.* {mekan}
+*İskelenin çay ocağı. Kâkülü alnına düşmüş, kocaman gülen, ufak tefek bir adam bardakları diziyor.* {mekan}
 *Çaycı Cengo'yu görünce cebini yokluyor.* {gir: cayci, gi: normal, ekran: cengo+cayci}
 **ÇAYCI [normal]:** Cengo'ya iki bardak çay geliyor. Borcum bitti mi, Cengo? {kime: cengo, ekran: cengo+cayci, yuz: cengo.gulen}
 **CENGO [gulen]:** Bitti, sayılır. Bir çaylık da sorumuz var. Salı gecesi Rıza Reis'in teknesini gördün mü? {kime: cayci, ekran: cengo+cayci, yuz: cayci.normal}

@@ -54,3 +54,12 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+Tarz aracı resmi fazla düz ve çizgi film gibi buldu; kişi de tanınmış bir çizgi film karakterine (turuncu kâküllü küt saç + kalın siyah kare gözlük + siyah üst) fazla benzedi. Kişiyi şöyle değiştir, ama tarifteki üç işaret kalsın (kızıl küt saç, iri gözlük, boynunda kulaklık):
+- Yüz: yetişkin, GERÇEKÇİ oranlarda genç bir kadın yüzü; yanaklarda ve burnunda belirgin ÇİLLER; iri çizgi film gözleri DEĞİL.
+- Saç: koyu, bakır KIZILI, çene hizasında düz KÜT kesim, KÂKÜL YOK; saç ortadan ayrılmış, bir yanı kulağının arkasına sıkıştırılmış.
+- Gözlük: İRİ, YUVARLAK, ince ALTIN renkli metal çerçeveli gözlük (kalın siyah kare çerçeve DEĞİL).
+- Kulaklık boynunda kalsın; tişört siyah kalsın.
+Çizim son referanstaki gibi olsun: ince kontur, yumuşak BOYALI gölgeler, sıcak ışık, yüzde ve saçta görünür boya dokusu; düz renkli çizgi film DEĞİL. Pınar'a (mor at kuyruklu) ve Jale'ye (kırklarında, kemikli yüzlü) benzemiyor.

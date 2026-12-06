@@ -7,11 +7,7 @@
 vaka	id	ad	cins	yas	beden	yuz	sac_renk	sac_kesim	isaret	ust_renk	kaynak
 0	hilmi	Hilmi (icra memuru)	e	30	ince	uzun	koyu_kahve	kisa_kivircik	biyik,gozluk	gri	resim
 1	riza	Rıza Reis	e	70	iri	kare	kir	kisa	kasket,biyik,sakal	lacivert	resim
-1	serkan	Serkan	e	32	ince	uzun	siyah	omuz	biyik	hardal	metin
 1	tuba	Tuba	k	42	orta	oval	koyu_kahve	topuz	-	lacivert	resim
-1	kemal	Kemal Reis	e	50	iri	kemikli	kizil	kisa_kivircik	sakal	sari	metin
-1	asistan	Set asistanı	k	24	ufak	yuvarlak	kizil	kut	kulaklik,gozluk	siyah	metin
-1	cayci	Çaycı	e	63	ufak	yuvarlak	kir	uzun_dalgali	bere	mavi	metin
 3	ferruh	Ferruh	e	55	tombul	yuvarlak	kir	geriye	biyik,papyon,onluk	lacivert	resim
 3	kenan	Kenan	e	42	ince	uzun	siyah	kisa	sakal,onluk	lacivert	resim
 3	nadide	Nadide Hanım	k	72	iri	yuvarlak	beyaz	topuz	gozluk,hirka	yesil	resim

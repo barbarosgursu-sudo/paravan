@@ -31,8 +31,10 @@ TOPUZ (giriş ve oyundaki V1 resimleri gibi). V8'in `manto8`'i (kuşak çözük,
 | G2 | kıyafet kartı | Cengo, kendi ceketi (V1 temel set) | — | — |
 | G3 / G3z | figür | Serkan, normal (temel) — gri-mavi / açık bej | `serkan.normal` | tur |
 | G4 / G4z | figür | Kemal Reis, normal (temel; muşamba + lastik önlük, boyalı eller) — açık bej / gri-mavi | `kemal.normal` | tur |
-| G5 / G5z | figür | Çaycı, normal (temel; çay tepsisi) — açık bej / gri-mavi | `cayci.normal` | tur |
-| G6 / G6z | figür | Set asistanı, normal (temel) — açık bej / gri-mavi | `asistan.normal` | tur |
+| G5 / G5z | figür | Çaycı, normal (temel; tabaklı çay bardağı) ✅ onaylı (G5, açık bej) — açık bej / gri-mavi | `cayci.normal` | tur |
+| G6 / G6z | figür | Set asistanı, normal (temel) ✅ onaylı (G6, açık bej) — açık bej / gri-mavi | `asistan.normal` | tur |
+
+**Parti 1 BİTTİ (6 Aralık 2026 akşam): G1–G6 onaylı, el onayı Oğuz Bey.** Ayrıntı `DURUM.md`.
 
 **Parti 2 (taslak):** G7 Serkan kartı · G8 Kemal kartı (muşamba) · G9 Kemal kartı (sokak) · G10 Çaycı kartı · G11 Asistan kartı.
 **Parti 3 (taslak):** G12 `serkan.panik` · G13 `kemal.ofkeli` · G14 `kemal.sokak` · G15 `kemal.sokak_ofkeli` · G16 K10b · G17 K10 ·

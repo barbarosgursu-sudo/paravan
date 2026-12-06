@@ -2,6 +2,15 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (6 Aralık 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**6 Aralık 2026 akşam — PARTİ 1 BİTTİ, ONAYLI (G1–G6, el onayı Oğuz Bey).** Araç sonuçları (`kayit/denetim.tsv`): G1 Peri kartı yüz 0,833 ·
+G2 Cengo kartı yüz 0,813 · G3 Serkan benzerlik ŞÜPHELİ (Cengo 1,48) → Oğuz Bey "Serkan kalsın" (`vaka1_kapi_taslak.md`) · G4 Kemal
+GEÇTİ (Fikret 1,29) · G5 Çaycı GEÇTİ (Haldun 1,19) · G6 asistan GEÇTİ (Düzeltme 1: çilli, bakır küt saç, yuvarlak gözlük).
+**Çaycı iki kez yenilendi:** ilk görünüş (kır saç, bere) Tahsin/Recep'e şüpheli; ikinci (Oğuz Bey'in örnek fotoğrafındaki tip, sözle;
+63 yaş, gür geriye taranmış saç) Oğuz Bey'e göre fotoğrafa benzemedi → üçüncü: 45 yaş, seyrek öne taranmış ortadan ayrık saç, kesik
+kâkül, ince kaş. Sol yanakta ben istendi, resimde çıkmadı; Oğuz Bey "ben olmasa da olur, Çaycı olmuş" (G5 Düzeltme 1–3). Form §16,
+diyalog satır 91 (anlatı), `adaylar.tsv` güncellendi. Dört konuk havuza taşındı (`--havuza`), zeminler `zemin.tsv` (hepsi açık bej).
+Sırada: Parti 2 (G7–G11 konuk kıyafet kartları); Kemal'in sokak kıyafeti Oğuz Bey'e sorulacak.
+
 **6 Aralık 2026 öğleden sonra — RESİM İŞİ BAŞLADI, PARTİ 1 İSTEMLERİ HAZIR.** Oğuz Bey: V6–V8 kurallarıyla; kullanılabilen eski resim
 kalır, kullanılamayan yeniden üretilir; bütün vakalardaki benzerlik dikkate alınır. Eski resimlerin denetimi ve karar `LISTE.md`'de
 (39 kalır; ~23 yeni/yenilenir). Benzerlik: yazıda `arac_benzerlik.js 1` GEÇTİ; resimde Rıza~Selim KALDI → Oğuz Bey "kalsın" (form §16).

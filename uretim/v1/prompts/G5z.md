@@ -3,7 +3,8 @@
 - tür: figür · anahtar: `cayci.normal`
 - önce hazır olmalı: yok
 - zemin denemesi: asıl G5 (açık bej); bu dosya yalnız zemin rengiyle ayrılır (H4)
-- görünüş (form §16, 4 Aralık 2026; eski resim eski görünüşte, yenilenir): ufak, kısa boylu, yuvarlak yüz; omuza inen dalgalı kır saç, lacivert örgü bere; mavi gömlek, kolları sıvalı; elinde çay tepsisi ("Cengo'ya iki bardak çay geliyor").
+- görünüş (form §16, 6 Aralık 2026 — İKİNCİ görünüş): Oğuz Bey'in verdiği örnek fotoğraftaki tip SÖZLE tarif edildi; fotoğraf referans DEĞİL (gerçek kişi; V3 Ayla'daki gibi). İlk görünüşün istemleri `eski/G5_ilk.md`, `eski/G5z_ilk.md` (resimde Tahsin'e, Recep'e şüpheli çıktı).
+- elde: tabaklı ince belli çay bardağı ("Cengo'ya iki bardak çay geliyor"); fotoğraftaki demlik satırda yok (SATIR-9) — öbür el boş.
 
 ## Referanslar (bu sırayla ekle; istemdeki "birinci referans" = 1.)
 
@@ -28,7 +29,7 @@
 
 ## Kontrol
 
-altmışlarının başı, UFAK, kısa boylu, tıknaz değil · YUVARLAK yüz, bıyıksız, sakalsız · OMZUNA inen DALGALI KIR saç · başında LACİVERT ÖRGÜ BERE · MAVİ gömlek, kolları dirseğe SIVALI · koyu kumaş pantolon · bir elinde iki ince belli çay bardağı olan küçük yuvarlak metal TEPSİ · Yusuf'a, Necmi'ye, Recep'e, Ferruh'a benzemiyor · zemin gri-mavi
+altmışlarının başı, UFAK, kısa boylu, ince · OVAL-uzunca yüz, çıkık elmacık kemikleri · GÜR, SİYAH, kırı az, GERİYE taranmış saç · KALIN SİYAH kaşlar · KOCAMAN, dişleri görünen gülüş · temiz traşlı, bıyık YOK · SİYAH, dik yakalı FERMUARLI polar · bir elinde TABAKLI ince belli çay bardağını kadrajın soluna uzatıyor · öbür el boş · bere, şapka YOK · İsmet'e, Nihat'a, Tahsin'e, Recep'e benzemiyor · zemin gri-mavi
 
 ## İstem
 
@@ -37,15 +38,15 @@ Yarı gerçekçi dijital illüstrasyon, boyalı görsel roman karakter çizimi. 
 
 Referans görsel YALNIZ çizim tarzı, renk, ölçek ve kadraj içindir. Başı bilerek silindi: yüzü sıfırdan, aşağıdaki tarife göre çiz; referanstaki kişinin bedenini, kıyafetini ve POZUNU alma. Bu yepyeni, kimseye benzemeyen bir kişi.
 
-Çaycı: altmış üç yaşında, iskelenin çay ocağını işleten, geveze, sıcakkanlı bir adam. UFAK, kısa boylu, ince yapılı (tombul DEĞİL). YUVARLAK, yumuşak bir yüz, iri, canlı kahve gözler, kalın kaşlar, gülerken kırışan göz kenarları. BIYIKSIZ, SAKALSIZ, temiz traşlı. Saçı KIR (gümüş-gri), DALGALI ve uzun, OMUZLARINA iniyor; başında LACİVERT, ÖRGÜ, yünlü bir bere. Yusuf Efendi'ye (kemikli yüzlü, gözlüklü, kasketli, hırkalı) benzemiyor; Necmi'ye (iri, kısacık saçlı, altın dişli) benzemiyor; Recep'e ve Ferruh'a (tombul, bıyıklı) benzemiyor: Çaycı ufak, bıyıksız, uzun dalgalı kır saçlı, bereli.
+Çaycı: altmış üç yaşında, iskelenin çay ocağını işleten, neşeli, geveze, herkese çay ikram eden bir adam. UFAK, kısa boylu, ince yapılı. OVAL, uzunca bir yüz, çıkık elmacık kemikleri, güneşten esmerleşmiş ten, alnında ve göz kenarlarında gülme kırışıkları. Saçı GÜR ve SİYAH, yalnız şakaklarında birkaç kır tel; alından GERİYE taranmış, dalgalı ve hacimli. KALIN, SİYAH, gür kaşlar. Ağzı açık, KOCAMAN bir gülüş: üst ve alt dişleri görünüyor, yanakları gülüşten kabarmış. BIYIKSIZ, SAKALSIZ, temiz traşlı. İsmet Usta'ya (tombul, gözlüklü, önlüklü) benzemiyor; Nihat Kora'ya (ince, beyaz saçlı, beyaz takımlı) benzemiyor; Tahsin Usta'ya (gür beyaz saçlı, gözlüklü) ve Recep Efendi'ye (tombul, kır kıvırcık, yelekli) benzemiyor: Çaycı ufak, siyah saçlı, kalın kaşlı, kocaman gülüşlü.
 
-Kıyafet: düz MAVİ, pamuklu bir gömlek, kolları dirseğe kadar SIVALI, yakası açık; koyu kahve kumaş pantolon. Önlük, yelek, papyon, gözlük YOK.
+Kıyafet: SİYAH, dik yakalı, önü FERMUARLI, yumuşak bir polar ceket; fermuar göğse kadar çekili, yaka boynu sarıyor. Koyu gri kumaş pantolon. Önlük, yelek, papyon, gözlük, şapka, bere YOK.
 
-Poz: TAM İKİ KOL, İKİ EL. Ayakta; bir eliyle göğüs hizasında küçük, yuvarlak, gümüş renkli metal bir çay tepsisi tutuyor, tepside İKİ ince belli cam çay bardağı, içlerinde koyu kızıl çay; öbür eli gövdesinin yanında, boş. Tepside başka bir şey YOK.
+Poz: TAM İKİ KOL, İKİ EL. Ayakta, hafif öne eğilmiş, ikram eder gibi; bir eliyle küçük beyaz bir TABAĞIN üstünde duran ince belli cam bir ÇAY BARDAĞINI kadrajın SOLUNA doğru uzatıyor, bardakta koyu kızıl çay; öbür eli gövdesinin yanında, boş. Elde başka bir şey YOK: demlik, tepsi, kaşık YOK.
 
 Başın açısı: burnu kadrajın soluna bakıyor; yüzü üç çeyrek, iki göz de görünüyor. Gözler kadrajın soluna, yatay bakıyor; yukarı, aşağı ya da kameraya değil. Profil değil: uzaktaki göz de açıkça görünüyor.
 
-İfade: güler yüzlü, konuşkan; ağzı kapalı, sıcak bir gülümseme.
+İfade: içten, kocaman bir gülüş; gözleri gülüşten kısılmış, sıcak ve misafirperver.
 
 Saçın dış çizgisi toplu ve net: arka plana taşan ince tek teller, havada kıvrılan uçlar yok.
 
@@ -61,3 +62,25 @@ Görselde hiçbir yazı, harf, rakam, logo ya da etiket olmasın.
 
 Görselin oranı TAM 4:5, dikey (1122×1402).
 ```
+
+## Düzeltme 1
+
+(6 Aralık 2026, Oğuz Bey: "Çaycı olmamış, resmine benzemiyor." İkinci görünüşün resmi `red/G5_red3.png`.) Görünüş değişti; istemdeki tarifin yerine BU geçerli:
+
+- YAŞ: altmış üç DEĞİL, KIRK BEŞ yaşında; genç, dinç bir yüz; kırışık yalnız gülerken göz kenarında.
+- SAÇ: gür DEĞİL; SEYREK, ince telli, SİMSİYAH, kısa saç. Geriye taranmış DEĞİL: ÖNE doğru taranmış, tam ORTADAN ayrık; alnına düşen, düz KESİLMİŞ kısa bir KÂKÜL. Hacim yok, kabarıklık yok.
+- KAŞLAR: kalın DEĞİL; İNCE, düzgün, siyah kaşlar.
+- BEN: SOL yanağında (kendi solu; üç çeyrek bakışta kameraya dönük yanak), elmacık kemiğinin altında küçük, yuvarlak, koyu kahve bir BEN. Tek ben; başka iz yok.
+- Gülüş, temiz traş, ufak beden, siyah dik yakalı fermuarlı polar, tabaklı çay bardağı ve poz aynı kalır.
+- Kontrol: kırk beş yaş · SEYREK siyah saç · ÖNE taranmış, ORTADAN ayrık, KESİK kâkül · İNCE kaş · SOL yanakta ben · kocaman gülüş · siyah dik yaka polar · tabaklı bardak kadrajın soluna.
+
+## Düzeltme 2
+
+(Düzeltme 1'in resimleri `red/G5_red4.png`, `red/G5z_red3.png`: saç, kâkül, kaş, yaş doğru; BEN HİÇ YOK.) Düzeltme 1 geçerli; ek olarak:
+
+- BEN ZORUNLU: kameraya dönük, kulağın önündeki yanakta (resimde yüzün SAĞ tarafındaki, geniş görünen yanak), elmacık kemiğinin altında, ağız kenarı ile kulak arasında, MERCİMEK büyüklüğünde, yuvarlak, KOYU KAHVE bir ben. Yakından değil uzaktan da açıkça seçilsin; gölgeye ya da kırışığa karışmasın. Tek ben.
+- Kontrol: yüzün resimde sağdaki yanağında açıkça görünen koyu ben.
+
+## Düzeltme 3
+
+(6 Aralık 2026, Oğuz Bey: "Resimler çok güzel, ben olmasa da olur, Çaycı olmuş. Bu resmi kullanalım.") Ben istenmiyor; Düzeltme 2 geçersiz. Onaylanan, Düzeltme 1'in resmi (`red/G5_red4.png` ve `red/G5z_red3.png` geri alındı). Düzeltme 2'nin resimleri `red/`'e.
