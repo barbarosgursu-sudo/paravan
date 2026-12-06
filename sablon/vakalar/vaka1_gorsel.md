@@ -18,3 +18,8 @@ Parti 2 ve 3 istemleri yazıldıkça satırları buraya eklenir; kalan eski resi
 | G4 | figür | Kemal Reis, normal (temel; muşamba, lastik önlük, boyalı eller) — açık bej / gri-mavi | `kemal.normal` | (istemde) | Parti 1 |
 | G5 | figür | Çaycı, normal (temel; tabaklı çay bardağı) — açık bej / gri-mavi | `cayci.normal` | (istemde) | Parti 1 |
 | G6 | figür | Set asistanı, normal (temel) — açık bej / gri-mavi | `asistan.normal` | (istemde) | Parti 1 |
+| G7 | kıyafet kartı | Serkan, tam boy (`serkan`) | — | (istemde) | Parti 2 |
+| G8 | kıyafet kartı | Kemal Reis, muşamba ve lastik önlük, tam boy (`kemal`) | — | (istemde) | Parti 2 |
+| G9 | kıyafet kartı | Kemal Reis, sokak kıyafeti: koyu yeşil balıkçı kazağı (`kemal.sokak`) | — | (istemde) | Parti 2 |
+| G10 | kıyafet kartı | Çaycı, tam boy (`cayci`) | — | (istemde) | Parti 2 |
+| G11 | kıyafet kartı | Set asistanı, tam boy (`asistan`) | — | (istemde) | Parti 2 |

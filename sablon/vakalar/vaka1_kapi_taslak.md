@@ -30,3 +30,4 @@ Vaka 1'in figürleri VAR; tablo gömme kapısından önce figürlere bakılarak 
 Sahibinin "kalsın" dediği bulgular (`- K<n> | <satırın başı>`). Bir daha sorulmaz.
 - G3 | benzerlik | Serkan Cengo 1,48 şüpheli (G3z 1,58 KALDI, reddedildi) — uzun düz siyah saç, ince bıyık, zayıf; Cengo kısa dalgalı, sakallı, yapılı (gözle ayrı). Oğuz Bey, 6 Aralık 2026
 - figur_riza_* | benzerlik | eski Rıza figürü Selim (V5) 1,57 KALDI — kasket + lacivert yelek; Onay 1'de "değişmez". Oğuz Bey, 6 Aralık 2026
+- G7 | benzerlik | Serkan kıyafet kartı Cengo 1,54 şüpheli (`--kim serkan` ile) — temeldeki (G3) şüphenin aynısı; Oğuz Bey "Serkan kalsın", 6 Aralık 2026

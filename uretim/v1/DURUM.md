@@ -2,6 +2,12 @@
 
 > **Üretim Oğuz Bey'in bilgisayarında** (6 Aralık 2026'dan beri). İki bilgisayar aynı vakayı aynı anda üretmez.
 
+**6 Aralık 2026 akşam — PARTİ 2 BİTTİ, ONAYLI (G7–G11 konuk kıyafet kartları; el onayı Oğuz Bey, G1–G2 dahil).** Hepsi tarz GEÇTİ.
+Kartta kişi istemden okunmuyor (V8'deki gibi); benzerlik elle `--kim` ile: G8 Necmi 1,11 · G9 Necmi 1,22 · G10 Serkan 0,96 · G11 Pınar 1,25
+GEÇTİ; G7 Serkan Cengo 1,54 ŞÜPHELİ → temeldeki "kalsın" kararıyla (`vaka1_kapi_taslak.md`). Kemal'in sokak kıyafeti (Oğuz Bey):
+koyu yeşil örgülü yuvarlak yaka balıkçı kazağı, koyu lacivert iş pantolonu, kahverengi iş botu, tırnak diplerinde boya izi (form §16).
+Sırada: Parti 3 (G12–G26: ifadeler, kareler K8–K12, D4, kart afişi).
+
 **6 Aralık 2026 akşam — PARTİ 1 BİTTİ, ONAYLI (G1–G6, el onayı Oğuz Bey).** Araç sonuçları (`kayit/denetim.tsv`): G1 Peri kartı yüz 0,833 ·
 G2 Cengo kartı yüz 0,813 · G3 Serkan benzerlik ŞÜPHELİ (Cengo 1,48) → Oğuz Bey "Serkan kalsın" (`vaka1_kapi_taslak.md`) · G4 Kemal
 GEÇTİ (Fikret 1,29) · G5 Çaycı GEÇTİ (Haldun 1,19) · G6 asistan GEÇTİ (Düzeltme 1: çilli, bakır küt saç, yuvarlak gözlük).
