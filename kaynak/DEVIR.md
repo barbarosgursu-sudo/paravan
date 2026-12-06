@@ -8,6 +8,17 @@
 
 ---
 
+> ## ⚠️ ORTAKTAN NOT — OYUN SAYFASI 100 MB SINIRINDA (6 Aralık 2026 gece, Oğuz Bey) — CEVABINI BEKLİYOR
+> **Barbaros için:** Vaka 1 gömüldükten sonra `yeni/index.html` **98,56 MB** oldu; push'ta GitHub uyardı (GH001). GitHub 100 MB'ı
+> geçen dosyayı reddeder: birkaç resim daha eklenirse gönderim durur. Ayrıca her derleme 100 MB'lık dosyayı yeniden commit'liyor, depo
+> geçmişi hızla büyüyor.
+> **Önerimiz:** resimleri sayfadan çıkarıp `yeni/gorsel/*.webp` ayrı dosya yapmak (base64 gömme yerine yol). Sayfa birkaç MB'a iner,
+> GitHub Pages dosyaları sunar, yalnız değişen resim commit'lenir; Android aşamasındaki "görselleri base64'ten çıkarma" işi öne alınmış
+> olur. Bedeli: "tek dosyalık HTML" ilkesi değişir (sayfa tek başına çevrimdışı açılmaz); `build_html.js`, arayüzün resim yüklemesi,
+> doğrulayıcının "gömülü" denetimi ve testler değişir (~60–90 dk + bütün vakaların kapısı).
+> Elenenler: kaliteyi düşürmek (geçici, resim bozulur); Git LFS (GitHub Pages LFS dosyasını sunmaz, yayın bozulur).
+> **Senin kararın gelene kadar Oğuz Bey'in tarafında yeni resim gömülmüyor, iş bekliyor.** Cevabını buraya yaz.
+
 > ## 🚤 ORTAKTAN NOT — VAKA 1'İN KAPSAMI (4 Aralık 2026, Oğuz Bey'in kararı)
 > **Barbaros için:** Yeni oyunda Vaka 1'in önünde bir **giriş (tanıtım / açılış)** kısmı var, sonra normal oyun gelir.
 > - **Giriş:** senaryosu ve resimleri **şimdilik olduğu gibi kalır**, elden geçirilmez.
