@@ -168,3 +168,54 @@
 - [u] **ARAYUZ-28** Telefonda yazı kutusu 4 satır
 - [u] **ARAYUZ-32** Paylaş kartı (vaka)
 - [u] **RAF-65** Dosyanın tamamı
+
+## Adım 4 — Veri hazırlanır
+
+- [u] **BILGI-5** İpucu adı açıktır ama fazlasını söylemez
+- [u] **BILGI-6** Defter yalnız ara bulgu yazar (eski kural kitabı 21a)
+- [u] **BILGI-8** Künye de Nurcan yüzeyidir
+- [u] **SUREC-13** Adım 4: Veri ve künye
+- [u] **KOD-3** Her commit'ten (ve her değişiklikten) önce
+- [u] **KOD-6** Kapıya boru sokma
+- [u] **KOD-12** Değiştirmeden önce ilgili teste bak
+- [u] **KOD-36** Yeni oyun verisi ayrı; eski oyuna dokunulmaz
+- [u] **KOD-38** Veri elle yazılmaz
+- [u] **KOD-46** Girişte açılan olgular ve ücret alanı
+- [u] **KOD-91** Defter ve Künye vaka başına
+- [u] **ARAYUZ-31** Künye (Kişiler) vaka başına
+
+## Adım 5 — Görselsiz oyun turu
+
+- [u] **TON-8** Sahne notu yalnız o an görüleni söyler — sahne notları görüleni söylüyor; koku notu adım 3'te düzeldi
+- [u] **TON-9** Anlaşılır replik — ort. ~56 harf, >110 yok (K21 temiz)
+- [u] **TON-10** Giriş uzun ve açıklayıcı yazılır — giriş ~30 satır, K17 geçti
+- [u] **TON-12** Saat "kala" ile geriye sayılmaz — "kala" yok
+- [u] **TON-14** Bulanık replik taraması: anlam soruları — baştan sona okundu; 2 netleştirme (kaydın/düştü, yedek anahtar)
+- [u] **TON-15** Espri açıklanmaz, kurulumu önce gelir — şakaların kurulumu önce (yanlış yarışma, borç defteri)
+- [u] **TON-16** Tekrar eden şaka büyür — yanlış yarışma teyzede doruğa çıkıyor
+- [u] **SINIR-10** Hakaretin yönü yukarıdır — Peri'ye ve Cengo'ya gülünür; zayıfa hakaret yok
+- [u] **SINIR-12** Benzerlik denetimi (Mavi Ay ve başka eserler) — benzerlik aracı GEÇTİ (adım 1)
+- [u] **BILGI-1** Nurcan kuralı: hak edilmemiş bilgi hiçbir yerden sızmaz — sızıntı taraması temiz (40 yol)
+- [u] **BILGI-6** Defter yalnız ara bulgu yazar (eski kural kitabı 21a) — defter notları ara bulgu
+- [u] **BILGI-9** Zincir defteri: yalnız hak edilmiş düğüm çizilir — defter test_tahta yerine kimyapti testi geçti
+- [u] **BILGI-22** Onarım: geri çekme, ekleme kadar iş görür — sızıntılar metinden çıkarılarak onarıldı
+- [u] **BILGI-23** Bir sızıntı bulunca kardeşlerini ara — Bebek/beyaz/boya/Tuba kardeşleri 4 SONUÇ'ta arandı, temiz
+- [u] **YAPI-17** Panik ve kaçışın somut sebebi — dört yüzleşmede panik: babası duyacak
+- [u] **YAPI-25** Cengo söylenmeyen doğru kanıtı söyler — cengo_kanit 3 satır
+- [u] **YAPI-26** "Dosya kapandı" kartı — tur: dosya kartı görüldü
+- [u] **YAPI-34** Her vakanın fiyat tablosu — K22 temiz; ücret 50.000
+- [u] **YAPI-38** Oyun oyuncuya not vermez — not verilmiyor
+- [u] **SUREC-14** Adım 5: Görselsiz oyun turu ve üç tarama — 5 yol, JS hatası/taşma yok
+- [u] **SUREC-15** Bulanık replik taraması — liste Onay 2 özetinde
+- [u] **SUREC-27** Sızıntı taraması — arac_sizinti_tur V1 40; elle okundu, 6 sızıntı silindi
+- [u] **SATIR-10** SR-E Bayrak kapıdır — İŞ 4 düzeltildi; yeniden tarandı
+- [u] **SATIR-12** SR-M8 Hikâye donmadan önce satır–resim aracı (adım 5) — 5 yolda --hepsi + arac_satir_resim
+- [u] **KOD-25** Önce motora sor, sonra inan — karar düğmeleri motorla uyumlu (4 seçenek her yolda)
+- [u] **KOD-26** Kendi aracına da şüpheyle bak — adi_gecen_yok adayları tek tek bakıldı; tuba_tel bayrağı yanlış alarm (Tuba ekranda)
+- [u] **KOD-33** Ortağın bilgisayarı ve ilk kurulum — kanca kurulu (core.hooksPath)
+- [u] **KOD-58** K5 — Belirsizlik (Ceyda koruması), uyarı — K5 uyarısı yok
+- [u] **KOD-59** K6 ve K7 — Bütçe ve seçim baskısı — K6/K7 uyarısı yok
+- [u] **KOD-72** Doğrulayıcının kapsamı dışı (insanda kalır) — insan okuması yapıldı (TON-14, sızıntı)
+- [u] **KOD-74** Defter ve sızıntı denetimi — defter + sızıntı temiz
+- [u] **KOD-76** Anı özeti zorunlu — ani_ozet var
+- [u] **KOD-90** "Dosya kapandı" ve suçlama sonrası metinler Nurcan yüzeyidir — MASUM ve karar metinleri elle okundu

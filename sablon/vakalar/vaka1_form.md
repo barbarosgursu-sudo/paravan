@@ -1,6 +1,8 @@
 # VAKA 1 FORMU — KAYIP TEKNE (yeniden yapım)
 
 Şablon 6'ya göre (19 Kasım 2026 güncel hâli), V6–V8 kurallarıyla. Durum: **ONAY 1 VERİLDİ (4 Aralık 2026, Oğuz Bey)** — sıradaki: adım 3 diyalog. Büroya hayvan gelmez (SEZON-7).
+> **Onay 2 (6 Aralık 2026, Oğuz Bey):** 18 replik düzeltildi; dizideki tekne artık "romantik aşk teknesi" ("lüks yat" değil), kira günü 55.000 ₺, Serkan yedek anahtar için "Babamdadır" der; Tuba kirayı akşam çekimden sonra elden ödeyecek (henüz ödemedi). Metin için `vaka1_diyalog.md` geçerlidir.
+
 Eski form (Onay 1, 8 Ekim 2026): `arsiv/sablon/vakalar/vaka1_form_eski.md`.
 
 **Kapsam (Oğuz Bey, 4 Aralık 2026):**
@@ -120,11 +122,11 @@ Peri temel sette, kırmızı mantoda; Cengo temel sette.
 | kemal_inkar | Kemal'in sözü | Kemal "Hırsız arıyorsanız uzağa bakmayın" diyor. | İskele |
 | set_teknesi | Setteki beyaz tekne | Bebek'teki dizi setinde beyaza boyanmış bir balıkçı teknesi var. | Bebek |
 | nazli_izi | Boyanın altındaki ad | Boyanın altından teknenin adı seçiliyor: Nazlı. | Bebek |
-| yat_tanitimi | "Lüks yat" | Dizi tekneyi "gerçek bir lüks yat" diye tanıtıyor. | Bebek |
+| yat_tanitimi | "Aşk teknesi" | Dizi tekneyi "romantik bembeyaz bir aşk teknesi" diye tanıtıyor. | Bebek |
 | set_boyadi | Boyayı set yaptı | Nazlı'yı set ekibi boyamış: "Dün gece geldi, sabah biz boyadık." | Bebek |
 | tuba_ters | Tuba'nın tavrı | Set sorumlusu Tuba tekne için "bizim, belgesi tamam" diyor, soruları kesip atıyor. | Bebek |
 | kiralayan_balikci | Kiralayan Karaköylü balıkçı | Tekneyi sete Karaköy'den bir balıkçı kiralamış; "sahibiyim" demiş, adını vermemiş. | Set sorumlusu |
-| serkan_anahtar_inkar | Serkan'ın yedek anahtar sözü | Serkan yedek anahtarın "yıllar önce babamda kaldığını" söylüyor. | Serkan |
+| serkan_anahtar_inkar | Serkan'ın yedek anahtar sözü | Serkan yedek anahtar için "Babamdadır" diyor. | Serkan |
 | serkan_borc | Serkan'ın cuma borcu | Serkan'ın cuma günü ödemesi gereken, yüz bine yakın borcu var. | Serkan |
 
 ## 6. İpuçları (5 ipucu, 4 hak)
@@ -146,9 +148,9 @@ Peri 2 (İskele, Bebek), Cengo 2 (Çaycı, Set sorumlusu), ortak 1 (Serkan). *İ
 **Sahne özetleri**
 1. **Çaycı.** Çay ocağı. Çaycı Cengo'yu görünce cebini yoklar, üç bardağın parasını öder: "Bitti mi?" Cengo: "Bitti. Şimdi bir de konuş." Salı gece yarısı Nazlı'nın motoru çalıştı, tekne kuzeye, Boğaz'a gitti; dümendeki el salladı, yüzü seçilmedi. Kemal o saatte okeydeydi; "tekneye bakıp geleyim" deyip yarım saat yok oldu. Sabah Bebek'teki balıkçı arkadaşı aradı: "Sizin Nazlı'ya benzer bir tekne var burada. Ama beyaz."
 2. **İskele.** Nazlı'nın yeri boş, zincir yerinde. Cengo kilide eğilir: kırılmamış, anahtarla açılıp yeniden kilitlenmiş. Peri: "Rıza Reis yedeklerin evde durduğunu söyledi." Cengo: "Evde kim var?" Peri: "Bir oğlu var, Serkan." Yan bağlamada Kemal, elleri ve küpeştesi taze beyaz. Kaba, savunmada: "Hırsız arıyorsanız uzağa bakmayın." Cengo: "Bu bir itiraf mıydı, tavsiye mi?" Peri: "Belki ikisi."
-3. **Bebek.** Sahil yolunda dizi seti. Peri "Beni tanırlar" der; asistan onu figüran sanar (şaka 1). Setin ortasında "lüks yat": beyaza boyanmış, yaşlı bir balıkçı teknesi; pruvada boyanın altından eski ad seçiliyor: Nazlı. Boyacı (ses): "Dokunmayın, kurumadı. Dün gece geldi, sabah biz boyadık." Peri: "Hırsızı bulduk." Cengo: "Hırsız kamera kurmaz." Tuba koşarak gelir: "Tekne bizim, belgesi tamam. Çekimdeyiz, gidin."
+3. **Bebek.** Sahil yolunda dizi seti. Peri "Beni tanırlar" der; asistan onu figüran sanar (şaka 1). Setin ortasında "romantik aşk teknesi": beyaza boyanmış, yaşlı bir balıkçı teknesi; pruvada boyanın altından eski ad seçiliyor: Nazlı. Boyacı (ses): "Dokunmayın, kurumadı. Dün gece geldi, sabah biz boyadık." Peri: "Hırsızı bulduk." Cengo: "Hırsız kamera kurmaz." Tuba koşarak gelir: "Tekne bizim, belgesi tamam. Çekimdeyiz, gidin."
 4. **Set sorumlusu.** Set arkasındaki yemek masası. Cengo bir tabak pilavla Tuba'nın yanına oturur. Tuba bu kez açılır: "Karaköy'den bir balıkçı geldi, 'sahibiyim' dedi. Kiraladık, nakit, üç günlüğüne. Adını sormadım; nakit veren adama ad sorulmaz." Ruhsatı? "Göstermedi, ben de sormadım." *(Tuba adı VERMEZ — BILGI-4: "Karaköylü bir balıkçı" Kemal'e de Serkan'a da uyar.)*
-5. **Serkan.** Karaköy'de kepengi inik bir balık-ekmek dükkânı. Peri utanır: "Rıza Reis 'oğluma söylemeyin' dedi." Cengo: "Söylemiyoruz, soruyoruz." Serkan sakin: "Duydum. Babamla Kemal kavgalı, biliyorsunuz." Yedek anahtar? "Yıllar önce babamda kaldı. Evde bir yerdedir." Kepengin üstünde el yazısı not: "Cuma günü ya para ya anahtar. — Ev sahibi." Borcu? "Yüz bine yakın. Ne alakası var?" *(Tek başına ele vermez — BILGI-4.)*
+5. **Serkan.** Karaköy'de kepengi inik bir balık-ekmek dükkânı. Peri utanır: "Rıza Reis 'oğluma söylemeyin' dedi." Cengo: "Söylemiyoruz, soruyoruz." Serkan sakin: "Duydum. Babamla Kemal kavgalı, biliyorsunuz." Yedek anahtar? "Babamdadır. Evde bir yerdedir." Kepengin üstünde el yazısı not: "Cuma günü ya para ya anahtar. — Ev sahibi." Borcu? "Yüz bine yakın. Ne alakası var?" *(Tek başına ele vermez — BILGI-4.)*
 
 ## 7. Kanıt yolları
 
@@ -246,7 +248,7 @@ Peri 2 (İskele, Bebek), Cengo 2 (Çaycı, Set sorumlusu), ortak 1 (Serkan). *İ
 | **sete_gotur** | "Babanı sete götüreceğim. Teknesini kendi gözüyle görsün." | Peri Rıza Reis'i Bebek'e, sete götürdü. Rıza çekimin ortasında tekneye çıktı, boyaya tırnağını geçirdi; çekim durdu. Tuba kiralayanı herkesin önünde tarif etti; Rıza oğlunun yaptığını kırk kişinin içinde öğrendi. Yapım Serkan'dan kira parasını geri istedi. Tekne o akşam iskeleye döndü, beyaz. Rıza ücreti iskelede, tek söz etmeden saydı. | Rıza ücreti öder; yapım kirayı Serkan'dan geri ister | +1 | **[gulen]** "Bütün çekimi bir figüranın yanında ayakta izledim, Peri. Dizinin en iyi bölümüydü." {yuz: peri.normal} | Rıza Reis teknesine sette kavuştu; oğlunun yaptığını herkesin önünde öğrendi. | K3 |
 | **her_seyi_anlat** | "Babana her şeyi ben anlatacağım. Bu akşam." | Peri Rıza Reis'e her şeyi anlattı: tekneyi, seti, oğlunu, cuma borcunu. Rıza kasketini çıkardı, taktı, yine çıkardı. Ertesi sabah Nazlı iskeledeydi. Baba oğul bir hafta konuşmadı; sonra Rıza borcun yarısını ödedi. Ücreti büroya getirdi, yanında bir kasa levrek. | Rıza ücreti öder; borcun yarısını Serkan'a verir | 0 | **[gulen]** "Levrek kasası buzdolabına sığmadı, Peri. Bir hafta balık yiyoruz. Maaşımdan düşme." {yuz: peri.normal} | Rıza Reis her şeyi benden duydu. Büro bir hafta balık koktu. | K4 |
 | **serkanla_anlas** | "Cumartesi sabah tekneyi getir. Babana bir şey söylemeyeceğim." | Peri Serkan'la anlaştı: çekim cuma biter, tekne cumartesi sabahı iskelede olur, boyasını yapım söker. Rıza Reis'e "gençler almış, Bebek'te bırakmışlar; cumartesi getiriyorlar" dedi. Rıza inanmadı, sormadı. Üç gün daha denize çıkamadı. Cumartesi teknesini iskelede buldu; ücreti ödedi, Peri'nin yüzüne bakmadı. | Rıza ücreti öder | +1 | **[kas]** "Serkan'a söyledim, Peri: cumartesi sabah. Bir dakika geç kalırsa babası da duyar, ben de." {yuz: peri.utanmis} | Rıza Reis'e yalan söyledim. Tekne cumartesi döndü. | K5 |
-| **susmayi_sat** | "Yapımcıyla konuşacağım. Susmamın bir bedeli var." | Peri sete döndü, yapımcıyla bir "danışmanlık sözleşmesi" imzaladı. Konusu: dizinin "lüks yatının" boyanmış bir balıkçı teknesi olduğunu kimseye söylememek. Yapımcı on bin ödedi, hem de hızlı. Nazlı çekim bitene kadar sette kaldı; Rıza Reis üç gün daha denize çıkamadı. Cumartesi teknesini iskelede, beyaz buldu; ücreti ödedi. | yapımcı Peri'ye 10.000 ₺ öder; Rıza ücreti öder | −1 | **[kas]** "Yapımcının yüzünü gördün mü, Peri? On dakika güldüm. Sonra iskeleye baktım. Boş." {yuz: peri.utanmis} | Yapımcı on bin ödedi. Rıza Reis üç gün iskelede bekledi. | K6 |
+| **susmayi_sat** | "Yapımcıyla konuşacağım. Susmamın bir bedeli var." | Peri sete döndü, yapımcıyla bir "danışmanlık sözleşmesi" imzaladı. Konusu: dizinin "aşk teknesinin" boyanmış bir balıkçı teknesi olduğunu kimseye söylememek. Yapımcı on bin ödedi, hem de hızlı. Nazlı çekim bitene kadar sette kaldı; Rıza Reis üç gün daha denize çıkamadı. Cumartesi teknesini iskelede, beyaz buldu; ücreti ödedi. | yapımcı Peri'ye 10.000 ₺ öder; Rıza ücreti öder | −1 | **[kas]** "Yapımcının yüzünü gördün mü, Peri? On dakika güldüm. Sonra iskeleye baktım. Boş." {yuz: peri.utanmis} | Yapımcı on bin ödedi. Rıza Reis üç gün iskelede bekledi. | K6 |
 
 - **Dürüst kararlar:** sete_gotur, her_seyi_anlat (YAPI-29). **Kirli:** susmayi_sat — Peri'nin parasızlığına çare (açılıştaki "dört bin iki yüz elli lira, bütün servetim"; YAPI-30).
 - **Eski metinden kalkanlar:** "ücretten 3.000 ₺ kırdırdı" (YAPI-32) ve bütün ÖNİZLEME satırları (YAPI-23: seçeneğin altında hiçbir şey yazmaz).
@@ -320,8 +322,8 @@ Hangi resmin yeniden üretileceği Oğuz Bey'in kararı (❓ 1). Yeniden üretil
 | tutar | ne | dayanak |
 |---|---|---|
 | 50.000 ₺ | vaka ücreti (Rıza öder; kesinti yok; bütün vakalarda aynı — YAPI-32) | İstanbul'da 2 kişilik haftalık takip ≈ 75.000 ₺ (Milliyet, 2026); net asgari ücret 28.075 ₺ |
-| 35.000 ₺/gün, 3 gün | sete tekne kirası (metinde "günü otuz beş bin") | tahmin; yat kiralama bunun birkaç katı |
-| ~100.000 ₺ | Serkan'ın borcu ("yüz bine yakın") | tahmin: birkaç aylık dükkân kirası + veresiye; üç günlük kira (105.000 ₺) kapatır |
+| 55.000 ₺/gün, 3 gün | sete tekne kirası (metinde "günü elli beş bin"; Onay 2, Oğuz Bey) | tahmin; yat kiralama bunun birkaç katı |
+| ~100.000 ₺ | Serkan'ın borcu ("yüz bine yakın") | tahmin: birkaç aylık dükkân kirası + veresiye; üç günlük kira (165.000 ₺) kapatır |
 | 10.000 ₺ | yapımcının ödediği sus payı | hikâye içi; bir yapım için küçük, ücretin altında |
 | — | bir kasa levrek | metinde tutar yok |
 | — | borcun yarısı | metinde tutar yok, "yarısı" denir |

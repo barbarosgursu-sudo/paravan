@@ -16,7 +16,7 @@ Kıyafet hâli (temel set — KAR-22'nin istisnası):
 üretileceğine hikâye donunca bakılacak (Oğuz Bey, 4 Aralık 2026). Serkan, Kemal, Çaycı ve set asistanının görünüşü formda değişti
 (§16); sahne notları yeni görünüşü anlatır, bugünkü resimler eski görünüşte kalır.
 
-**Kasa yok, kesinti yok** (YAPI-31, YAPI-32): metinde tutar yalnız ücret (elli bin), kira (günü otuz beş bin), borç (yüz bine
+**Kasa yok, kesinti yok** (YAPI-31, YAPI-32): metinde tutar yalnız ücret (elli bin), kira (günü elli beş bin), borç (yüz bine
 yakın) ve yapımcının on bini. `## ucret` yok.
 
 **Karar düzeni** (YAPI-23…26): kararı rıhtımda Serkan sorar (`## sahne karar_soru`, seçim karesi K12); Peri'nin 4 `**SEÇENEK:**`
@@ -42,11 +42,11 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 **CENGO [gulen]:** Yarışmayı hatırlayan son seyirci de bulundu, Peri. Yanlış yarışma olsa da. {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
 **PERİ [kas]:** Buyurun, oturun. Adınız ne, derdiniz ne? Baştan anlatın. {kime: riza, ekran: peri+riza, yuz: riza.normal}
 **RIZA [normal]:** Adım Rıza. Karaköy iskelesinde balıkçıyım; herkes Rıza Reis der. {kime: peri, ekran: peri+riza, yuz: peri.kas}
-**RIZA [dertli]:** Teknemi aldılar. Kırk yıllık teknemi. Nazlı'yı. {ekran: peri+riza, yuz: peri.kas}
+**RIZA [dertli]:** Nazlı'yı aldılar. Kırk yıllık Nazlı'yı. {ekran: peri+riza, yuz: peri.kas}
 **CENGO [kas]:** Nazlı kim, reis? Kızın mı? {kime: riza, ekran: cengo+riza, yuz: riza.dertli}
 **RIZA [dertli]:** Tekne. Adını rahmetli hanımın adından koydum. Kırk yıldır onunla denize çıkarım. {kime: cengo, ekran: cengo+riza, yuz: cengo.kas}
 **PERİ [normal]:** Ne zaman kayboldu, Rıza Reis? Nasıl fark ettiniz? {kime: riza, ekran: peri+riza, yuz: riza.dertli}
-**RIZA [normal]:** Dün akşam her zamanki gibi zinciri kilitledim, eve gittim. Bu sabah iskeleye indim; yeri boş. {kime: peri, ekran: peri+riza, yuz: peri.normal}
+**RIZA [normal]:** Dün akşam her zamanki gibi iskeleye bağladım, zinciri kilitledim, eve gittim. Bu sabah baktım; yeri boş. {kime: peri, ekran: peri+riza, yuz: peri.normal}
 **RIZA [dertli]:** Karakola gittim. Tutanak tuttular, "bakarız" dediler. Onlar bakana kadar balık mevsimi geçer. {ekran: peri+riza, yuz: peri.normal}
 **PERİ [normal]:** Teknenin ve zincirin anahtarları kimde duruyor? {kime: riza, ekran: peri+riza, yuz: riza.dertli}
 **RIZA [normal]:** İkisi de burada, boynumda, bir ipte. Kırk yıldır çıkarmadım. {kime: peri, ekran: peri+riza, yuz: peri.normal}
@@ -56,13 +56,13 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 **RIZA [ofkeli]:** Geçen hafta iskelede yer yüzünden kavga ettik. Herkesin önünde yakama yapıştı. {ekran: cengo+riza, yuz: cengo.kas}
 **RIZA [ofkeli]:** Tekne yoksa yer boşalır. Yer boşalırsa Kemal'e kalır. Hesap bu kadar basit. {ekran: cengo+riza, yuz: cengo.kas}
 **CENGO [kas]:** Kemal'in teknesi yerinde mi peki? {kime: riza, ekran: cengo+riza, yuz: riza.ofkeli}
-**RIZA [normal]:** Yerinde. Kemal akıllı adamdır; kendi teknesine dokunmaz, başkasınınkine dokunur. {kime: cengo, ekran: cengo+riza, yuz: cengo.kas}
+**RIZA [normal]:** Yerinde. Kemal akıllı adamdır; karda yürür, izini belli etmez. {kime: cengo, ekran: cengo+riza, yuz: cengo.kas}
 **RIZA [dertli]:** Bir hafta denize çıkamazsam batarım, kızım. Teknem yoksa ekmeğim de yok. {kime: peri, ekran: peri+riza, yuz: peri.normal}
 **PERİ [normal]:** Ücretimiz elli bin lira, Rıza Reis. İş bitince ödersiniz. {kime: riza, ekran: peri+riza, yuz: riza.dertli}
 **RIZA [dertli]:** Elli bin mi? … Tekne dönünce öderim, kızım. {kime: peri, ekran: peri+riza, yuz: peri.normal}
 **CENGO [gulen]:** Merak etme, reis. Ben burada bedavaya çalışıyorum; bir sen değilsin. {kime: riza, ekran: cengo+riza, yuz: riza.dertli}
 **PERİ [kas]:** Anlaştık. İşe teknenin bağlı olduğu yerden, iskeleden başlarız. {kime: riza, ekran: peri+riza, yuz: riza.dertli}
-*Rıza Reis kapıdan çıkarken duruyor, kasketini elinde çeviriyor.* {gir: riza, gi: dertli, ekran: riza}
+*Rıza Reis kapıdan çıkarken duruyor, dönüp bakıyor.* {gir: riza, gi: dertli, ekran: riza}
 **RIZA [dertli]:** Bir de… oğlum Serkan'a söylemeyin. Dükkânı batmak üzere, derdi başından aşkın. Üzülür. {cik, kime: peri, ekran: peri+riza, yuz: peri.normal}
 
 ## sahne konusma
@@ -75,9 +75,9 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 **PERİ [normal]:** Plan şu: iskeleye gideriz, tutanağı okuruz, liman başkanlığına yazılı başvuru yaparız. {kime: cengo, ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [normal]:** Başvurunun cevabı gelene kadar reis batar. İskelenin çaycısına soralım; çay ocağı gece de açıktır. {kime: peri, ekran: peri+cengo, yuz: peri.normal}
 **PERİ [kas]:** Siz o çaycıyı tanıyor musunuz? {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
-**CENGO [normal]:** Tanırım. Bana üç bardak çay borcu var, bir türlü ödemedi. {kime: peri, ekran: peri+cengo, yuz: peri.kas}
+**CENGO [normal]:** Tanırım. Bana üç bardak çay borcu var, üzerinde hiç bozukluk bulunmaz. {kime: peri, ekran: peri+cengo, yuz: peri.kas}
 **PERİ [sinirli]:** Siz herkese mi borçlusunuz, yoksa herkes size mi borçlu? {kime: cengo, ekran: peri+cengo, yuz: cengo.normal}
-**CENGO [gulen]:** Bana borçlu olanlar konuşur. Benim borçlu olduklarımdan ben saklanırım. {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
+**CENGO [gulen]:** Bana borçlu olanlar kaçmaz konuşur. Ben borçlu olduklarımdan kaçarım. {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
 **PERİ [normal]:** O zaman sırayla: sizin çaycınız, iskele, bir de şu Kemal Reis. {kime: cengo, ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [kas]:** "Benim" çaycım değil, Peri. Bana borçlu, o kadar. Aradaki fark önemli. {kime: peri, ekran: peri+cengo, yuz: peri.normal}
 
@@ -89,9 +89,9 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 ⚙ BILGI-4: dümendekinin yüzü yok; Kemal'in yarım saati yanıltır.
 
 *İskelenin çay ocağı. Omzuna inen dalgalı kır saçlı, başında lacivert bir bere, ufak tefek bir adam bardakları diziyor.* {mekan}
-*Çaycı Cengo'yu görünce cebini yokluyor.* {gir: cayci, gi: normal, ekran: cayci}
-**ÇAYCI [normal]:** Üç bardak çay, Cengo. Al, ödedim. Borcum bitti mi? {kime: cengo, ekran: cengo+cayci, yuz: cengo.gulen}
-**CENGO [gulen]:** Bitti, usta. Şimdi bir de konuş. Salı gecesi Rıza Reis'in teknesini gördün mü? {kime: cayci, ekran: cengo+cayci, yuz: cayci.normal}
+*Çaycı Cengo'yu görünce cebini yokluyor.* {gir: cayci, gi: normal, ekran: cengo+cayci}
+**ÇAYCI [normal]:** Cengo'ya iki bardak çay geliyor. Borcum bitti mi, Cengo? {kime: cengo, ekran: cengo+cayci, yuz: cengo.gulen}
+**CENGO [gulen]:** Bitti, sayılır. Bir çaylık da sorumuz var. Salı gecesi Rıza Reis'in teknesini gördün mü? {kime: cayci, ekran: cengo+cayci, yuz: cayci.normal}
 **ÇAYCI [normal]:** Salı gece yarısı Nazlı'nın motoru çalıştı. Sesini kırk yıldır bilirim. Boğaz'a doğru, kuzeye gitti. {kime: cengo, ekran: cengo+cayci, yuz: cengo.kas}
 **ÇAYCI [normal]:** Dümendeki bana el salladı. Karanlıktı; yüzünü seçemedim, ben de salladım. {ekran: cengo+cayci, yuz: cengo.kas}
 **CENGO [kas]:** El sallayan hırsız görmedim ben. Kemal o gece neredeydi, usta? {kime: cayci, ekran: cengo+cayci, yuz: cayci.normal}
@@ -110,9 +110,9 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 *Karaköy iskelesi, balıkçı bağlaması. Nazlı'nın yeri boş; zincir babaya sarılı duruyor.* {mekan}
 *Zincirin kilidi kırılmamış, zorlanmamış. Cengo kilide eğiliyor.* {kare: D2}
 **CENGO [kas]:** Bu kilit anahtarla açılmış, Peri; sonra yeniden kilitlenmiş. Ya da benden iyi biri var, ona da inanmam. {kare: D2}
-**PERİ [kas]:** Rıza Reis yedek anahtarların evde, bir çekmecede durduğunu söylemişti. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
-**CENGO [kas]:** O evde reisten başka kim oturuyor? {kime: peri, ekran: peri+cengo, yuz: peri.kas}
-**PERİ [normal]:** Bir oğlu var: Serkan. Rıza Reis "ona söylemeyin" demişti. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
+**PERİ [kas]:** Rıza Reis yedek anahtarların evde durduğunu, yıllar önce kaybolduğunu söylemişti. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
+**CENGO [kas]:** O evde oturan reisten başka oğlu var! {kime: peri, ekran: peri+cengo, yuz: peri.kas}
+**PERİ [normal]:** Serkan. Rıza Reis "ona söylemeyin" demişti. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
 *Yan bağlamada iri, kızıl sakallı bir adam teknesinin başında; sarı bir balıkçı muşambası giymiş, elleri bileklerine kadar beyaz boya. Küpeştesi taze boyalı.* {gir: kemal, gi: normal, ekran: kemal}
 **PERİ [normal]:** Kemal Reis siz misiniz? Rıza Reis'in teknesi için geldik. {kime: kemal, ekran: peri+kemal, yuz: kemal.normal}
 **KEMAL [normal]:** Benim. Ne olacak? Rıza'nın teknesi beni ilgilendirmez. {kime: peri, ekran: peri+kemal, yuz: peri.normal}
@@ -120,31 +120,31 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 **KEMAL [normal]:** Teknemin başındaydım. Ne olacak? Ben her gece bir yerdeyim. {kime: peri, ekran: peri+kemal, yuz: peri.kas}
 **CENGO [kas]:** Nazlı iskeleden çıkarken sen neredeydin peki? {kime: kemal, ekran: cengo+kemal, yuz: kemal.normal}
 **KEMAL [ofkeli]:** Nazlı'yı ben ne yapayım? Benim teknem var; iki tekneyi aynı anda kim çeker? {kime: cengo, ekran: cengo+kemal, yuz: cengo.kas}
-**KEMAL [ofkeli]:** Hırsız arıyorsanız uzağa bakmayın. Bu iskeleyi benden iyi bilen var. {ekran: cengo+kemal, yuz: cengo.kas}
+**KEMAL [ofkeli]:** Hırsız arıyorsanız uzağa bakmayın. Bu iskele çok kalabalık. Bak tekne bağlayacak yer yok. {ekran: cengo+kemal, yuz: cengo.kas}
 **CENGO [kas]:** Bu bir itiraf mıydı, Peri, yoksa tavsiye mi? {kime: peri, ekran: peri+cengo, yuz: peri.kas}
 **PERİ [kas]:** Belki ikisi de. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
 
 ## ipucu bebek
 ⚙ arka: A11 · figurler: peri, cengo · set: manto
-⚙ akış: Bebek'te dizi seti. Peri "Beni tanırlar" der; asistan onu figüran sanar (şaka 1). "Lüks yat": beyaza boyanmış balıkçı teknesi, boyanın altında "Nazlı". Boyacı (ses): "Dün gece geldi, sabah biz boyadık." Tuba gelir, kovar.
+⚙ akış: Bebek'te dizi seti. Peri "Beni tanırlar" der; asistan onu figüran sanar (şaka 1). "Romantik aşk teknesi": beyaza boyanmış balıkçı teknesi, boyanın altında "Nazlı". Boyacı (ses): "Dün gece geldi, sabah biz boyadık." Tuba gelir, kovar.
 ⚙ "Aha!" anı: boyayı set yaptı; Kemal'in beyazı başka fırçadan.
 
 *Bebek. Sahil yolunda bir dizi seti: bariyerler, kablolar, jeneratör sesi.* {mekan}
 **PERİ [normal]:** Durun, ben hallederim. Beni burada herkes tanır. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
 **CENGO [kas]:** Kim tanır, Peri? Rıza Reis bile seni yanlış yarışmadan tanıdı. {kime: peri, ekran: peri+cengo, yuz: peri.normal}
 **PERİ [kas]:** Herkes. Ben güzellik kraliçesiydim; televizyon beni sever. {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
-*Kızıl küt saçlı, iri gözlüklü, boynunda kulaklık bir kız Peri'yi baştan aşağı süzüyor.* {gir: asistan, gi: normal, ekran: asistan}
+*Kızıl küt saçlı, iri gözlüklü, boynunda kulaklık bir kız Peri'yi baştan aşağı süzüyor.* {gir: asistan, gi: normal, ekran: peri+asistan}
 **ASİSTAN [normal]:** Figüranlar arkadan girer, abla. Kostüm çadırı solda. {kime: peri, ekran: peri+asistan, yuz: peri.kas}
 **PERİ [sinirli]:** Figüran mı? Ben figüran değilim, kızım! {kime: asistan, ekran: peri+asistan, yuz: asistan.normal}
 **CENGO [gulen]:** Kraliçeler de arkadan giriyormuş, Peri. Ben de bilmiyordum. {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
 **PERİ [sinirli]:** Bir kelime daha ederseniz maaşınızı keserim. {kime: cengo, ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [gulen]:** Önce bir maaş ver, sonra kes. {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
-**ASİSTAN [normal]:** *(telefonunu figüranlara gösteriyor)* Bu sezonun yıldızı burada: gerçek bir lüks yat! {cik, kime: peri, ekran: peri+asistan, yuz: peri.sinirli}
-*Setin ortasında "lüks yat": beyaza boyanmış, ahşap gövdeli, yaşlı bir balıkçı teknesi. Pruvadaki taze boyanın altından eski bir ad seçiliyor: Nazlı.* {kare: D3}
+**ASİSTAN [normal]:** Bu sezonun yıldızı burada: romantik bembeyaz bir aşk teknesi! {cik, kime: peri, ekran: peri+asistan, yuz: peri.sinirli}
+*Setin ortasında "romantik aşk teknesi": beyaza boyanmış, ahşap gövdeli, yaşlı bir balıkçı teknesi. Pruvadaki taze boyanın altından eski bir ad seçiliyor: Nazlı.* {kare: D3}
 **BOYACI:** Dokunmayın, boya daha kurumadı. Bu tekne dün gece geldi; sabah biz boyadık. {kare: D3}
 **PERİ [sinirli]:** Hırsızı bulduk, Cengo! Nazlı burada! {kime: cengo, ekran: peri+cengo, yuz: cengo.kas}
-**CENGO [kas]:** Hırsız kamera kurmaz, Peri. Bunlar başka bir iş çeviriyor. {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
-*Elinde üç telefonla, koyu saçları topuz, bir kadın koşarak geliyor; herkes ona "Tuba Hanım" diyor.* {gir: tuba, gi: normal, ekran: tuba}
+**CENGO [kas]:** Hırsız kamera kurmaz, Peri. Bunlar başka bir iş çeviriyor. Bu teknenin sahibiyle görüşebilir miyiz? {kime: peri, ekran: peri+cengo, yuz: peri.sinirli}
+*Elinde üç telefonla, koyu saçları topuz, bir kadın koşarak geliyor; herkes ona "Tuba Hanım" diyor.* {gir: tuba, gi: normal, ekran: peri+tuba}
 **TUBA [normal]:** Tekne bizim, belgesi tamam. Çekimdeyiz, lütfen gidin. {kime: peri, ekran: peri+tuba, yuz: peri.merakli}
 **PERİ [kas]:** Belgeyi görebilir miyim, Tuba Hanım? Bir bakıp gideceğim. {kime: tuba, ekran: peri+tuba, yuz: tuba.normal}
 **TUBA [normal]:** Çekimdeyiz dedim. Figüranlar da arkadan girer. {cik, kime: peri, ekran: peri+tuba, yuz: peri.kas}
@@ -152,24 +152,24 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 
 ## ipucu set_sorumlusu
 ⚙ arka: A12 · figurler: peri, cengo · set: manto
-⚙ akış: Set arkası, yemek masası. Cengo bir tabak pilavla Tuba'nın yanına oturur (şaka 2). Tuba açılır: Karaköy'den bir balıkçı, "sahibiyim" dedi; nakit, üç gün, günü otuz beş bin; cumartesi geri alacak. Adını sormadı, belge görmedi.
+⚙ akış: Set arkası, yemek masası. Cengo bir tabak pilavla Tuba'nın yanına oturur (şaka 2). Tuba açılır: Karaköy'den bir balıkçı, "sahibiyim" dedi; parası akşam elden, üç gün, günü elli beş bin; cumartesi geri alacak. Adını sormadı, belge görmedi.
 ⚙ BILGI-4: Tuba kiralayanın adını, yaşını, görünüşünü VERMEZ. "Karaköy'den bir balıkçı" Kemal'e de Serkan'a da uyar.
 
 *Set arkasında uzun bir yemek masası. Cengo bir tabak pilav alıp Tuba'nın yanına oturuyor.* {mekan, kare: K16}
 **CENGO [gulen]:** Pilavınız güzelmiş, Tuba Hanım. Setin aşçısına selamımı söyleyin. {gir: tuba, kime: tuba, ekran: cengo+tuba, yuz: tuba.normal}
 **TUBA [normal]:** Sen kimsin? Figüran değilsin; figüranlar yemeğe sonra gelir. {kime: cengo, ekran: cengo+tuba, yuz: cengo.gulen}
-**CENGO [normal]:** Teknenin sahibinin adamıyım. Nazlı'nın, yani sizin lüks yatın. {kime: tuba, ekran: cengo+tuba, yuz: tuba.normal}
+**CENGO [normal]:** Teknenin sahibinin adamıyım. Nazlı'nın, yani sizin aşk teknenizin. {kime: tuba, ekran: cengo+tuba, yuz: tuba.normal}
 **TUBA [normal]:** Sahibi mi? Biz tekneyi sahibinden kiraladık. Karaköy'den bir balıkçı geldi, "sahibiyim" dedi. {kime: cengo, ekran: cengo+tuba, yuz: cengo.normal}
-**TUBA [normal]:** Nakit verdik, üç günlüğüne; günü otuz beş bin. Cumartesi gelip geri alacak. {ekran: cengo+tuba, yuz: cengo.normal}
+**TUBA [normal]:** Akşam çekimden sonra parasını elden ödeyeceğim, üç günlüğüne; günü elli beş bin. {ekran: cengo+tuba, yuz: cengo.normal}
 **PERİ [kas]:** O balıkçının adı neydi, Tuba Hanım? {kime: tuba, ekran: peri+tuba, yuz: tuba.normal}
-**TUBA [normal]:** Sormadım. Nakit veren adama ad sorulmaz; ben de sormam. {kime: peri, ekran: peri+tuba, yuz: peri.kas}
+**TUBA [normal]:** Sormadım. Tekneyi bıraktı gitti; cumartesi gelip teknesini alacak. {kime: peri, ekran: peri+tuba, yuz: peri.kas}
 **PERİ [kas]:** Ruhsatını ya da herhangi bir belgesini gördünüz mü? {kime: tuba, ekran: peri+tuba, yuz: tuba.normal}
 **TUBA [normal]:** Göstermedi, ben de istemedim. Çekim cumaya yetişmezse ben yetişemem. {cik, kime: peri, ekran: peri+tuba, yuz: peri.kas}
 **CENGO [gulen]:** Pilavı da güzeldi, Peri. Bir tabak daha alsam ayıp olur mu? {kime: peri, ekran: peri+cengo, yuz: peri.kas}
 
 ## ipucu serkan
 ⚙ arka: A13 · figurler: peri, cengo · set: manto
-⚙ akış: Karaköy'de kepengi inik balık-ekmek dükkânı. Peri utanır ("oğluma söylemeyin"). Serkan sakin. Yedek anahtar? "Yıllar önce babamda kaldı." Kepengin üstünde ev sahibinin notu: "Cuma günü ya para ya anahtar." Borç yüz bine yakın.
+⚙ akış: Karaköy'de kepengi inik balık-ekmek dükkânı. Peri utanır ("oğluma söylemeyin"). Serkan sakin. Yedek anahtar? "Babamdadır." Kepengin üstünde ev sahibinin notu: "Cuma günü ya para ya anahtar." Borç yüz bine yakın.
 ⚙ BILGI-4: Serkan sakin; tek başına ele vermez. Borç notu sebebi gösterir, suçu değil.
 
 **PERİ [utanmis]:** Rıza Reis "oğluma söylemeyin" dedi. Şimdi oğlunun kapısındayız. {kime: cengo, ekran: peri+cengo, yuz: cengo.gulen}
@@ -178,35 +178,41 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 **PERİ [normal]:** Serkan Bey? Babanızın teknesi için geldik. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
 **SERKAN [normal]:** Duydum. Bütün iskele duydu. Babamla Kemal kavgalı, biliyorsunuz. {kime: peri, ekran: peri+serkan, yuz: peri.normal}
 **CENGO [kas]:** Teknenin yedek anahtarı kimde, Serkan? Babanın çekmecesinde yokmuş. {kime: serkan, ekran: cengo+serkan, yuz: serkan.normal}
-**SERKAN [normal]:** Yedek mi? Yıllar önce babamda kaldı. Evde bir yerdedir; çekmeceler karışık. {kime: cengo, ekran: cengo+serkan, yuz: cengo.kas}
+**SERKAN [normal]:** Yedek mi? Babamdadır. Evde bir yerdedir; çekmeceler karışık. {kime: cengo, ekran: cengo+serkan, yuz: cengo.kas}
 *Kepengin üstüne bantlanmış, el yazısı bir not: "Cuma günü ya para ya anahtar. — Ev sahibi."* {kare: D4}
 **PERİ [normal]:** Cuma gününe kadar ne kadar borcunuz var, Serkan Bey? {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
 **SERKAN [normal]:** Yüz bine yakın. Kira, veresiye balık… Bunun tekneyle ne alakası var? {kime: peri, ekran: peri+serkan, yuz: peri.normal}
 **PERİ [kas]:** Bilmiyorum. Henüz bilmiyorum. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
-**CENGO [kas]:** Dükkân kapalı, borç açık. Kepenk inince borç inmiyor, Peri. {kime: peri, ekran: peri+cengo, yuz: peri.kas}
+**CENGO [kas]:** Dükkân kapalı, borç açık. Kepenk inince borçlar silinmiyor, Peri. {kime: peri, ekran: peri+cengo, yuz: peri.kas}
 
 ---
 
 ## sahne yuzlesme_dogru
 ⚙ arka: A13 · figurler: peri, cengo · set: manto
-⚙ akış: Akşamüstü, dükkânın önü. Peri suçlar; Serkan güler, inkâr eder. Peri iki kanıtı olduğunu söyler (adıyla anmaz). Cengo babasının sözünü hatırlatır. Tetikleyici (YAPI-17): Peri Rıza Reis'i aramak için telefonu çıkarır; Serkan "Arama!" der, kaçar.
+⚙ akış: Akşamüstü, dükkânın önü: Kemal alacağını almaya, Tuba kirayı ödemeye gelmiş; Serkan ikisini bekliyor, Peri ile Cengo gelir (dört yüzleşmede aynı açılış — Onay 2, Oğuz Bey). Peri suçlar; Serkan güler, inkâr eder. Peri iki kanıtı olduğunu söyler (adıyla anmaz). Cengo babasının sözünü hatırlatır. Tetikleyici (YAPI-17): Peri Rıza Reis'i aramak için telefonu çıkarır; Serkan "Arama!" der, kaçar.
 ⚙ Oyuncu hangi doğru çifti seçtiyse aynı sahne; kanıt adıyla anılmaz (kiralama, borç, kilit sözü yok).
 
-*Akşamüstü. Serkan'ın dükkânının önü. Serkan kepengin önünde, elleri cebinde.* {gir: serkan, gi: normal, ekran: serkan}
-**PERİ [normal]:** Nazlı'yı siz götürdünüz, Serkan Bey. Nasıl götürdüğünüzü de biliyorum. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
+*Akşamüstü. Serkan'ın balık-ekmek dükkânının önü; kepenk yarı inik.* {mekan}
+*Kemal Reis alacağını almaya gelmiş.* {gir: kemal, gi: sokak, ekran: kemal}
+*Setin sorumlusu Tuba Hanım da gelmiş; getireceğini söylediği parayı getirmiş.* {gir: tuba, gi: normal, ekran: tuba}
+*Serkan ikisini kepengin önünde bekliyor, elleri cebinde. Peri ile Cengo o sırada sokağın başında görünüyor.* {gir: serkan, gi: normal, ekran: serkan}
+**PERİ [normal]:** Nazlı'yı siz aldınız, Serkan Bey. Nasıl aldığınızı da biliyorum. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
 **SERKAN [normal]:** Babamın teknesini ben mi alacağım? Siz ne diyorsunuz? {kime: peri, ekran: peri+serkan, yuz: peri.normal}
 **PERİ [kas]:** Elimde iki şey var, ikisi de sizi gösteriyor. İkisini de siz benden iyi biliyorsunuz. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
-**CENGO [kas]:** Baban "oğluma söylemeyin, üzülür" dedi, Serkan. Seni korudu; sen de onu böyle korudun. {kime: serkan, ekran: cengo+serkan, yuz: serkan.normal}
+**CENGO [kas]:** Baban "oğluma söylemeyin, üzülür" dedi, Serkan. Seni korudu; sen de Nazlı'yı böyle korudun. {kime: serkan, ekran: cengo+serkan, yuz: serkan.normal}
 **PERİ [telefon]:** Rıza Reis'i arıyorum. Gelsin, oğlunu kendisi dinlesin. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
 **SERKAN [panik]:** Arama! Babam duymasın! {kime: peri, ekran: peri+serkan, yuz: peri.telefon}
 *Serkan kepengin önünden fırlayıp koşuyor.* {cik}
 
 ## sahne yuzlesme_zayif
 ⚙ arka: A13 · figurler: peri, cengo · set: manto
-⚙ akış: Peri suçlar ama kanıtı tutmaz; Serkan sertleşir. Peri "o zaman babanız karar versin" deyip telefonu çıkarır; Serkan "Arama!" der, kaçar.
+⚙ akış: Aynı açılış (Kemal alacağı, Tuba kira parası için gelmiş). Peri suçlar ama kanıtı tutmaz; Serkan sertleşir. Peri "o zaman babanız karar versin" deyip telefonu çıkarır; Serkan "Arama!" der, kaçar.
 
-*Akşamüstü. Serkan'ın dükkânının önü. Serkan kepengin önünde, elleri cebinde.* {gir: serkan, gi: normal, ekran: serkan}
-**PERİ [normal]:** Nazlı'yı siz götürdünüz, Serkan Bey. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
+*Akşamüstü. Serkan'ın balık-ekmek dükkânının önü; kepenk yarı inik.* {mekan}
+*Kemal Reis alacağını almaya gelmiş.* {gir: kemal, gi: sokak, ekran: kemal}
+*Setin sorumlusu Tuba Hanım da gelmiş; getireceğini söylediği parayı getirmiş.* {gir: tuba, gi: normal, ekran: tuba}
+*Serkan ikisini kepengin önünde bekliyor, elleri cebinde. Peri ile Cengo o sırada sokağın başında görünüyor.* {gir: serkan, gi: normal, ekran: serkan}
+**PERİ [normal]:** Nazlı'yı siz aldınız, Serkan Bey. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
 **SERKAN [normal]:** Ne kanıtınız var? Gösterin, bakalım. {kime: peri, ekran: peri+serkan, yuz: peri.normal}
 **PERİ [utanmis]:** Elimde bir şey var, ama sizi köşeye sıkıştıracak kadar değil. {kime: serkan, ekran: peri+serkan, yuz: serkan.normal}
 **SERKAN [normal]:** O zaman gidin işinize. Babamın derdi yetmiyor, bir de siz mi çıktınız? {kime: peri, ekran: peri+serkan, yuz: peri.aci}
@@ -217,10 +223,13 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 
 ## sahne yuzlesme_kemal
 ⚙ arka: A13 · figurler: peri, cengo · set: manto
-⚙ akış: Kemal, Serkan'dan alacağını istemeye dükkâna gelmiş. Peri onu suçlar. Kemal öfkelenir, gerçeği ele verir: dümende Rıza'nın oğlu vardı. Cengo: "Gördün de sustun mu?" Kemal: Rıza'yla kavgalı. Herkes Serkan'a döner; Peri telefonu çıkarır; Serkan "Arama!" der, kaçar.
+⚙ akış: Aynı açılış (Kemal alacağı, Tuba kira parası için gelmiş). Peri Kemal'i suçlar. Kemal öfkelenir, gerçeği ele verir: dümende Rıza'nın oğlu vardı. Cengo: "Gördün de sustun mu?" Kemal: Rıza'yla kavgalı. Herkes Serkan'a döner; Peri telefonu çıkarır; Serkan "Arama!" der, kaçar.
 
-*Akşamüstü. Serkan'ın dükkânının önü. Kemal Reis, Serkan'dan alacağını istemeye gelmiş; elinde veresiye defteri.* {mekan}
-**PERİ [kas]:** Kemal Reis. Nazlı'yı siz götürdünüz. {gir: kemal, gi: sokak, kime: kemal, ekran: peri+kemal, yuz: kemal.sokak}
+*Akşamüstü. Serkan'ın balık-ekmek dükkânının önü; kepenk yarı inik.* {mekan}
+*Kemal Reis alacağını almaya gelmiş.* {gir: kemal, gi: sokak, ekran: kemal}
+*Setin sorumlusu Tuba Hanım da gelmiş; getireceğini söylediği parayı getirmiş.* {gir: tuba, gi: normal, ekran: tuba}
+*Serkan ikisini kepengin önünde bekliyor, elleri cebinde. Peri ile Cengo o sırada sokağın başında görünüyor.* {gir: serkan, gi: normal, ekran: serkan}
+**PERİ [kas]:** Kemal Reis. Nazlı'yı siz aldınız. {kime: kemal, ekran: peri+kemal, yuz: kemal.sokak}
 **KEMAL [sokak]:** Ben mi? Ben buraya alacağımı almaya geldim, hanım! {kime: peri, ekran: peri+kemal, yuz: peri.kas}
 **KEMAL [ofkeli]:** Dümende Rıza'nın oğlu vardı. Salı gece yarısı, gözümle gördüm! {ekran: peri+kemal, yuz: peri.kas}
 **CENGO [kas]:** Gördün de sustun mu, Kemal Reis? Reis sabahtan beri seni suçluyor. {kime: kemal, ekran: cengo+kemal, yuz: kemal.ofkeli}
@@ -232,15 +241,18 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 
 ## sahne yuzlesme_tuba
 ⚙ arka: A13 · figurler: peri, cengo · set: manto
-⚙ akış: Tuba sette; yüzleşme telefonla, hoparlörden (YAPI-18). Tuba: kiraladık, Karaköylü bir balıkçı, cumartesi teslim alacak. Herkes Serkan'a döner; Peri Rıza Reis'i aramak ister; Serkan "Arama!" der, kaçar.
+⚙ akış: Aynı açılış; Tuba kirayı ödemeye dükkânın önüne gelmiş (YAPI-18: onu oraya getiren sebep). Tuba: kiraladık, Karaköylü bir balıkçı; parasını getirdim, cumartesi teslim alacak. Herkes Serkan'a döner; Peri Rıza Reis'i aramak ister; Serkan "Arama!" der, kaçar.
 
-*Akşamüstü. Serkan'ın dükkânının önü. Peri, Serkan'ın gözü önünde Tuba'yı arıyor; hoparlörü açıyor. Serkan kepengin önünde, ensesini kaşıyarak dinliyor.* {gir: serkan, gi: normal, ekran: serkan}
-**PERİ [telefon]:** Tuba Hanım, Nazlı'yı siz çaldınız. Tekne sizin setinizde. {ekran: peri, yuz: peri.telefon}
-**TUBA_TEL:** Çaldık mı? Kiraladık! Karaköylü bir balıkçı geldi, "sahibiyim" dedi. {ekran: peri, yuz: peri.telefon}
-**TUBA_TEL:** Parasını peşin aldı. Cumartesi sabah gelip teknesini teslim alacak! {ekran: peri, yuz: peri.telefon}
-**CENGO [kas]:** Karaköylü bir balıkçı, Peri. Cumartesi sabah gelecekmiş. {kime: peri, ekran: peri+cengo, yuz: peri.telefon}
+*Akşamüstü. Serkan'ın balık-ekmek dükkânının önü; kepenk yarı inik.* {mekan}
+*Kemal Reis alacağını almaya gelmiş.* {gir: kemal, gi: sokak, ekran: kemal}
+*Setin sorumlusu Tuba Hanım da gelmiş; getireceğini söylediği parayı getirmiş.* {gir: tuba, gi: normal, ekran: tuba}
+*Serkan ikisini kepengin önünde bekliyor, elleri cebinde. Peri ile Cengo o sırada sokağın başında görünüyor.* {gir: serkan, gi: normal, ekran: serkan}
+**PERİ [kas]:** Tuba Hanım, Nazlı'yı siz çaldınız. Tekne sizin setinizde. {kime: tuba, ekran: peri+tuba, yuz: tuba.normal}
+**TUBA [normal]:** Çaldık mı? Kiraladık! Karaköylü bir balıkçı geldi, "sahibiyim" dedi. {kime: peri, ekran: peri+tuba, yuz: peri.kas}
+**TUBA [normal]:** Parasını getirdim; şimdi elden ödeyecektim. Cumartesi sabah gelip teknesini teslim alacak! {ekran: peri+tuba, yuz: peri.kas}
+**CENGO [kas]:** Karaköylü bir balıkçı, Peri. Cumartesi sabah gelecekmiş. {kime: peri, ekran: peri+cengo, yuz: peri.kas}
 *Herkes Serkan'a dönüyor. Serkan'ın yüzü bembeyaz.* {gir: serkan, gi: panik, ekran: serkan}
-**PERİ [telefon]:** Tuba Hanım'ı kapatıyorum. Şimdi Rıza Reis'i arıyorum; o da dinlesin. {kime: serkan, ekran: peri+serkan, yuz: serkan.panik}
+**PERİ [telefon]:** Rıza Reis'i arıyorum. Gelsin, oğlunu kendisi dinlesin. {kime: serkan, ekran: peri+serkan, yuz: serkan.panik}
 **SERKAN [panik]:** Arama! Babam duymasın! {kime: peri, ekran: peri+serkan, yuz: peri.telefon}
 *Serkan kepengin önünden fırlayıp koşuyor.* {cik}
 
@@ -261,12 +273,12 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 *Peri çarşafı üstünden atıyor, koşmaya devam ediyor.* {kare: K11c, arka: A9}
 *Serkan rıhtıma kaçıyor; ıslak taşlarda balıkçıların sabah avıyla dolu kasalara takılıyor. Kasa devriliyor, levrekler rıhtıma saçılıyor. Arkadan topuklularıyla koşan Peri levreklerin üstünde kayıyor ve kasaların içine oturuyor.* {kare: K8, arka: A9}
 *Serkan levreklere basıyor, kayıyor, sırt üstü düşüyor. Cengo nefes nefese kestirmeden çıkıyor ve yerdeki Serkan'ın yakasına yapışıyor.* {kare: K12}
-**CENGO [gulen]:** Sen düştün, o kaydı. Ekip işi, Peri. {kare: K12, set: balikli}
+**CENGO [gulen]:** Sen kaydın, o düştü. Ekip işi, Peri. {kare: K12, set: balikli}
 **PERİ [sinirli]:** *(saçından pul ayıklayarak)* Planlamıştım. {kare: K8}
 **SERKAN [normal]:** Tamam! Ben aldım. Yedek anahtar bendeydi; babam yıllar önce vermişti, unuttu. {gir: serkan, kime: peri, ekran: peri+serkan, yuz: peri.sinirli}
 **SERKAN [normal]:** Cuma günü borcumu ödemem lazım. Tekneyi bir dizi setine kiraladım, üç günlüğüne. {ekran: peri+serkan, yuz: peri.sinirli}
-**SERKAN [normal]:** Cumartesi sabah yerine koyacaktım. Babam hiçbir şey bilmeyecekti. {ekran: peri+serkan, yuz: peri.sinirli}
-*Peri ayağa kalkıyor. Bir şey kıpırdıyor: göğsünün arasına küçük bir istavrit sıkışmış. Peri kıpkırmızı, iki parmağıyla kuyruğundan çekip çıkarıyor.* {cengo: gulen, peri: utanmis}
+**SERKAN [normal]:** Cumartesi sabah yerine koyacaktım. Babam hiçbir şey bilmeyecekti. Tekneyi de boyattım diyecektim, sevinecekti. {ekran: peri+serkan, yuz: peri.sinirli}
+*Peri ayağa kalkıyor. Bir şey kıpırdıyor: göğsünün arasına küçük bir istavrit sıkışmış. Peri kıpkırmızı, iki parmağıyla kuyruğundan çekip çıkarıyor.* {cengo: gulen, peri: istavrit}
 **PERİ [istavrit]:** *(istavriti havada tutarak)* Bunu kime veriyorum? {kime: cengo, ekran: peri+cengo, yuz: cengo.gulen}
 **CENGO [gulen]:** Akşam yemeği çıktı. Senin felaketin hep bir şey getiriyor, Peri. {kime: peri, ekran: peri+cengo, yuz: peri.istavrit}
 *Çaycı ocaktan hortumu uzatıyor. Peri gözlerini kapatıp bekliyor; su saçındaki son pulları da götürüyor.* {kare: K9}
@@ -310,7 +322,7 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 **kemal_inkar:** Kemal'in sözü
 **set_teknesi:** Setteki beyaz tekne
 **nazli_izi:** Boyanın altındaki ad
-**yat_tanitimi:** "Lüks yat"
+**yat_tanitimi:** "Aşk teknesi"
 **set_boyadi:** Boyayı set yaptı
 **tuba_ters:** Tuba'nın tavrı
 **kiralayan_balikci:** Kiralayan balıkçı
@@ -326,17 +338,17 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 ⚙ "Dosyanın tamamı" ekranı (RAF-65). Gerçekte ne oldu, olay sırasıyla; masumlar o gece neredeydi.
 
 **HİKÂYE:** Rıza Reis'in oğlu Serkan'ın balık-ekmek dükkânı batıyordu; cuma günü ödemesi gereken yüz bine yakın borcu vardı. Alacaklılarından biri Kemal Reis'ti.
-**HİKÂYE:** Serkan babasına söylemeden Nazlı'yı üç günlüğüne bir dizi setine kiraladı: günü otuz beş bin, nakit.
+**HİKÂYE:** Serkan babasına söylemeden Nazlı'yı üç günlüğüne bir dizi setine kiraladı: günü elli beş bin, nakit.
 **HİKÂYE:** Salı gece yarısı, babasının yıllar önce verip unuttuğu yedek anahtarla zinciri açtı, tekneyi çalıştırdı, zinciri yeniden kilitledi. Çaycı motoru duydu ama el sallayanın yüzünü seçemedi.
 **HİKÂYE:** Kemal Reis o saatte iskeledeydi: öğleden sonra boyadığı kendi teknesine branda örtmeye gitmişti, ellerindeki beyaz boya o yüzdendi. Serkan'ı gördü ama Rıza'yla kavgalı olduğu için sustu.
-**HİKÂYE:** Bebek'te set ekibi tekneyi beyaza boyadı; dizide "lüks yat" oldu. Setin sorumlusu Tuba tekneyi Karaköy'den bir balıkçıdan kiraladığını sanıyordu; kiralayanın sahibi olmadığını bilmiyordu.
+**HİKÂYE:** Bebek'te set ekibi tekneyi beyaza boyadı; dizide "romantik aşk teknesi" oldu. Setin sorumlusu Tuba tekneyi Karaköy'den bir balıkçıdan kiraladığını sanıyordu; kiralayanın sahibi olmadığını bilmiyordu.
 **HİKÂYE:** Serkan cuma borcunu ödeyecek, cumartesi sabahı tekneyi sessizce geri getirecekti.
 
 ## karar sete_gotur
 ⚙ etiket: Rıza Reis'i sete götür
 
 **SEÇENEK:** “Babanı sete götüreceğim. Teknesini kendi gözüyle görsün.”
-**SONUÇ:** Peri Rıza Reis'i Bebek'e, sete götürdü. Rıza çekimin ortasında tekneye çıktı, boyaya tırnağını geçirdi; çekim durdu. Tuba kiralayanı herkesin önünde tarif etti; Rıza oğlunun yaptığını kırk kişinin içinde öğrendi. Yapım, Serkan'dan kira parasını geri istedi. Nazlı o akşam iskeleye döndü, beyaz. Rıza ücreti iskelede, tek söz etmeden saydı.
+**SONUÇ:** Peri Rıza Reis'i sete götürdü. Rıza çekimin ortasında tekneye çıktı, dümene sarıldı; çekim durdu. Setin sorumlusu kiralayanı herkesin önünde tarif etti; Rıza oğlunun yaptığını kırk kişinin içinde öğrendi. Yapım, Serkan'dan kira parasını geri istedi. Nazlı o akşam iskeleye döndü. Rıza ücreti iskelede, tek söz etmeden saydı.
 **CENGO [gulen]:** Bütün çekimi bir figüranın yanında ayakta izledim, Peri. Dizinin en iyi bölümüydü. {yuz: peri.normal}
 **DEFTER:** Rıza Reis teknesine sette kavuştu; oğlunun yaptığını herkesin önünde öğrendi.
 
@@ -352,7 +364,7 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 ⚙ etiket: Serkan'la anlaş, tekneyi sessizce geri getir
 
 **SEÇENEK:** “Cumartesi sabah tekneyi getir. Babana bir şey söylemeyeceğim.”
-**SONUÇ:** Peri Serkan'la anlaştı: çekim cuma bitecek, tekne cumartesi sabahı iskelede olacak, boyasını yapım sökecek. Rıza Reis'e "Gençler almış, Bebek'te bırakmışlar; cumartesi getiriyorlar" dedi. Rıza inanmadı, sormadı. Üç gün daha denize çıkamadı. Cumartesi teknesini iskelede buldu; ücreti ödedi, Peri'nin yüzüne bakmadı.
+**SONUÇ:** Peri Serkan'la anlaştı: çekim cuma bitecek, tekne cumartesi sabahı iskelede olacak. Rıza Reis'e "Gençler almış, bir dizide kullanıyorlarmış; cumartesi getiriyorlar" dedi. Rıza inanmadı, sormadı. Üç gün daha denize çıkamadı. Cumartesi teknesini iskelede buldu; ücreti ödedi, Peri'nin yüzüne bakmadı.
 **CENGO [kas]:** Serkan'a söyledim, Peri: cumartesi sabah. Bir dakika geç kalırsa babası da duyar, ben de. {yuz: peri.utanmis}
 **DEFTER:** Rıza Reis'e yalan söyledim. Tekne cumartesi döndü.
 
@@ -360,7 +372,7 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 ⚙ etiket: Yapımcıya susmayı sat
 
 **SEÇENEK:** “Yapımcıyla konuşacağım. Susmamın bir bedeli var.”
-**SONUÇ:** Peri sete döndü, yapımcıyla bir "danışmanlık sözleşmesi" imzaladı. Konusu: dizinin "lüks yatının" boyanmış bir balıkçı teknesi olduğunu kimseye söylememek. Yapımcı on bin ödedi, hem de hızlı. Nazlı çekim bitene kadar sette kaldı; Rıza Reis üç gün daha denize çıkamadı. Cumartesi teknesini iskelede, beyaz buldu; ücreti ödedi.
+**SONUÇ:** Peri sete döndü, yapımcıyla bir "danışmanlık sözleşmesi" imzaladı. Konusu: dizideki teknenin nereden geldiğini kimseye söylememek. Yapımcı on bin ödedi, hem de hızlı. Nazlı çekim bitene kadar sette kaldı; Rıza Reis üç gün daha denize çıkamadı. Cumartesi teknesini iskelede buldu; ücreti ödedi.
 **CENGO [kas]:** Yapımcının yüzünü gördün mü, Peri? On dakika güldüm. Sonra iskeleye baktım. Boş. {yuz: peri.utanmis}
 **DEFTER:** Yapımcı on bin ödedi. Rıza Reis üç gün iskelede bekledi.
 
@@ -378,7 +390,7 @@ cümlesi; Cengo'nun karar ve kanıt satırları büroda, kendi ağzından, etike
 *Cengo geri dönüyor. Teli kilide sokuyor; bir çıt, kapı kilitleniyor.* {kare: D1}
 *Teli kilitte bırakıyor. Peri'ye uzatmıyor.* {bag: dusuk, kare: D1}
 **CENGO [normal]:** Lazım olursa. {bag: dusuk, kime: peri, ekran: peri+cengo, yuz: peri.normal}
-*Peri teli almıyor. Cengo dönünce teli kilitten çekiyor ve Peri görmeden mantosunun cebine koyuyor.* {bag: dusuk}
+*Peri teli almıyor. Peri arkasını dönünce Cengo teli kilitten çekiyor, sessizce onun mantosunun cebine koyuyor.* {bag: dusuk}
 *Teli Peri'nin avucuna koyuyor. Eli bir an orada kalıyor.* {bag: yuksek, kare: K18}
 **PERİ [tel]:** Ben hırsız değilim, Cengo. Kilit kurcalamam. {bag: yuksek, kare: K18}
 **CENGO [yumusak]:** Biliyorum. Cebinde dursun. {bag: yuksek, kime: peri, ekran: peri+cengo, yuz: peri.tel}

@@ -21,3 +21,5 @@ Saat yalnız Oğuz Bey'in sözüyle durur/başlar. Saat kabukta düz `date` ile 
 | 1 Form | 4 Ara ~08.30 | 4 Ara 08.58 | — | ~28 dk | hikâye korunur (Oğuz Bey); benzerlik aracı DURDU → Serkan, Kemal, Çaycı yeni görünüş → GEÇTİ |
 | 2 Onay 1 | 4 Ara 08.58 | 4 Ara 09.01 | ~3 dk | — | 6 soru, hepsi ✅; resim kararı hikâye donunca (adım 8) |
 | 3 Diyalog + 4 Veri | 4 Ara 09.01 | 4 Ara 09.11 | — | ~10 dk | 195 satır; doğrulayıcı PASS, 8/8 test; ücret eşit, kesinti yok |
+| 5 Görselsiz tur + taramalar | 4 Ara 15.30 | 4 Ara 15.43 | — | ~20 dk | 5 yol hatasız; sızıntı 6 (SONUÇ'larda Bebek/beyaz/boya/Tuba) silindi; adı geçen-ekranda yok 5 + satır–resim İŞ 4 düzeldi; 2 netleştirme |
+| 6 Onay 2 | 4 Ara 15.45 | 6 Ara 13.33 | 5 düzeltme turu | — | Oğuz Bey: okuma `vaka1_okuma.md`; 26 replik düzeltildi, kira günü 55.000 ₺, "aşk teknesi", Serkan "Babamdadır", Tuba kirayı akşam elden öder; dört yüzleşme aynı açılışla (dükkânın önünde Kemal alacağı, Tuba parası için). Her turda doğrulayıcı, 8 test, sızıntı temiz; 4 yolda tur hatasız. "Bitti, commit'le" — **hikâye dondu** |
