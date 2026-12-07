@@ -26,3 +26,10 @@ sonra satırlarla gözle karşılaştırıldı. Hiçbir resim değiştirilmedi; 
 Uygun bulunanlar: mekânlarda manto askıda (A1, A2, A3) → giyilince askı boş (A3b); Peri'nin saçı topuz; çay tepsisi,
 taç, kâğıt + anahtar, cüzdan satırlarında; D1'de tel ve bileklik; A5c'de büro kapısı han koridoruna açılıyor (KAR-25); Cengo'nun
 cebinden sarkan bordo kravat KAR-24'e uygun.
+
+## Kararlar ve düzeltmeler (7 Aralık 2026, Oğuz Bey)
+
+- **1. Manto kuşağı:** eskiler kalsın. K13, `manto.kagit`, `manto.cuzdan` değişmedi (yeni denemeler üretildi, Oğuz Bey istemedi).
+- **2. K13 tekme:** eski K13 kalsın (Peri'nin kapıyı açmaya çalıştığı ilk resim değişmesin).
+- **3. K14:** düzeltildi — G4: Hilmi Bey bir elinde kristal, öbür eliyle listeye çizgi çekiyor.
+- **4. Cengo'nun bilekliği:** düzeltildi — G8–G11 (`cengo.normal`, `gulen`, `buyrun`, `kas`): bileklik SOL bilekte; yüz, poz, kıyafet aynı. Araçların hepsi GEÇTİ.

@@ -12,7 +12,10 @@
 > **Barbaros için:** Oğuz Bey'in isteğiyle Hilmi Bey'in yalnız yüzü ve saçı değişti: genç, yuvarlak yüz, ortadan ayrık koyu sarı saç,
 > kısa sakal, kahverengi kemik gözlük. Kıyafet, poz, öbür karakterler ve mekânlar aynı. 4 resim onaylı: `uretim/v0/onayli/`
 > (G1 ciddi, G2 gülen, G3 uzatır, G4 K14). Tam sarı saç Kaan'a (V7) benzediği için koyu sarı seçildi; sınırdaki tarz/benzerlik
-> "kalsın"ları `sablon/vakalar/vaka0_kapi.md`'de. **Gömme (figürler + yeni `portre_hilmi`) 100 MB cevabını bekliyor.**
+> "kalsın"ları `sablon/vakalar/vaka0_kapi.md`'de.
+> Giriş denetimi (`uretim/v0/DENETIM.md`) sonrası: K14'te Hilmi Bey listeye yazıyor (G4); Cengo'nun 4 temel figüründe (`normal`,
+> `gulen`, `buyrun`, `kas` — Vaka 1'de de kullanılıyor) bileklik artık SOL bilekte (G8–G11, KAR-24). K13 ve Peri'nin manto figürleri eski kalır.
+> **Gömme (figürler + yeni `portre_hilmi`) 100 MB cevabını bekliyor.**
 
 > ## ✏️ ORTAKTAN NOT — GİRİŞTE 7 REPLİK DEĞİŞTİ (7 Aralık 2026, Oğuz Bey)
 > **Barbaros için:** Açılışta (haciz, manto, Cengo sahneleri) yedi replik Oğuz Bey'in isteğiyle değişti (`YENI_VAKA_1.md` + `yeni/acilis.json`).
