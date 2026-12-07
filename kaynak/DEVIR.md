@@ -8,6 +8,10 @@
 
 ---
 
+> ## ✏️ ORTAKTAN NOT — GİRİŞTE 7 REPLİK DEĞİŞTİ (7 Aralık 2026, Oğuz Bey)
+> **Barbaros için:** Açılışta (haciz, manto, Cengo sahneleri) yedi replik Oğuz Bey'in isteğiyle değişti (`YENI_VAKA_1.md` + `yeni/acilis.json`).
+> Girişin okuma belgesi eklendi: `sablon/vakalar/giris_okuma.md` (üreten araç `kaynak/arac_giris_okuma.js`; satır no = acilis.json satırı).
+
 > ## ⚠️ ORTAKTAN NOT — OYUN SAYFASI 100 MB SINIRINDA (6 Aralık 2026 gece, Oğuz Bey) — CEVABINI BEKLİYOR
 > **Barbaros için:** Vaka 1 gömüldükten sonra `yeni/index.html` **98,56 MB** oldu; push'ta GitHub uyardı (GH001). GitHub 100 MB'ı
 > geçen dosyayı reddeder: birkaç resim daha eklenirse gönderim durur. Ayrıca her derleme 100 MB'lık dosyayı yeniden commit'liyor, depo

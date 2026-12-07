@@ -35,7 +35,7 @@ sesi geliyor.*
 **PERİ [normal]:** Dikkatli indirin. Kristalleri sayılıdır.
 **HİLMİ BEY:** Kaç tane?
 **PERİ [utanmis]:** Bilmiyorum. Sayan dolandırıcı avukatımdı.
-**HİLMİ BEY:** Biz sayarız, hanımefendi. Bizim işimiz o.
+**HİLMİ BEY:** Biz de sayarız, hanımefendi. Bizim işimiz o.
 
 ⚙ arka plan → A2 (ters açı; avize sökülmüş, yerde). Taç bölümü de burada geçer — A1'e dönülmez, A1'de avize hâlâ asılı.
 
@@ -66,14 +66,14 @@ daha nazikçe çekiyor. Peri bırakıyor. Taç bir kolinin içine giriyor; koli 
 
 **HİLMİ BEY:** Bir de bu var. *(bir anahtar ve katlanmış bir kâğıt uzatır)* Değersiz olduğu için haczetmediğimiz tek şey. Bir şirket.
 **PERİ [kas]:** Benim şirketim yok.
-**HİLMİ BEY:** Kâğıtta var. Paravan Dedektiflik. Avukatınız kurmuş, vergi için. Anahtarı onun çekmecesinden çıktı.
-**PERİ [aci]:** Avukatım benim adıma çok şey kurmuş. En büyüğü tuzaktı.
+**HİLMİ BEY:** Kâğıtta var. Paravan Dedektiflik. Avukatınız kurmuş, vergi ödememek için.
+**PERİ [aci]:** Avukatım beni çok düşünürdü. Bana tuzak kurarken her şeyi düşünmüş.
 **HİLMİ BEY:** Adresi burada. Karaköy, bir hanın üçüncü katı.
 **PERİ [kas]:** Dedektiflik mi? Ben dedektiflikten anlamam.
 **HİLMİ BEY:** Bu mesleğin kanunu yok. Doksan dörtte bir kanun hazırlanmış, yürürlüğe girmemiş.
 **PERİ:** Yani yasak mı?
 **HİLMİ BEY:** Yasak değil. Ama var da sayılmaz. *(kâğıda bakar)* Sizin şirket gibi.
-**PERİ [normal]:** Teşekkür ederim. Bugün duyduğum en kibar hakaret bu.
+**PERİ [normal]:** Teşekkür ederim. Bugün duyduğum en güzel haber bu.
 
 *Peri askıdaki kırmızı mantoya uzanıyor. Hilmi Bey listeye bakıyor.*
 
@@ -122,7 +122,7 @@ bakan penceresinin camında da aynı yazı, ters okunuyor.*
 
 **CENGO [buyrun]:** Buyrun. *(teli göğüs cebine koymuş, eliyle içeri yol veriyor)*
 **PERİ [kas]:** Kilit açmayı nereden biliyorsunuz?
-**CENGO [normal]:** Herkes bilir. Ben sadece utanmıyorum.
+**CENGO [normal]:** İnternetteki videolardan. Azıcık uğraşınca oluyor.
 **PERİ [normal]:** Teşekkür ederim. Şimdi gidebilirsiniz.
 **CENGO:** Gidemem. Maaşım yatmadı.
 **PERİ [merakli]:** Ne maaşı?
@@ -130,7 +130,7 @@ bakan penceresinin camında da aynı yazı, ters okunuyor.*
 **PERİ [kas]:** Bu şirketin çalışanı yok.
 **CENGO:** Bordroda var. Yedi yıldır.
 **PERİ:** Yedi yıldır ne iş yapıyorsunuz?
-**CENGO [gulen]:** Hiç. Çok da iyi yapıyorum.
+**CENGO [gulen]:** Hiç. Ama işimi çok iyi yapıyorum.
 **PERİ [sinirli]:** Sizi kim işe aldı?
 **CENGO [normal]:** Bilmiyorum. Bir gün hesabıma para yattı. Sonraki ay yine yattı. Sormadım; ayıp olur diye.
 **PERİ [kas]:** *(kâğıda bakar)* Şirket gerçek görünsün diye bordroya bir isim yazmış. Sizinkini.
@@ -138,7 +138,7 @@ bakan penceresinin camında da aynı yazı, ters okunuyor.*
 **PERİ [normal]:** Bu şirketi kuran avukat üç ay önce ülkeden kaçtı. Benim bütün paramla.
 **CENGO [kas]:** Üç ay önce mi? Maaşım da üç aydır yatmıyor. Benim maaşım da onda mı?
 **PERİ:** Muhtemelen.
-**CENGO:** Üç aydır her pazartesi geliyorum. Kapı hep kilitli.
+**CENGO:** Maaşım ödenmeyince sık sık geldim buraya. Kapı hep kilitli.
 **PERİ [kas]:** Kilidi iki saniyede açıyorsunuz.
 **CENGO [normal]:** İzinsiz girmem. Ben kibar bir adamım.
 **PERİ:** Az önce girdiniz.
