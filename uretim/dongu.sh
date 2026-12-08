@@ -81,7 +81,7 @@ kol() {
     # (commit kapısı da onayli/'e giren resimde araçları yeniden koşar, geçmeyeni kaydettirmez). Benzerlik DUR (çıkış 3) →
     # ölçü ayırt etmiyor, sahibine sorulur: döngü DUR dosyasını koyar, bütün kollar durur.
     if [ "$sonuc" = uretildi ]; then
-      cikti=$(cd ../../kaynak && "$PY" arac_tarz.py --uretim "v$N" "G$n" 2>/dev/null); tk=$?; tz=$(head -1 <<<"$cikti")
+      cikti=$(cd ../../kaynak && "$PY" arac_tarz.py --uretim "v$N" "G$n" 2>/dev/null); tk=$?; tz=$(grep -m1 -E '^(GEÇTİ|ŞÜPHELİ|KALDI) ' <<<"$cikti")  # ilk satırlar çapa özeti; karar satırını al
       echo "kol$k: G$n TARZ: ${tz:-araç çalışmadı}"
       printf 'G%s\t%s\t%s\n' "$n" "$(date +%H:%M)" "${tz:-araç çalışmadı}" >> "$LOG/tarz.tsv"
       # Yazılımla yüz (kimlik) denetimi (14 Kasım 2026, sahibi): Peri, Cengo, Gizem figür/kartında kapı; karede yalnız bilgi.
