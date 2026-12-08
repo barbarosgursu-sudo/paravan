@@ -40,7 +40,7 @@
     "K11c": "ara_k11c.webp",
     "K12": "ara_k12.webp",
     "K13": "ara_k13_anahtar.webp",
-    "K14": "ara_k14_kristal.webp",
+    "K14": "ara_k14.webp",
     "K15": "ara_k15_aski.webp",
     "K16": "ara_k16_pilav.webp",
     "K17": "ara_k17_anahtar_aksam.webp",
@@ -1335,6 +1335,13 @@
     "serkan.panik",
     "kemal.ofkeli",
     "kemal.sokak",
-    "kemal.sokak_ofkeli"
+    "kemal.sokak_ofkeli",
+    "hilmi.ciddi",
+    "hilmi.gulen",
+    "hilmi.uzatir",
+    "cengo.normal",
+    "cengo.gulen",
+    "cengo.buyrun",
+    "cengo.kas"
   ]
 }

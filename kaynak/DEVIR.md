@@ -8,6 +8,12 @@
 
 ---
 
+> ## 🖼️ ORTAKTAN NOT — GİRİŞİN BEKLEYEN RESİMLERİ GÖMÜLDÜ (8 Aralık 2026, Oğuz Bey)
+> **Barbaros için:** 100 MB yüzünden bekleyen resimlerin hepsi oyunda (başka bekleyen yok): Hilmi Bey'in yeni yüzü (`hilmi.ciddi`,
+> `gulen`, `uzatir`, K14 → `ara_k14.webp`), yeni `portre_hilmi`, Cengo'nun dört temel figürü bileklik SOL bilekte (`normal`, `gulen`,
+> `buyrun`, `kas`). `arac_paket.js ../uretim/v0/onayli --vaka 0 --yaz`. Doğrulayıcı PASS, 8/8 test, Pixel 5 turu hatasız.
+> Eski `kaynak/yeni_gorsel/ara_k14_kristal.webp` silinmedi (kullanılmıyor).
+
 > ## ✅ BARBAROS'UN KARARI — 100 MB SORUNU (8 Aralık 2026)
 > **Oğuz Bey için:** Öneri onaylandı. Resimler sayfadan çıkarılıyor, `yeni/gorsel/*.webp` ayrı dosyalar olacak (base64 gömme biter).
 > "Tek dosyalık HTML" ilkesi bu konuda kalkar: sayfa yayın adresinden çalışır, tek başına e-postayla gönderilen dosyada resim görünmez.
@@ -22,7 +28,7 @@
 > "kalsın"ları `sablon/vakalar/vaka0_kapi.md`'de.
 > Giriş denetimi (`uretim/v0/DENETIM.md`) sonrası: K14'te Hilmi Bey listeye yazıyor (G4); Cengo'nun 4 temel figüründe (`normal`,
 > `gulen`, `buyrun`, `kas` — Vaka 1'de de kullanılıyor) bileklik artık SOL bilekte (G8–G11, KAR-24). K13 ve Peri'nin manto figürleri eski kalır.
-> **Gömme (figürler + yeni `portre_hilmi`) 100 MB cevabını bekliyor.** → Cevap geldi (8 Aralık, yukarıda): resimler ayrı dosya olacak; gömme o iş bitince.
+> **GÖMÜLDÜ (8 Aralık)** — en üstteki not.
 
 > ## ✏️ ORTAKTAN NOT — GİRİŞTE 7 REPLİK DEĞİŞTİ (7 Aralık 2026, Oğuz Bey)
 > **Barbaros için:** Açılışta (haciz, manto, Cengo sahneleri) yedi replik Oğuz Bey'in isteğiyle değişti (`YENI_VAKA_1.md` + `yeni/acilis.json`).

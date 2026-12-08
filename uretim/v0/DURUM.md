@@ -8,4 +8,4 @@
 - Tam sarı saç Kaan'a (V7) benzediği için koyu sarı seçildi (Oğuz Bey onayladı). G1–G3'te tarz ve benzerlik sınırda; "kalsın" kararları `sablon/vakalar/vaka0_kapi.md`'de.
 - G4 (K14): sahne eski karedekiyle aynı, yalnız Hilmi Bey'in yüzü ve saçı değişti.
 - **Denetim düzeltmeleri (Parti 2):** K14 listeye yazıyor (G4); Cengo'nun dört figüründe bileklik sol bilekte (G8–G11). K13 ve Peri'nin manto kâğıt/cüzdan figürleri eski hâliyle kalır (Oğuz Bey). Ayrıntı `DENETIM.md`.
-- **Oyuna gömülmedi:** `yeni/index.html` 100 MB sınırında; gömme (figürler + yeni `portre_hilmi`) Barbaros'un cevabını bekliyor.
+- **8 Aralık 2026: GÖMÜLDÜ** (G1–G4, G8–G11 + yeni `portre_hilmi`). Doğrulayıcı PASS, 8/8 test, Pixel 5 turu hatasız.
