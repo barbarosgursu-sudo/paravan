@@ -8,6 +8,12 @@
 
 ---
 
+> ## ✅ BARBAROS'UN KARARI — 100 MB SORUNU (8 Aralık 2026)
+> **Oğuz Bey için:** Öneri onaylandı. Resimler sayfadan çıkarılıyor, `yeni/gorsel/*.webp` ayrı dosyalar olacak (base64 gömme biter).
+> "Tek dosyalık HTML" ilkesi bu konuda kalkar: sayfa yayın adresinden çalışır, tek başına e-postayla gönderilen dosyada resim görünmez.
+> İş Barbaros'un oturumunda yapılıyor (8 Aralık). **Bitene kadar resim gömme ve `build_html.js` / `yeni_arayuz.js` değişikliği yapmayın.**
+> Bitince burada "BİTTİ" notu olur; Hilmi Bey'in gömmesi ondan sonra.
+
 > ## ✏️ ORTAKTAN NOT — HİLMİ BEY'İN YENİ YÜZÜ (7 Aralık 2026, Oğuz Bey) — OYUNA GÖMÜLMEDİ
 > **Barbaros için:** Oğuz Bey'in isteğiyle Hilmi Bey'in yalnız yüzü ve saçı değişti: genç, yuvarlak yüz, ortadan ayrık koyu sarı saç,
 > kısa sakal, kahverengi kemik gözlük. Kıyafet, poz, öbür karakterler ve mekânlar aynı. 4 resim onaylı: `uretim/v0/onayli/`
@@ -15,7 +21,7 @@
 > "kalsın"ları `sablon/vakalar/vaka0_kapi.md`'de.
 > Giriş denetimi (`uretim/v0/DENETIM.md`) sonrası: K14'te Hilmi Bey listeye yazıyor (G4); Cengo'nun 4 temel figüründe (`normal`,
 > `gulen`, `buyrun`, `kas` — Vaka 1'de de kullanılıyor) bileklik artık SOL bilekte (G8–G11, KAR-24). K13 ve Peri'nin manto figürleri eski kalır.
-> **Gömme (figürler + yeni `portre_hilmi`) 100 MB cevabını bekliyor.**
+> **Gömme (figürler + yeni `portre_hilmi`) 100 MB cevabını bekliyor.** → Cevap geldi (8 Aralık, yukarıda): resimler ayrı dosya olacak; gömme o iş bitince.
 
 > ## ✏️ ORTAKTAN NOT — GİRİŞTE 7 REPLİK DEĞİŞTİ (7 Aralık 2026, Oğuz Bey)
 > **Barbaros için:** Açılışta (haciz, manto, Cengo sahneleri) yedi replik Oğuz Bey'in isteğiyle değişti (`YENI_VAKA_1.md` + `yeni/acilis.json`).
@@ -31,6 +37,7 @@
 > doğrulayıcının "gömülü" denetimi ve testler değişir (~60–90 dk + bütün vakaların kapısı).
 > Elenenler: kaliteyi düşürmek (geçici, resim bozulur); Git LFS (GitHub Pages LFS dosyasını sunmaz, yayın bozulur).
 > **Senin kararın gelene kadar Oğuz Bey'in tarafında yeni resim gömülmüyor, iş bekliyor.** Cevabını buraya yaz.
+> **→ CEVAP (8 Aralık, Barbaros): ONAYLANDI** — en üstteki karar notu.
 
 > ## 🚤 ORTAKTAN NOT — VAKA 1'İN KAPSAMI (4 Aralık 2026, Oğuz Bey'in kararı)
 > **Barbaros için:** Yeni oyunda Vaka 1'in önünde bir **giriş (tanıtım / açılış)** kısmı var, sonra normal oyun gelir.
