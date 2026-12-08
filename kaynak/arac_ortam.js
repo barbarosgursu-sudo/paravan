@@ -29,8 +29,13 @@ function chromeYolu() {
   return undefined; // Playwright kendi indirdiği tarayıcıyı kullanır
 }
 
-// chromium.launch() seçenekleri
-const tarayici = (ek = {}) => { const y = chromeYolu(); return y ? { executablePath: y, ...ek } : { ...ek }; };
+// chromium.launch() seçenekleri. --allow-file-access-from-files (8 Aralık 2026): resimler artık sayfaya gömülü değil,
+// yeni/gorsel/'den file:// ile gelir; bu bayrak olmadan tuvale çizilen resim "kirli" sayılır ve turun piksel okuması
+// (figür binmesi, getImageData) SecurityError verir. Yalnız denetim tarayıcısı; yayındaki sayfa aynı adresten yükler, gerekmez.
+const tarayici = (ek = {}) => {
+  const y = chromeYolu(), args = ['--allow-file-access-from-files', ...(ek.args || [])];
+  return y ? { executablePath: y, ...ek, args } : { ...ek, args };
+};
 
 let _magick = null;
 function magickVar() {

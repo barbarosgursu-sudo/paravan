@@ -65,6 +65,32 @@ function vnHtml(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 
 let vn = null;   // çalan sahnenin durumu
 
+/* Önceden indirme (8 Aralık 2026): resimler artık sayfaya gömülü değil, ayrı dosya (yeni/gorsel/). Sahne başlarken
+   o sahnede gerekebilecek her resim arka planda istenir: arka planlar, kareler, sahnedeki kişilerin bütün ifadeleri
+   (Peri yalnız sahnede geçen setlerde, Cengo kıyafetinde). Fazlası zararsız: tarayıcı önbelleğe alır, ekran beklemez. */
+const vnIndirilen = new Set();
+function vnOnYukle(sahne, set, cset){
+  const satirlar = [], gez = l => (l || []).forEach(s => { satirlar.push(s); (s.secenekler || []).forEach(o => gez(o.satirlar)); });
+  gez(sahne.satirlar);
+  const kodlar = new Set([sahne.arka]), kisiler = new Set(sahne.figurler || ["peri"]);
+  const setler = new Set([set]), csetler = new Set([cset || ""]);
+  for(const s of satirlar){
+    [s.arka, s.kare].forEach(k => k && kodlar.add(k));
+    [s.k, s.gir, s.kime].flat().forEach(k => typeof k === "string" && kisiler.add(k));
+    if(s.set) setler.add(s.set); if(s.cset) csetler.add(s.cset);
+  }
+  const istenen = [...kodlar].filter(Boolean).map(vnGorsel);
+  for(const a of Object.keys(GORSELLER)){
+    const p = a.split("."), kim = p[0];
+    if(!kisiler.has(kim)) continue;
+    if(kim === "peri" ? setler.has(p[1]) : kim === "cengo" ? csetler.has(p.length > 2 ? p[1] : "") : true) istenen.push(GORSELLER[a]);
+  }
+  for(const src of istenen){
+    if(!src || vnIndirilen.has(src)) continue;
+    vnIndirilen.add(src); const im = new Image(); im.decoding = "async"; im.src = src;
+  }
+}
+
 /* GEÇİCİ (7 Ekim 2026, sahibinin isteği): sahneleri gözden geçirmek için "Geri" düğmesi.
    Sahne içinde bir önceki satıra döner. Kaldırmak için false yap. */
 const VN_GERI = true;
@@ -121,6 +147,7 @@ function sahneOynat(sahne, sonra, baslik, onceki, devam){
   if(VN_GERI) $("vnGeri").addEventListener("click", e => { e.stopPropagation(); vnGeri(); });
   if($("vnKisi")) $("vnKisi").addEventListener("click", e => { e.stopPropagation(); vnKisilerAc(); });
   if(sahne.arka) vnArkaKoy(sahne.arka, true);
+  try{ vnOnYukle(sahne, vn.set, vn.cset); }catch(e){}
   vnKasaTazele();
   if(devam && devam.adim > 0) vnSar(devam); else vnIlerle();
 }

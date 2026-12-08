@@ -22,16 +22,42 @@ const VERI_DIZIN = YENI ? "yeni/" : "";
 }
 const motor = fs.readFileSync("_gomulu_motor.js","utf-8");
 const veri  = fs.readFileSync("_gomulu_veri.js","utf-8");
-// Yeni kipte görseller manifestodan (yeni/gorseller.json) gömülür; anahtar kod ya da
-// sprite adı (A6, K9, peri.manto.kas). Eksik dosya derlemeyi durdurur.
+// Görseller manifestodan (yeni/gorseller.json); anahtar kod ya da sprite adı (A6, K9, peri.manto.kas).
+// Eksik dosya derlemeyi durdurur. 8 Aralık 2026 (Barbaros'un kararı): resimler artık sayfaya base64 GÖMÜLMEZ —
+// sayfa 100 MB'a dayanmıştı (GitHub tek dosyada 100 MB'ı reddeder). Derleme her resmi ../yeni/gorsel/'e kopyalar,
+// GORSELLER[anahtar] = "gorsel/<dosya>?v=<içerik özeti>" olur (resim değişince tarayıcı eskisini önbellekten vermez).
+// Bedeli: sayfa tek başına (e-postayla gönderilen dosya) resimsiz açılır; yayın adresinden çalışır.
+const crypto = require("crypto");
+const GORSEL_HEDEF = "../yeni/gorsel/";
 const yeniManifesto = YENI ? JSON.parse(fs.readFileSync("yeni/gorseller.json","utf-8")) : null;
 const gorselveri = (() => {
-  const harita = {};
+  const harita = {}, kopya = new Map();
   for (const [anahtar, dosya] of Object.entries(yeniManifesto.dosyalar)) {
     const yol = "yeni_gorsel/" + dosya;
     if (!fs.existsSync(yol)) { console.error("DERLEME DURDU — manifestodaki görsel yok:", anahtar, "→", yol); process.exit(1); }
-    harita[anahtar] = "data:image/webp;base64," + fs.readFileSync(yol).toString("base64");
+    if (!/^([a-z0-9_-]+\/)*[a-z0-9_.-]+\.webp$/i.test(dosya)) { console.error("DERLEME DURDU — görsel adı yol/boşluk içeriyor ya da webp değil:", anahtar, "→", dosya); process.exit(1); }
+    const icerik = fs.readFileSync(yol);
+    kopya.set(dosya, icerik);
+    harita[anahtar] = "gorsel/" + dosya + "?v=" + crypto.createHash("sha1").update(icerik).digest("hex").slice(0, 8);
   }
+  // Kopya: yalnız değişen dosya yazılır; manifestoda olmayan eski dosya silinir (yayında artık resim durmasın).
+  fs.mkdirSync(GORSEL_HEDEF, { recursive: true });
+  let yazilan = 0, silinen = 0;
+  for (const [dosya, icerik] of kopya) {
+    const h = GORSEL_HEDEF + dosya;
+    if (fs.existsSync(h) && fs.readFileSync(h).equals(icerik)) continue;
+    fs.mkdirSync(require("path").dirname(h), { recursive: true });
+    fs.writeFileSync(h, icerik); yazilan++;
+  }
+  const temizle = alt => {
+    for (const e of fs.readdirSync(GORSEL_HEDEF + alt, { withFileTypes: true })) {
+      const g = alt + e.name;
+      if (e.isDirectory()) { temizle(g + "/"); if (!fs.readdirSync(GORSEL_HEDEF + g).length) fs.rmdirSync(GORSEL_HEDEF + g); }
+      else if (!kopya.has(g)) { fs.unlinkSync(GORSEL_HEDEF + g); silinen++; }
+    }
+  };
+  temizle("");
+  console.log(`  ✓ görsel klasörü: ${kopya.size} dosya (yeni/gorsel/; ${yazilan} yazıldı, ${silinen} silindi)`);
   // Geniş liste ↔ kesim genişliği. `genis` listesindeki Peri resmi ekranda 560/457 kat büyütülür;
   // yalnız --genis ile (tam genişlikte, 4:5) kesilmiş resim için doğrudur. Düşüldü (8 Kasım 2026, Onay 3):
   // üç resim dar yeniden kesildi ama listede kaldı, Peri %23 büyük çizildi, konuk bir baş kısa göründü.
@@ -1326,7 +1352,7 @@ if (YENI) {
 // oraya düştüğü için tek tarama üçünü birden kapsıyor.
 {
   const anahtar = new Set(
-    [...gorselveri.matchAll(/"([^"]+)":\s*"data:image\//g)].map(m => m[1])
+    [...gorselveri.matchAll(/"([^"]+)":\s*"gorsel\//g)].map(m => m[1])
   );
   const uzantili = [...anahtar].filter(k => k.endsWith(".jpg"));
   if (uzantili.length) {

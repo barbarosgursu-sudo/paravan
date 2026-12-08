@@ -11,8 +11,9 @@
 > ## ✅ BARBAROS'UN KARARI — 100 MB SORUNU (8 Aralık 2026)
 > **Oğuz Bey için:** Öneri onaylandı. Resimler sayfadan çıkarılıyor, `yeni/gorsel/*.webp` ayrı dosyalar olacak (base64 gömme biter).
 > "Tek dosyalık HTML" ilkesi bu konuda kalkar: sayfa yayın adresinden çalışır, tek başına e-postayla gönderilen dosyada resim görünmez.
-> İş Barbaros'un oturumunda yapılıyor (8 Aralık). **Bitene kadar resim gömme ve `build_html.js` / `yeni_arayuz.js` değişikliği yapmayın.**
-> Bitince burada "BİTTİ" notu olur; Hilmi Bey'in gömmesi ondan sonra.
+> **BİTTİ (8 Aralık, Barbaros'un oturumu).** Sayfa 98,6 MB → ~0,7 MB; resimler `yeni/gorsel/` (773 dosya). Derleme kopyalar, yalnız değişeni
+> yazar. **Commit'te sayfayla birlikte `git add yeni/gorsel`** — unutulursa kapı durdurur. Sahne başlarken resimler önceden iner (`vnOnYukle`).
+> Doğrulayıcı PASS, 8/8 test, Pixel 5 turu hatasız. Kural: KOD-39. **Hilmi Bey'in gömmesi artık yapılabilir.**
 
 > ## ✏️ ORTAKTAN NOT — HİLMİ BEY'İN YENİ YÜZÜ (7 Aralık 2026, Oğuz Bey) — OYUNA GÖMÜLMEDİ
 > **Barbaros için:** Oğuz Bey'in isteğiyle Hilmi Bey'in yalnız yüzü ve saçı değişti: genç, yuvarlak yüz, ortadan ayrık koyu sarı saç,

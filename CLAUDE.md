@@ -3,7 +3,7 @@
 > ## 🔄 HER YENİ OTURUMDA İLK İŞ: `git pull` (sormadan), SONRA `kaynak/DEVIR.md` EN ÜST — oradaki "başlamadan önce" listesi.
 > ## İki bilgisayarda çalışılıyor (Barbaros, Oğuz Bey); çekmeden okunan belge eski olabilir.
 
-Türkçe, İstanbul-Noir, ahlaki tercih temelli dedektiflik oyunu. Tek dosyalık HTML,
+Türkçe, İstanbul-Noir, ahlaki tercih temelli dedektiflik oyunu. Tek sayfa HTML + `yeni/gorsel/` resimleri (8 Aralık 2026'dan beri gömülü değil — KOD-39),
 dikey/mobil. Yayında: https://barbarosgursu-sudo.github.io/paravan/
 
 Oyunun sayfası `yeni/index.html` derleme çıktısıdır — KOD-1 (yayında `…/paravan/yeni/`). Depo kökündeki `index.html`
@@ -110,7 +110,8 @@ biçimi, K15/K16 ve açık uyarılar: `kaynak/yeni/OKUBENI.md`. Vaka metni `sabl
 **Yeni oyunun sayfası** — KOD-39: `cd kaynak && node build_html.js` → depo kökünde
 `yeni/index.html` (yayında `…/paravan/yeni/`). Eski sayfanın betiği aynen kullanılır;
 konuşma ekranı `kaynak/yeni_arayuz.js` + `.css`'ten eklenir, görseller
-`kaynak/yeni/gorseller.json` manifestosundan gömülür. Kayıt anahtarı ayrı (`paravan_yeni_kayit_v1`): donmuş eski sayfa aynı alan adında.
+`kaynak/yeni/gorseller.json` manifestosundan `yeni/gorsel/`'e kopyalanır (sayfaya gömülmez; sayfayla birlikte
+`git add yeni/gorsel` — KOD-39). Kayıt anahtarı ayrı (`paravan_yeni_kayit_v1`): donmuş eski sayfa aynı alan adında.
 
 **Yeni oyun turu** — KOD-27: konuşma ekranı değişince `node arac_yeni_tur.js [karar] [set|dukkan|kisa|bebek]` — yeni oyunu
 Pixel 5'te baştan sona oynatır, görüntüleri `kaynak/YENI_UI/`'ye yazar. Test değil, araç.
@@ -284,7 +285,7 @@ Kalan tek iş:
   kolluyor — karar geri alınırsa o test de bilerek güncellenmeli.
 
 Sonrası Android aşaması (bilerek ertelendi; 9 Kasım 2026'dan beri çerçevesi RAF-101…RAF-113, eski belge `arsiv/kaynak/RAF_KARARLARI.md`):
-Capacitor (RAF-102), görselleri base64'ten çıkarma, donanım geri tuşu, erişilebilirlik, ve `arsiv/kaynak/final_tablo_plani.md`'deki
+Capacitor (RAF-102), görselleri base64'ten çıkarma (yeni oyunda 8 Aralık 2026'da yapıldı — KOD-39), donanım geri tuşu, erişilebilirlik, ve `arsiv/kaynak/final_tablo_plani.md`'deki
 sezon sonu istatistik tablosu.
 
 **Android aşamasına girerken sahibine HATIRLAT — eski dalları toplu silecek (17 Ekim 2026 isteği).**

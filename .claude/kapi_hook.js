@@ -277,6 +277,26 @@ if (dosyalar.includes('yeni/index.html') || testGerek) {
     'Çözüm: cd kaynak && node build_html.js, sonra git add yeni/index.html.');
 }
 
+// KOD-1 eki (8 Aralık 2026): resimler sayfaya gömülü değil, yeni/gorsel/'de ayrı dosya (sayfa 100 MB'a dayanmıştı). Kaydedilecek
+// sayfanın andığı her resim (gorsel/<dosya>?v=<özet>) bu commit'le birlikte depoda aynı içerikte durmalı; yoksa yayında resim
+// kırık ya da eski çıkar. Sayfayla birlikte `git add yeni/gorsel` unutulursa burada durur.
+if (dosyalar.includes('yeni/index.html')) {
+  const sayfaMetin = yeniHal('yeni/index.html');
+  const anilan = [...new Set([...sayfaMetin.matchAll(/"gorsel\/([^"?]+)\?v=([0-9a-f]{8})"/g)].map(m => m[1] + '|' + m[2]))];
+  const izli = new Set(git(['ls-files', 'yeni/gorsel']).split('\n').filter(Boolean));
+  const kirli = new Set(git(['status', '--porcelain', '--untracked-files=all', '--', 'yeni/gorsel']).split('\n').filter(Boolean).map(x => x.slice(3)));
+  const eksik = [];
+  for (const a of anilan) {
+    const [f, oz] = a.split('|'), yolu = 'yeni/gorsel/' + f, tam = path.join(kok, yolu);
+    const icerik = fs.existsSync(tam) ? fs.readFileSync(tam) : null;
+    const tutuyor = icerik && require('crypto').createHash('sha1').update(icerik).digest('hex').slice(0, 8) === oz;
+    const kaydediliyor = dosyalar.includes(yolu) || (izli.has(yolu) && !kirli.has(yolu));
+    if (!tutuyor || !kaydediliyor) eksik.push(f);
+  }
+  if (eksik.length) dur.push(`yeni/index.html ${eksik.length} resmi anıyor ama resim bu commit'te yok ya da farklı (${eksik.slice(0, 5).join(', ')}${eksik.length > 5 ? ', …' : ''}). ` +
+    'Çözüm: cd kaynak && node build_html.js, sonra git add yeni/index.html yeni/gorsel.');
+}
+
 // KOD-38: oyun verisi elle yazılmaz; diyalogdan `arac_diyalog.js` yazar. Veri ya da bir diyalog kaydediliyorsa kaydedilecek veri
 // geçici klasöre kopyalanır, her vakanın kaydedilecek diyaloğu üstüne yeniden yazılır; sonuç kaydedilecek veriden farklıysa elle
 // düzenleme var (bir sonraki yazımda kaybolur). Araçla yazılamayan diyalog (eski biçim, ör. etiketsiz **CENGO:**) atlanır ve
