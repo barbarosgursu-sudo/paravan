@@ -818,10 +818,10 @@
   },
   "_not_kart": "Paylaş kartının kendi afiş görseli (sablon/kart_sayfa; kişiler + mekân, ipucusuz). Varsa kapak yerine bu çizilir. Yüzler üst %55te: kâğıt kutu alt %40a biner.",
   "boy": {
-    "riza": 0.86,
-    "hilmi": 0.84,
+    "riza": 0.65,
+    "hilmi": 0.67,
     "serkan": 0.68,
-    "tuba": 0.8,
+    "tuba": 0.61,
     "cayci": 0.58,
     "kemal": 0.69,
     "asistan": 0.59,

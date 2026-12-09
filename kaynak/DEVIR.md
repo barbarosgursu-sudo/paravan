@@ -8,6 +8,11 @@
 
 ---
 
+> ## 📏 ORTAKTAN NOT — ÜÇ KARAKTERİN BOYU DÜZELDİ (9 Aralık 2026, Oğuz Bey)
+> **Barbaros için:** Hilmi Bey, Rıza Reis ve Tuba ekranda Peri'den çok uzun görünüyordu (ölçek 0,84 / 0,86 / 0,80; tabloda boyları yoktu).
+> `arac_yanyana.js --oran` ile ölçüldü: Hilmi 1,02 → 0,67 · Rıza 1,00 → 0,65 · Tuba 0,95 → 0,61 (`gorseller.json → boy`; GOMME-13 tablosuna eklendi).
+> Simitçi'nin 0,77'si doğru: araç başındaki simit tablasını baş sayıyor. Doğrulayıcı PASS, 8/8 test, Pixel 5 turu hatasız.
+
 > ## 🖼️ ORTAKTAN NOT — GİRİŞİN BEKLEYEN RESİMLERİ GÖMÜLDÜ (8 Aralık 2026, Oğuz Bey)
 > **Barbaros için:** 100 MB yüzünden bekleyen resimlerin hepsi oyunda (başka bekleyen yok): Hilmi Bey'in yeni yüzü (`hilmi.ciddi`,
 > `gulen`, `uzatir`, K14 → `ara_k14.webp`), yeni `portre_hilmi`, Cengo'nun dört temel figürü bileklik SOL bilekte (`normal`, `gulen`,
