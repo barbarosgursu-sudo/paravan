@@ -801,7 +801,7 @@
     "peri.ortulu.sinirli",
     "peri.ortulu.utanmis"
   ],
-  "tam": ["K9"],
+  "tam": [],
   "sola": {"tolga.sinirli": 18, "recep.normal": -7, "recep.gulen": -7, "recep.supurge": -7},
   "_not_sola": "Sağdaki figürün eli ekranın sağ kenarından taşıyorsa figür genişliğinin yüzdesi kadar sola kayar; eksi değer sağa kaydırır (Recep: Peri'nin dirseği koluna biniyordu, kapı K11, 15 Kasım 2026). Aynı figürün bütün pozlarına aynı değer verilir, yoksa ifade değişince zıplar. Sahnede tek kişiyken uygulanmaz (yeni_arayuz.js vnFigurCiz, .css .tek).",
   "kapak": {"V1": "A9", "V2": "A15", "V3": "A23d", "V4": "A31", "V5": "A42", "V6": "A44", "V7": "A52", "V8": "A62"},

@@ -8,6 +8,11 @@
 
 ---
 
+> ## 🚿 ORTAKTAN NOT — HORTUM KARESİ (K9) ARTIK KESİLMİYOR (9 Aralık 2026, Oğuz Bey)
+> **Barbaros için:** V1'de Çaycı'nın Peri'yi hortumla yıkadığı karede ikisi de iki yandan kesiliyordu: K9 `gorseller.json → tam` listesindeydi
+> (eski yatay resim için %150 büyütme). Yeni K9 dikey (900×1200), o ayar gerekmiyor → listeden çıktı, kare normal (kaplama) gösteriliyor.
+> `tam` listesi artık boş; `yeni_arayuz.css`'teki `.tam` kuralı yerinde duruyor. Doğrulayıcı PASS, 8/8 test, Pixel 5 turu hatasız.
+
 > ## 📏 ORTAKTAN NOT — ÜÇ KARAKTERİN BOYU DÜZELDİ (9 Aralık 2026, Oğuz Bey)
 > **Barbaros için:** Hilmi Bey, Rıza Reis ve Tuba ekranda Peri'den çok uzun görünüyordu (ölçek 0,84 / 0,86 / 0,80; tabloda boyları yoktu).
 > `arac_yanyana.js --oran` ile ölçüldü: Hilmi 1,02 → 0,67 · Rıza 1,00 → 0,65 · Tuba 0,95 → 0,61 (`gorseller.json → boy`; GOMME-13 tablosuna eklendi).
